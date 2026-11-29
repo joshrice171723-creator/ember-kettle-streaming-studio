@@ -159,3 +159,7 @@ The nose repair addresses length. A seam or small notch under the tip can still 
 
 The 16 motion tests and TypeScript checks passed on this build.
 All 64 extracted package files matched their sources. The ZIP SHA-256 is `6a6920c0c504de138ed2d71c87d51d5e7e064ffe63152a40f7f39eedabaf54f9`.
+After the OBS refresh, one 800 × 920 source reported viewer `d619a610bc72`.
+It averaged 11.99 browser frames/s over 20.84 seconds. None of the 13 camera polls detected a face during that interval.
+The camera and microphone were ready. Physical tracking and game frame rate need separate live measurements.
+[Installed source](../nose-repair-20261129-install.json) · [OBS sample](../nose-repair-20261129-obs.json) · [Verified release](https://github.com/joshrice171723-creator/ember-kettle-streaming-studio/releases/tag/obs-test-2026-11-29)
