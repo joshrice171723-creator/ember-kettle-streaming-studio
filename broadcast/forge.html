@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1280,initial-scale=1">
+<title>Warcraft 3 Hero Wars stream desk</title>
+<style>
+:root{color-scheme:dark;--gold:#e3b66e;--teal:#1bbab0;--panel:#07151deF;--line:#806344;--text:#f6eddb;--muted:#b8b7b1}
+*{box-sizing:border-box}body{margin:0;width:1280px;height:720px;overflow:hidden;background:#000 url("hero-wars-night.png") center/cover no-repeat;color:var(--text);font:16px "Segoe UI",sans-serif}
+header{position:absolute;left:18px;right:18px;top:0;height:64px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+h1{font:32px Georgia;margin:0}.game-title{font-size:14px;font-weight:700;letter-spacing:2px;color:var(--gold)}
+main,.portrait,aside{position:absolute;border:1px solid var(--line)}main{left:13px;top:69px;width:1010px;height:569px;background:#071319}
+.portrait{left:1035px;top:69px;width:232px;height:259px;border:0;background:transparent}
+aside{left:1035px;top:340px;width:232px;bottom:78px;padding:12px;background:var(--panel);display:flex;flex-direction:column;border-radius:4px}
+h2{font:20px Georgia;margin:0}.status{font-size:12px;color:var(--muted);margin-top:3px;min-height:16px}
+.goal{display:none;margin:10px 0 4px;padding:9px 10px 10px;background:linear-gradient(120deg,#102b31,#0a1a22);border:1px solid #41605a;border-radius:5px}.goal.enabled{display:block}
+.goal-head{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:700;letter-spacing:1.3px;color:#e7d2a5}.goal-count{font-size:12px;letter-spacing:0;color:#fff}
+.goal-track{height:7px;margin-top:7px;border-radius:7px;background:#1b2d34;overflow:hidden}.goal-fill{height:100%;width:0;background:linear-gradient(90deg,#14a89f,#47e0c7);border-radius:7px;transition:width .45s ease}
+.goal-note{margin-top:5px;font-size:10px;color:#9fb1b1}
+#messages{overflow:hidden;margin-top:8px;display:flex;flex-direction:column;justify-content:flex-end;flex:1;gap:7px;min-height:0}
+.msg{flex:none;overflow-wrap:anywhere;font:14px/1.28 "Segoe UI";padding:6px 7px;background:#0d2028d9;border-left:2px solid #765c3b;border-radius:2px}.msg.notice{color:#ffd991;background:#302515b8;border-left-color:var(--gold)}
+.name{font-weight:700;color:#f1c17b}.emote{width:auto;height:26px;max-width:52px;vertical-align:middle;object-fit:contain;margin:0 2px}
+.tips{display:none;margin-top:8px;min-height:34px;padding:7px 10px;text-align:center;border:1px solid #b28a46;border-radius:5px;background:linear-gradient(120deg,#2e2513,#151c1b);color:#f8dc9c;text-decoration:none;font-size:13px;font-weight:700}
+.tips.enabled{display:block}.tip-icon{margin-right:7px;color:#f4c344}
+.alert{position:absolute;left:50%;top:12px;transform:translate(-50%,-18px);opacity:0;pointer-events:none;max-width:540px;padding:10px 22px;border:1px solid #c5a064;border-radius:30px;background:#080f17ed;box-shadow:0 0 28px #12bdb055;color:#ffedca;font:600 18px Georgia;text-align:center;transition:opacity .2s ease,transform .2s ease;white-space:nowrap}
+.alert.show{opacity:1;transform:translate(-50%,0)}.alert-icon{color:#51e1d2;margin-right:10px}
+footer{position:absolute;left:14px;right:14px;bottom:8px;height:58px;display:flex;align-items:stretch;padding:5px 8px;border:1px solid #765a38;border-radius:8px;background:linear-gradient(100deg,#081820f5,#081219f2);box-shadow:0 0 20px #0009}
+.now-playing{display:none;width:252px;flex:none;align-items:center;gap:10px;padding:4px 10px;border-right:1px solid #53615c}.now-playing.enabled{display:flex}.music-mark{width:35px;height:35px;display:grid;place-items:center;border-radius:5px;background:#12343a;color:#5de0d2;font-size:19px}.track-label{color:var(--gold);font-size:9px;font-weight:700;letter-spacing:1.4px}.track-title{margin-top:3px;font:14px Georgia;color:#fff}.track-artist{margin-top:1px;font-size:10px;color:#bfc7c3}
+.recent{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:9px;padding:2px 8px;border-right:1px solid #40514f}.recent:last-child{border:0}.recent-icon{color:var(--gold);font-size:18px}.recent-copy{min-width:0}.recent-label{color:var(--gold);font-size:9px;font-weight:700;letter-spacing:1.1px}.recent-value{margin-top:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:13px Georgia;color:#f6eddb}
+</style>
+</head>
+<body>
+<header><h1>Ember Kettle</h1><div class="game-title">WORLD OF WARCRAFT</div></header>
+<main aria-label="Game capture area"></main><div class="portrait" aria-hidden="true"></div>
+<div class="alert" id="alert" aria-live="polite"><span class="alert-icon">✦</span><span id="alert-text"></span></div>
+<aside>
+  <h2>Twitch chat</h2><div class="status" id="status">Connecting to Twitch…</div>
+  <section class="goal" aria-label="Follower goal">
+    <div class="goal-head"><span>FOLLOWER GOAL</span><span class="goal-count" id="goal-count"></span></div>
+    <div class="goal-track"><div class="goal-fill" id="goal-fill"></div></div>
+    <div class="goal-note" id="goal-note">Connect a Twitch alert source to show progress</div>
+  </section>
+  <div id="messages"></div>
+  <a class="tips" id="tips" target="_blank" rel="noopener noreferrer"><span class="tip-icon">◉</span>TIP</a>
+</aside>
+<footer aria-label="Stream activity and now playing">
+  <div class="now-playing"><div class="music-mark">♫</div><div><div class="track-label">NOW PLAYING</div><div class="track-title" id="track-title"></div><div class="track-artist" id="track-artist"></div></div></div>
+  <div class="recent"><span class="recent-icon">♙</span><div class="recent-copy"><div class="recent-label">LAST FOLLOWER</div><div class="recent-value" id="last-follower">—</div></div></div>
+  <div class="recent"><span class="recent-icon">♛</span><div class="recent-copy"><div class="recent-label">LAST SUB</div><div class="recent-value" id="last-sub">—</div></div></div>
+  <div class="recent"><span class="recent-icon">◆</span><div class="recent-copy"><div class="recent-label">LAST CHEER</div><div class="recent-value" id="last-cheer">—</div></div></div>
+  <div class="recent"><span class="recent-icon">◉</span><div class="recent-copy"><div class="recent-label">LAST TIP</div><div class="recent-value" id="last-tip">—</div></div></div>
+</footer>
+<script src="overlay-config.js"></script><script src="chat.js"></script>
+</body></html>

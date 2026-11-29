@@ -88,6 +88,14 @@ def main():
         text = text.replace("</style>", HERO_NIGHT_CSS + "</style>", 1)
         new_art.append((destination, text))
 
+    (artwork / "chat.js").write_text(
+        (Path(__file__).resolve().parents[1] / "chat.js").read_text(encoding="utf-8"),
+        encoding="utf-8",
+    )
+    (artwork / "overlay-config.js").write_text(
+        (Path(__file__).resolve().parents[1] / "overlay-config.js").read_text(encoding="utf-8"),
+        encoding="utf-8",
+    )
     night_art.write_bytes(original_night_art.read_bytes())
     for destination, text in new_art:
         destination.write_text(text, encoding="utf-8")
