@@ -33,6 +33,7 @@ const assets = new Map([
   ["/turn-surface.mjs", [join(preview, "turn-surface.mjs"), "text/javascript"]],
   ["/articulation.mjs", [join(preview, "articulation.mjs"), "text/javascript"]],
   ["/frame-report.mjs", [join(preview, "frame-report.mjs"), "text/javascript"]],
+  ["/obs-scene.mjs", [join(preview, "obs-scene.mjs"), "text/javascript"]],
   ["/settings.mjs", [join(preview, "settings.mjs"), "text/javascript"]],
   ["/model-files.mjs", [join(preview, "model-files.mjs"), "text/javascript"]],
   ["/studio-ui.mjs", [join(preview, "studio-ui.mjs"), "text/javascript"]],
@@ -63,7 +64,7 @@ const cameraOperations = new Map([
 const viewerHash = createHash("sha256");
 const modelAssets = [...assets.keys()].filter(name => name.startsWith("/turns/") || name.startsWith("/model/"));
 for (const name of ["/preview.mjs", "/profiles.mjs", "/deform.mjs", "/registration.mjs", "/turn-surface.mjs", "/articulation.mjs",
-  "/frame-report.mjs", "/tracking.mjs", ...modelAssets]) {
+  "/frame-report.mjs", "/obs-scene.mjs", "/tracking.mjs", ...modelAssets]) {
   viewerHash.update(await readFile(assets.get(name)[0]));
 }
 for (const file of ["camera.mjs", "capture.py", "speech.py", "output-size.mjs"]) viewerHash.update(await readFile(join(preview, file)));

@@ -9,16 +9,46 @@ import { join } from "node:path";
 import { test } from "node:test";
 import { setTimeout as wait } from "node:timers/promises";
 import vm from "node:vm";
-import { adaptiveFilter, bodyFollow, coupleOpposingTurns, faceToPose, headAngleFilter, headMotion, limitBodyMovement, medianFace, neutralPose, profileAngle,
+import { adaptiveFilter, bodyFollow, coupleOpposingTurns, faceToPose, headAngleFilter, headMotion, limitBodyMovement, limitHeadMovement, medianFace, neutralPose, profileAngle,
   shouldersToPose, softClampHeadAngle, speechMouth, trackingDefaults } from "./tracking.mjs";
-import { createDeformer } from "./deform.mjs";
+import { createDeformer, frontTorso } from "./deform.mjs";
 import { turnBlend } from "./profiles.mjs";
 import { expressionPose, studioSettings } from "./settings.mjs";
 import { createStudio } from "./studio.mjs";
 import { sceneResolution } from "./output-size.mjs";
+import { avatarSceneTransform } from "./obs-scene.mjs";
 import { cameraController } from "./camera.mjs";
 
 const rad = Math.PI / 180;
+
+test("the Hero Wars desk corrects its OBS source tilt without changing other scenes", () => {
+  assert.equal(avatarSceneTransform("Hero Wars Raid Desk + Ember"), "rotate(5.555384159088135deg) scale(0.9)");
+  assert.equal(avatarSceneTransform("Hero Wars + Ember Kettle"), "");
+  assert.equal(avatarSceneTransform(""), "");
+});
+
+test("small head motion keeps the face forward without changing eyes or mouth", () => {
+  for (const sign of [-1, 1]) {
+    const pose = { ...neutralPose, ParamAngleX: sign * 90, ParamAngleY: sign * 30,
+      ParamAngleZ: sign * 30, ParamEyeBallX: .8, ParamMouthOpenY: .7 };
+    limitHeadMovement(pose, .1);
+    assert.ok(Math.abs(pose.ParamAngleX) <= 9);
+    assert.ok(Math.abs(pose.ParamAngleY) <= 3);
+    assert.ok(Math.abs(pose.ParamAngleZ) <= 3);
+    assert.equal(turnBlend(pose.ParamAngleX, true).front, 1);
+    assert.equal(pose.ParamEyeBallX, .8);
+    assert.equal(pose.ParamMouthOpenY, .7);
+  }
+  assert.equal(studioSettings({ tracking: { headMovementScale: 2 } }).tracking.headMovementScale, 1);
+  assert.equal(studioSettings({ tracking: { headMovementScale: -.1 } }).tracking.headMovementScale, 0);
+});
+
+test("zero body movement also stops idle torso breathing", () => {
+  const pose = { ...neutralPose, bodyMovementScale: 0 };
+  assert.deepEqual(frontTorso(pose, 0), frontTorso(pose, 2150));
+  assert.equal(frontTorso(pose, 2150).breath, 0);
+  assert.ok(frontTorso(neutralPose, 2150).breath > .99);
+});
 
 test("body movement limit preserves facial tracking and restores the full range", () => {
   const original = { ...neutralPose, ParamBodyAngleX: 8, ParamBodyAngleY: -4, ParamBodyAngleZ: 6,
@@ -418,8 +448,8 @@ test("the rendered eyes tilt and nod, and the pendant swings relative to its cha
       return { x: x / count, y: y / count };
     }
     let time = 0;
-    function measure(tilt, pitch, frames = 90) {
-      const pose = { ...neutralPose, ParamAngleZ: tilt, ParamAngleY: pitch };
+    function measure(tilt, pitch, frames = 90, bodyMovementScale = 1) {
+      const pose = { ...neutralPose, ParamAngleZ: tilt, ParamAngleY: pitch, bodyMovementScale };
       parameters.values[parameters.ids.indexOf("ParamAngleZ")] = tilt;
       parameters.values[parameters.ids.indexOf("ParamAngleY")] = pitch;
       rig.model.update();
@@ -437,6 +467,8 @@ test("the rendered eyes tilt and nod, and the pendant swings relative to its cha
     assert.ok(Math.abs(left.angle - home.angle + 20) < 1);
     assert.ok(Math.abs(right.angle - home.angle - 20) < 1);
     assert.ok(right.swing - left.swing > .020);
+    const fixedLeft = measure(-20, 0, 90, 0), fixedRight = measure(20, 0, 90, 0);
+    assert.ok(Math.abs(fixedRight.swing - fixedLeft.swing) < .002, "A still body must keep the pendant still.");
     assert.ok(measure(0, 22).eyes - measure(0, -22).eyes > .075);
     assert.ok(Math.abs(measure(0, 0).swing - home.swing) < .003);
   } finally { rig.close(); }

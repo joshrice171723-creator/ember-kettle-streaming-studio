@@ -1,10 +1,11 @@
-import { coupleOpposingTurns, followPose, limitBodyMovement, neutralPose, parameterLimits, softClampHeadAngle } from "./tracking.mjs";
+import { coupleOpposingTurns, followPose, limitBodyMovement, limitHeadMovement, neutralPose, parameterLimits, softClampHeadAngle } from "./tracking.mjs";
 import { createDeformer } from "./deform.mjs";
 import { loadProfiles } from "./profiles.mjs";
 import { expressionPose, expressions, framingPresets } from "./settings.mjs";
 import { originalModel } from "./model-files.mjs";
 import { mountStudio } from "./studio-ui.mjs";
 import { observeOutput } from "./frame-report.mjs";
+import { avatarSceneTransform } from "./obs-scene.mjs";
 import { turnSurface } from "./turn-surface.mjs";
 
 const query = new URLSearchParams(location.search);
@@ -200,6 +201,7 @@ async function load() {
   app.ticker.maxFPS = output ? (window.obsstudio ? 0 : 60) : 30;
   app.stage.interactiveChildren = false;
   stage.append(app.view);
+  let obsScene = "";
   if (output && window.obsstudio) {
     let requestedScene = 0;
     const matchScene = async name => {
@@ -213,7 +215,12 @@ async function load() {
         app.renderer.resize(stage.clientWidth, stage.clientHeight);
       } catch { /* The current resolution remains usable during a server restart. */ }
     };
-    const reportedScene = scene => { if (scene?.name) matchScene(scene.name); };
+    const reportedScene = scene => {
+      if (!scene?.name) return;
+      obsScene = scene.name;
+      app.view.style.transform = avatarSceneTransform(obsScene);
+      matchScene(scene.name);
+    };
     matchScene();
     window.obsstudio.getCurrentScene?.(reportedScene);
     window.addEventListener("obsSceneChanged", event => reportedScene(event.detail));
@@ -374,8 +381,10 @@ async function load() {
     if (profiles) {
       const tracking = state.settings.tracking;
       coupleOpposingTurns(renderedPose);
+      limitHeadMovement(renderedPose, tracking.headMovementScale);
       limitBodyMovement(renderedPose, tracking.bodyMovementScale);
-      renderedPose.ParamAngleY = softClampHeadAngle(values.ParamAngleY, tracking.headTurnMaxY);
+      renderedPose.bodyMovementScale = tracking.bodyMovementScale;
+      renderedPose.ParamAngleY = softClampHeadAngle(renderedPose.ParamAngleY, tracking.headTurnMaxY);
       const transform = { x: avatar.x - avatar.pivot.x * avatar.scale.x, y: avatar.y - avatar.pivot.y * avatar.scale.y,
         scaleX: avatar.scale.x * profiles.headLayer.scale.x, scaleY: avatar.scale.y * profiles.headLayer.scale.y,
         resolution: app.renderer.resolution };
@@ -388,6 +397,7 @@ async function load() {
   });
   connectMotion(output ? observeOutput(app, viewerVersion, () => ({
     meshMode: profileMeshMode, profileVertices: profiles?.vertexCount ?? 0,
+    obsScene, avatarTransform: app.view.style.transform,
   })) : undefined);
   camera.addEventListener("click", () => changeCamera(cameraState === "ready" ? "stop" : "start"));
   calibrate.addEventListener("click", () => changeCamera("calibrate"));

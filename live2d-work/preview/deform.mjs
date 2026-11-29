@@ -23,7 +23,8 @@ export function frontTorso(pose, time) {
   const left = pose.ParamShoulderLeft;
   const right = pose.ParamShoulderRight;
   const yaw = pose.ParamBodyAngleX / 10;
-  const breath = .5 - .5 * Math.cos(time * 2 * Math.PI / 4300);
+  const bodyMovementScale = clamp(pose.bodyMovementScale ?? 1, 0, 1);
+  const breath = (.5 - .5 * Math.cos(time * 2 * Math.PI / 4300)) * bodyMovementScale;
   const lift = (left + right) * .023 + breath * .020;
   const shear = (left - right) * .010 + yaw * .062;
   const height = pose.ParamBodyAngleY * .00228;
@@ -218,9 +219,10 @@ export function createDeformer(core) {
       pendantSpeed += ((swingTarget - pendantAngle) * 145 - pendantSpeed * 13) * step;
       pendantAngle += pendantSpeed * step;
     }
-    const swing = clamp(pendantAngle, -.36, .36);
+    const bodyMovementScale = clamp(pose.bodyMovementScale ?? 1, 0, 1);
+    const swing = clamp(pendantAngle, -.36, .36) * bodyMovementScale;
     const swingCos = Math.cos(swing), swingSin = Math.sin(swing);
-    const pendantLift = .010 * hairNod + .004 * (left + right);
+    const pendantLift = (.010 * hairNod + .004 * (left + right)) * bodyMovementScale;
     const mouthX = middle(vertices(mouth), 0);
     const mouthY = middle(vertices(mouth), 1);
     const mouthForm = pose.ParamMouthForm;
@@ -271,7 +273,8 @@ export function createDeformer(core) {
       const source = part.neck ? part.rest : vertices(index);
       const registration = bodyTurn < 0 ? part.turnLeft : part.turnRight;
       for (let i = 0; i < source.length; i += 2) {
-        let x = source[i], y = source[i + 1];
+        let x = part.rest[i] + (source[i] - part.rest[i]) * bodyMovementScale;
+        let y = part.rest[i + 1] + (source[i + 1] - part.rest[i + 1]) * bodyMovementScale;
         const weight = part.weights[i / 2];
         if (part.jewelry && weight > 0) {
           const dx = x - .004, dy = y - .079;
@@ -281,7 +284,7 @@ export function createDeformer(core) {
         const taper = part.neck ? smoothstep(.042, .104, y) * (1 - smoothstep(.121, .171, y)) : 0;
         let nextX = x * torsoWidth + (y - waist) * torsoShear;
         let nextY = y + (y - waist) * shoulderLift + x * shoulderTilt + bodyLift;
-        const collarWeight = part.collarWeights[i / 2];
+        const collarWeight = part.collarWeights[i / 2] * (part.neck ? 1 : bodyMovementScale);
         if (collarWeight > 0) {
           if (jaw) {
             const dx = x - jaw.x, dy = y - jaw.y;

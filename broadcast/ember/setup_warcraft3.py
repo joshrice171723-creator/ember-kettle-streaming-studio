@@ -6,6 +6,12 @@ import os
 from pathlib import Path
 
 
+HERO_NIGHT_CSS = """
+body{background:#000 url("hero-wars-night.png") center/cover no-repeat}
+.portrait{border:0;background:#000}
+"""
+
+
 def make_collection(original, artwork):
     data = copy.deepcopy(original)
     names = {
@@ -58,9 +64,11 @@ def main():
     scenes = Path(os.environ["APPDATA"]) / "obs-studio" / "basic" / "scenes"
     original = scenes / "WoW_Forge.json"
     target = scenes / "Warcraft_III_Reforged.json"
+    night_art = artwork / "hero-wars-night.png"
+    original_night_art = Path(__file__).with_name("hero-wars-night.png")
     copies = [(artwork / "desk.html", artwork / "warcraft3-desk.html"),
               (artwork / "forge.html", artwork / "warcraft3-forge.html")]
-    for path in [target, *(destination for _, destination in copies)]:
+    for path in [target, night_art, *(destination for _, destination in copies)]:
         if path.exists():
             raise FileExistsError(f"Refusing to overwrite {path}")
 
@@ -73,10 +81,14 @@ def main():
         if "<h1>Ember Kettle</h1>" not in text:
             raise ValueError(f"Expected streamer label missing from {source}")
         text = text.replace("WORLD OF WARCRAFT", "WARCRAFT 3: HERO WARS")
-        text = text.replace("<h1>Ember Kettle</h1>", "<h1>joshriceplays171723</h1>")
+        text = text.replace("<h1>Ember Kettle</h1>", "<h1>Boromar</h1>")
         text = text.replace("Raid chat", "Twitch chat").replace("Raid desk", "Hero Wars desk")
+        if text.count("</style>") != 1:
+            raise ValueError(f"Expected one style block in {source}")
+        text = text.replace("</style>", HERO_NIGHT_CSS + "</style>", 1)
         new_art.append((destination, text))
 
+    night_art.write_bytes(original_night_art.read_bytes())
     for destination, text in new_art:
         destination.write_text(text, encoding="utf-8")
     target.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")

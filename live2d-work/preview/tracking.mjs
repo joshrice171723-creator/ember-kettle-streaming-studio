@@ -29,6 +29,7 @@ export const trackingDefaults = {
   turnRange: 45,
   swivelRange: 45,
   smoothing: .45,
+  headMovementScale: 1,
   bodyMovementScale: 1,
   lipGain: 1,
   noiseGate: -48,
@@ -181,6 +182,11 @@ export function limitBodyMovement(pose, scale = 1) {
     "ParamShoulderLeft", "ParamShoulderRight"]) {
     pose[id] *= strength;
   }
+}
+
+export function limitHeadMovement(pose, scale = 1) {
+  const strength = clamp(scale);
+  for (const id of ["ParamAngleX", "ParamAngleY", "ParamAngleZ"]) pose[id] *= strength;
 }
 
 export function speechMouth(visible, voice, gain = 1, visualConfidence = 1) {

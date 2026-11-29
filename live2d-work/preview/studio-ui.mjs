@@ -20,6 +20,7 @@ const fields = {
   turnRange: degrees,
   swivelRange: degrees,
   smoothing: percent,
+  headMovementScale: percent,
   bodyMovementScale: percent,
   lipGain: percent,
   noiseGate: value => `${value} dBFS`,
