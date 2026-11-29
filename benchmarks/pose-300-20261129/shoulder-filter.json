@@ -1,0 +1,78 @@
+{
+  "scope": "Synthetic shoulder samples at 150 ms intervals. This does not measure a live camera.",
+  "smoothing": 0.45,
+  "rawRms": 0.10000000000000002,
+  "filteredRms": 0.06680798535361807,
+  "rmsReductionPercent": 33.19201464638195,
+  "deliberateLift": {
+    "meters": 0.054,
+    "raw": 0.8,
+    "filtered": 0.7527316626206412
+  },
+  "rows": [
+    {
+      "timeMs": 150,
+      "meters": 0.012,
+      "raw": 0.1,
+      "filtered": 0.07679038542649397
+    },
+    {
+      "timeMs": 300,
+      "meters": -0.012,
+      "raw": -0.1,
+      "filtered": -0.06446817926498855
+    },
+    {
+      "timeMs": 450,
+      "meters": 0.012,
+      "raw": 0.1,
+      "filtered": 0.0657669757677449
+    },
+    {
+      "timeMs": 600,
+      "meters": -0.012,
+      "raw": -0.1,
+      "filtered": -0.06578921210602806
+    },
+    {
+      "timeMs": 750,
+      "meters": 0.012,
+      "raw": 0.1,
+      "filtered": 0.06571367794557373
+    },
+    {
+      "timeMs": 900,
+      "meters": -0.012,
+      "raw": -0.1,
+      "filtered": -0.06574656107743385
+    },
+    {
+      "timeMs": 1050,
+      "meters": 0.012,
+      "raw": 0.1,
+      "filtered": 0.06573556521199689
+    },
+    {
+      "timeMs": 1200,
+      "meters": -0.012,
+      "raw": -0.1,
+      "filtered": -0.06573885965873583
+    },
+    {
+      "timeMs": 1350,
+      "meters": 0.012,
+      "raw": 0.1,
+      "filtered": 0.06573793020565838
+    },
+    {
+      "timeMs": 1500,
+      "meters": -0.012,
+      "raw": -0.1,
+      "filtered": -0.06573818276994112
+    }
+  ],
+  "sources": {
+    "trackingSha256": "12fcc3c817b00ce2eb5c2ec131d7dca80a91bff7393585fcda5dfbb2217a2123",
+    "cameraSha256": "4734ed164af3184098eb94eb9ba3211e1793c70810168c395b67cfa262522c91"
+  }
+}

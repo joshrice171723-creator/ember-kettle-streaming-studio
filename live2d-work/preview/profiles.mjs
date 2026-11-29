@@ -201,7 +201,7 @@ function poseLayer(part, frame, heading, opacity) {
     } else {
       x += restX * frame.breath * .019 + weight.pendant * frame.pendantX;
       const shoulder = frame.shoulders[0] + (frame.shoulders[1] - frame.shoulders[0]) * smooth(-200, 200, restX);
-      y += weight.pendant * frame.pendantY - weight.shoulder * (frame.breath * 9 + shoulder * 17);
+      y += weight.pendant * frame.pendantY - weight.shoulder * (frame.breath * 9 + shoulder * 24);
     }
     const dx = x - pivotX, dy = y - pivotY;
     result[0] = pivotX + dx * cos - dy * sin;

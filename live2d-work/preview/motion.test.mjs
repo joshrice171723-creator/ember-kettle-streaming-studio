@@ -89,6 +89,49 @@ test("camera calibration and mouth authority use source time through delayed del
   assert.equal(controller.snapshot().pose.ParamMouthOpenY, 0, "A current closure must regain authority.");
 });
 
+test("shoulder tracking reduces rest jitter and follows a deliberate lift", t => {
+  const child = new EventEmitter();
+  child.stdin = new PassThrough();
+  child.stdout = new PassThrough();
+  let clock = 1800000000000;
+  t.mock.method(childProcess, "spawn", () => child);
+  t.mock.method(Date, "now", () => clock);
+  syncBuiltinESMExports();
+  const controller = cameraController("unused", "unused", () => {}, { ...trackingDefaults, microphone: false });
+  t.after(() => {
+    controller.stop();
+    child.emit("close", 0);
+    child.stdout.end();
+    child.stdin.destroy();
+    t.mock.restoreAll();
+    syncBuiltinESMExports();
+  });
+  const emit = packet => child.stdout.write(JSON.stringify(packet) + "\n");
+  const sample = right => {
+    clock += 150;
+    emit({ event: "shoulders", left: 0, right, turn: 0, tilt: 0, height: .5, processing_ms: 20 });
+  };
+  controller.start();
+  emit({ event: "ready" });
+  for (let i = 0; i < 4; i++) sample(0);
+  assert.equal(controller.snapshot().shoulders, true);
+  let rawJitter = 0, filteredJitter = 0;
+  for (let i = 0; i < 10; i++) {
+    sample(i % 2 ? -.012 : .012);
+    const frame = controller.snapshot();
+    rawJitter += frame.rawPose.ParamShoulderLeft ** 2;
+    filteredJitter += frame.pose.ParamShoulderLeft ** 2;
+  }
+  assert.ok(filteredJitter < rawJitter * .8, "Rest jitter should decrease.");
+  sample(.054);
+  assert.ok(controller.snapshot().pose.ParamShoulderLeft > .55, "A deliberate lift should remain responsive.");
+  assert.equal(controller.snapshot().pose.ParamShoulderRight, 0);
+  controller.configure({ ...trackingDefaults, microphone: false, mirror: false });
+  assert.ok(controller.snapshot().pose.ParamShoulderRight > .55, "Mirror settings should select the other side.");
+  clock += 1000;
+  assert.equal(controller.snapshot().pose.ParamShoulderRight, 0, "Lost shoulder tracking must fade to rest.");
+});
+
 function multiply(a, b) {
   return Array.from({ length: 9 }, (_, i) => {
     const row = 3 * Math.floor(i / 3), col = i % 3;
@@ -212,6 +255,18 @@ test("opposing full head and chair turns share the excessive rotation across the
     const profile = { ...neutralPose, ParamAngleX: 90 * sign };
     coupleOpposingTurns(profile);
     assert.equal(profile.ParamAngleX, 90 * sign);
+  }
+});
+
+test("a full chair swivel limits the neck twist when the head faces forward", () => {
+  for (const sign of [-1, 1]) {
+    for (const head of [0, 5 * sign]) {
+      const pose = { ...neutralPose, ParamAngleX: head, ParamBodyAngleX: 10 * sign };
+      coupleOpposingTurns(pose);
+      assert.ok(Math.abs(pose.ParamAngleX - pose.ParamBodyAngleX * 9) <= 84,
+        "A forward-facing head must not leave the neck twisted through 90 degrees.");
+      assert.ok(pose.ParamBodyAngleX * sign > 8.5, "The body must retain its side view.");
+    }
   }
 });
 

@@ -1,6 +1,6 @@
 import { spawn } from "node:child_process";
 import { createInterface } from "node:readline";
-import { adaptiveFilter, bodyFollow, faceToPose, headAngleFilter, headMotion, medianFace, neutralPose, shouldersToPose,
+import { adaptiveFilter, bodyFollow, faceToPose, headAngleFilter, headMotion, medianFace, neutralPose, shoulderLift, shouldersToPose,
   speechMouth, trackingDefaults, trackingWeight } from "./tracking.mjs";
 
 const channels = ["blinkLeft", "blinkRight", "gazeX", "gazeY", "jaw",
@@ -23,6 +23,7 @@ export function cameraController(python, script, onMotion, settings = trackingDe
   let visualFeatures, lastFullFace;
   let recentShoulders = 0;
   let recentVoice = 0;
+  /** @type {number | null} */
   let processingMs = null;
   let frameReport;
   let faceSamples = [];
@@ -31,6 +32,7 @@ export function cameraController(python, script, onMotion, settings = trackingDe
   let shoulderCenter;
   let lastShoulders;
   let filteredShoulders;
+  /** @type {number | null} */
   let shoulderMs = null;
   let pose = neutralPose;
   let rawFace = neutralPose;
@@ -41,6 +43,8 @@ export function cameraController(python, script, onMotion, settings = trackingDe
   const torsoFollow = bodyFollow();
   let headFilters = headChannels.map(headAngleFilter);
   let shoulderFilter = adaptiveFilter(.12);
+  let shoulderLiftFilters = [headAngleFilter(), headAngleFilter()];
+  let filteredLifts;
 
   function calibrate() {
     if (!worker || state === "stopping") return;
@@ -56,6 +60,8 @@ export function cameraController(python, script, onMotion, settings = trackingDe
     torsoFollow.reset();
     headFilters = headChannels.map(headAngleFilter);
     shoulderFilter = adaptiveFilter(.12);
+    shoulderLiftFilters = [headAngleFilter(), headAngleFilter()];
+    filteredLifts = undefined;
     filteredShoulders = lastShoulders = undefined;
     onMotion();
   }
@@ -139,7 +145,12 @@ export function cameraController(python, script, onMotion, settings = trackingDe
           shoulderSamples.push(lastShoulders);
           if (shoulderSamples.length >= 4) shoulderCenter = medianFace(shoulderSamples);
         }
-        filteredShoulders = { ...lastShoulders, turn: shoulderFilter(sample.turn, now - shoulderMs, settings.smoothing) };
+        const capturedAt = now - (shoulderMs ?? 0);
+        filteredShoulders = { ...lastShoulders, turn: shoulderFilter(sample.turn, capturedAt, settings.smoothing) };
+        if (shoulderCenter) {
+          filteredLifts = ["left", "right"].map((side, index) => shoulderLiftFilters[index](
+            shoulderLift(lastShoulders[side], shoulderCenter[side]), capturedAt, settings.smoothing));
+        }
         break;
       case "face_flow": {
         const measured = sample.face;
@@ -251,6 +262,10 @@ export function cameraController(python, script, onMotion, settings = trackingDe
     if (active && shoulderCenter && filteredShoulders) {
       const weight = trackingWeight(now - recentShoulders, 440, 450);
       const body = shouldersToPose(filteredShoulders, shoulderCenter, settings);
+      if (filteredLifts) {
+        body.ParamShoulderLeft = filteredLifts[settings.mirror ? 1 : 0];
+        body.ParamShoulderRight = filteredLifts[settings.mirror ? 0 : 1];
+      }
       for (const [id, value] of Object.entries(body)) motion[id] = value * weight;
       if (shoulders) Object.assign(rawPose, shouldersToPose(lastShoulders, shoulderCenter, settings));
     }

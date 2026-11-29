@@ -1,0 +1,1268 @@
+{
+  "scope": "CPU-only actual profile meshes, paint-alpha-filtered mouth/chin triangle centroids.",
+  "limitations": [
+    "This checks geometry. Pixel colour, compositing filters, visual continuity and timing need separate rendered checks.",
+    "Mouth/chin sample vertices are nearest grid vertices, not manually authored anatomical anchors."
+  ],
+  "acceptance": {
+    "invertedTriangles": 0,
+    "minimumLowerFaceLengthRatio": 0.55
+  },
+  "before": {
+    "sourceSha256": "96e80c78013b1e5b346af8292078ac12cfa5c223a3a409457a9c479adb76e783",
+    "samples": [
+      {
+        "name": "left down roll",
+        "yaw": -65,
+        "pitch": -28,
+        "roll": -22,
+        "view": "left45",
+        "opacity": 0.9560215216448927,
+        "triangles": 316,
+        "inverted": 0,
+        "smallestAreaRatio": 0.7204468630180982,
+        "lowerFaceLengthRatio": 0.9154273418766249,
+        "lowerFaceRestPixels": 59.20001220703125,
+        "lowerFacePosedPixels": 54.19330981374636,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          535,
+          532
+        ],
+        "sourceChin": [
+          535,
+          591.2000122070312
+        ],
+        "posedLip": [
+          544.1439819335938,
+          620.728515625
+        ],
+        "posedChin": [
+          563.4251098632812,
+          671.3758544921875
+        ]
+      },
+      {
+        "name": "left down roll",
+        "yaw": -65,
+        "pitch": -28,
+        "roll": -22,
+        "view": "left90",
+        "opacity": 0.04397847835510728,
+        "triangles": 273,
+        "inverted": 0,
+        "smallestAreaRatio": 0.7521054448374127,
+        "lowerFaceLengthRatio": 0.9515139428701322,
+        "lowerFaceRestPixels": 61.9000244140625,
+        "lowerFacePosedPixels": 58.898736293982054,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          490.6000061035156,
+          515.2999877929688
+        ],
+        "sourceChin": [
+          490.6000061035156,
+          577.2000122070312
+        ],
+        "posedLip": [
+          555.6691284179688,
+          617.49609375
+        ],
+        "posedChin": [
+          578.9039306640625,
+          671.6182250976562
+        ]
+      },
+      {
+        "name": "right down roll",
+        "yaw": 65,
+        "pitch": -28,
+        "roll": 22,
+        "view": "right45",
+        "opacity": 0.9560215216448927,
+        "triangles": 320,
+        "inverted": 0,
+        "smallestAreaRatio": 0.7133529871457779,
+        "lowerFaceLengthRatio": 0.916462548999553,
+        "lowerFaceRestPixels": 60.79998779296875,
+        "lowerFacePosedPixels": 55.72091179188585,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          805.6666870117188,
+          532
+        ],
+        "sourceChin": [
+          805.6666870117188,
+          592.7999877929688
+        ],
+        "posedLip": [
+          795.6779174804688,
+          622.1683959960938
+        ],
+        "posedChin": [
+          775.838134765625,
+          674.2376098632812
+        ]
+      },
+      {
+        "name": "right down roll",
+        "yaw": 65,
+        "pitch": -28,
+        "roll": 22,
+        "view": "right90",
+        "opacity": 0.04397847835510728,
+        "triangles": 296,
+        "inverted": 0,
+        "smallestAreaRatio": 0.7652364537436112,
+        "lowerFaceLengthRatio": 0.9517756413719258,
+        "lowerFaceRestPixels": 53.3333740234375,
+        "lowerFacePosedPixels": 50.761406267686034,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          854,
+          520.3333129882812
+        ],
+        "sourceChin": [
+          854,
+          573.6666870117188
+        ],
+        "posedLip": [
+          789.5767211914062,
+          626.3544311523438
+        ],
+        "posedChin": [
+          769.0789184570312,
+          672.793212890625
+        ]
+      },
+      {
+        "name": "left up roll",
+        "yaw": -65,
+        "pitch": 28,
+        "roll": -22,
+        "view": "left45",
+        "opacity": 0.9560215216448927,
+        "triangles": 316,
+        "inverted": 0,
+        "smallestAreaRatio": 0.8249438799338091,
+        "lowerFaceLengthRatio": 1.0590526676858487,
+        "lowerFaceRestPixels": 59.20001220703125,
+        "lowerFacePosedPixels": 62.69593085489125,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          535,
+          532
+        ],
+        "sourceChin": [
+          535,
+          591.2000122070312
+        ],
+        "posedLip": [
+          528.5291748046875,
+          454.04058837890625
+        ],
+        "posedChin": [
+          510.91546630859375,
+          514.2114868164062
+        ]
+      },
+      {
+        "name": "left up roll",
+        "yaw": -65,
+        "pitch": 28,
+        "roll": -22,
+        "view": "left90",
+        "opacity": 0.04397847835510728,
+        "triangles": 273,
+        "inverted": 0,
+        "smallestAreaRatio": 0.8887450500971036,
+        "lowerFaceLengthRatio": 1.0986149467500936,
+        "lowerFaceRestPixels": 61.9000244140625,
+        "lowerFacePosedPixels": 68.00429202548477,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          490.6000061035156,
+          515.2999877929688
+        ],
+        "sourceChin": [
+          490.6000061035156,
+          577.2000122070312
+        ],
+        "posedLip": [
+          539.9784545898438,
+          456.6362609863281
+        ],
+        "posedChin": [
+          523.2189331054688,
+          522.5430297851562
+        ]
+      },
+      {
+        "name": "right up roll",
+        "yaw": 65,
+        "pitch": 28,
+        "roll": 22,
+        "view": "right45",
+        "opacity": 0.9560215216448927,
+        "triangles": 320,
+        "inverted": 0,
+        "smallestAreaRatio": 0.8371131405436972,
+        "lowerFaceLengthRatio": 1.0579818502134732,
+        "lowerFaceRestPixels": 60.79998779296875,
+        "lowerFacePosedPixels": 64.32528357816166,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          805.6666870117188,
+          532
+        ],
+        "sourceChin": [
+          805.6666870117188,
+          592.7999877929688
+        ],
+        "posedLip": [
+          811.4174194335938,
+          452.9893493652344
+        ],
+        "posedChin": [
+          829.4739990234375,
+          514.7283325195312
+        ]
+      },
+      {
+        "name": "right up roll",
+        "yaw": 65,
+        "pitch": 28,
+        "roll": 22,
+        "view": "right90",
+        "opacity": 0.04397847835510728,
+        "triangles": 296,
+        "inverted": 0,
+        "smallestAreaRatio": 0.8992531429973771,
+        "lowerFaceLengthRatio": 1.099557684277241,
+        "lowerFaceRestPixels": 53.3333740234375,
+        "lowerFacePosedPixels": 58.643121235902896,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          854,
+          520.3333129882812
+        ],
+        "sourceChin": [
+          854,
+          573.6666870117188
+        ],
+        "posedLip": [
+          808.8993530273438,
+          458.6389465332031
+        ],
+        "posedChin": [
+          822.8523559570312,
+          515.5979614257812
+        ]
+      },
+      {
+        "name": "left down counter-roll",
+        "yaw": -65,
+        "pitch": -28,
+        "roll": 22,
+        "view": "left45",
+        "opacity": 0.9560215216448927,
+        "triangles": 316,
+        "inverted": 0,
+        "smallestAreaRatio": 0.7204415507504548,
+        "lowerFaceLengthRatio": 0.9154367783214769,
+        "lowerFaceRestPixels": 59.20001220703125,
+        "lowerFacePosedPixels": 54.19386845139679,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          535,
+          532
+        ],
+        "sourceChin": [
+          535,
+          591.2000122070312
+        ],
+        "posedLip": [
+          538.7037963867188,
+          603.1174926757812
+        ],
+        "posedChin": [
+          552.8416748046875,
+          655.4347534179688
+        ]
+      },
+      {
+        "name": "left down counter-roll",
+        "yaw": -65,
+        "pitch": -28,
+        "roll": 22,
+        "view": "left90",
+        "opacity": 0.04397847835510728,
+        "triangles": 273,
+        "inverted": 0,
+        "smallestAreaRatio": 0.7521014889688185,
+        "lowerFaceLengthRatio": 0.9515141122912163,
+        "lowerFaceRestPixels": 61.9000244140625,
+        "lowerFacePosedPixels": 58.898746781151296,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          490.6000061035156,
+          515.2999877929688
+        ],
+        "sourceChin": [
+          490.6000061035156,
+          577.2000122070312
+        ],
+        "posedLip": [
+          550.4937744140625,
+          601.0496826171875
+        ],
+        "posedChin": [
+          568.2192993164062,
+          657.2178955078125
+        ]
+      },
+      {
+        "name": "right down counter-roll",
+        "yaw": 65,
+        "pitch": -28,
+        "roll": -22,
+        "view": "right45",
+        "opacity": 0.9560215216448927,
+        "triangles": 320,
+        "inverted": 0,
+        "smallestAreaRatio": 0.7309272021440418,
+        "lowerFaceLengthRatio": 0.9164790890236988,
+        "lowerFaceRestPixels": 60.79998779296875,
+        "lowerFacePosedPixels": 55.72191742515201,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          805.6666870117188,
+          532
+        ],
+        "sourceChin": [
+          805.6666870117188,
+          592.7999877929688
+        ],
+        "posedLip": [
+          801.2425537109375,
+          604.1692504882812
+        ],
+        "posedChin": [
+          786.6905517578125,
+          657.9574584960938
+        ]
+      },
+      {
+        "name": "right down counter-roll",
+        "yaw": 65,
+        "pitch": -28,
+        "roll": -22,
+        "view": "right90",
+        "opacity": 0.04397847835510728,
+        "triangles": 296,
+        "inverted": 0,
+        "smallestAreaRatio": 0.7652351600919113,
+        "lowerFaceLengthRatio": 0.9517759539030272,
+        "lowerFaceRestPixels": 53.3333740234375,
+        "lowerFacePosedPixels": 50.761422936024154,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          854,
+          520.3333129882812
+        ],
+        "sourceChin": [
+          854,
+          573.6666870117188
+        ],
+        "posedLip": [
+          795.5888671875,
+          608.9425048828125
+        ],
+        "posedChin": [
+          779.821044921875,
+          657.19287109375
+        ]
+      },
+      {
+        "name": "left quarter neutral",
+        "yaw": -45,
+        "pitch": 0,
+        "roll": 0,
+        "view": "left45",
+        "opacity": 1,
+        "triangles": 316,
+        "inverted": 0,
+        "smallestAreaRatio": 0.9702370909433304,
+        "lowerFaceLengthRatio": 0.9982963687413795,
+        "lowerFaceRestPixels": 59.20001220703125,
+        "lowerFacePosedPixels": 59.09915721572464,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          535,
+          532
+        ],
+        "sourceChin": [
+          535,
+          591.2000122070312
+        ],
+        "posedLip": [
+          537.8552856445312,
+          519.418212890625
+        ],
+        "posedChin": [
+          537.6732788085938,
+          578.51708984375
+        ]
+      },
+      {
+        "name": "right quarter neutral",
+        "yaw": 45,
+        "pitch": 0,
+        "roll": 0,
+        "view": "right45",
+        "opacity": 1,
+        "triangles": 320,
+        "inverted": 0,
+        "smallestAreaRatio": 0.9728628870001694,
+        "lowerFaceLengthRatio": 0.9982832284432008,
+        "lowerFaceRestPixels": 60.79998779296875,
+        "lowerFacePosedPixels": 60.69560810327204,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          805.6666870117188,
+          532
+        ],
+        "sourceChin": [
+          805.6666870117188,
+          592.7999877929688
+        ],
+        "posedLip": [
+          802.8960571289062,
+          519.418212890625
+        ],
+        "posedChin": [
+          803.1041259765625,
+          580.1134643554688
+        ]
+      },
+      {
+        "name": "left intermediate neutral",
+        "yaw": -33,
+        "pitch": 0,
+        "roll": 0,
+        "view": "left45",
+        "opacity": 0.307266348586352,
+        "triangles": 316,
+        "inverted": 0,
+        "smallestAreaRatio": 0.6734487131039198,
+        "lowerFaceLengthRatio": 0.9815190657261941,
+        "lowerFaceRestPixels": 59.20001220703125,
+        "lowerFacePosedPixels": 58.105940672424595,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          535,
+          532
+        ],
+        "sourceChin": [
+          535,
+          591.2000122070312
+        ],
+        "posedLip": [
+          568.4979858398438,
+          534.41650390625
+        ],
+        "posedChin": [
+          565.6957397460938,
+          592.454833984375
+        ]
+      },
+      {
+        "name": "right intermediate neutral",
+        "yaw": 33,
+        "pitch": 0,
+        "roll": 0,
+        "view": "right45",
+        "opacity": 0.307266348586352,
+        "triangles": 320,
+        "inverted": 0,
+        "smallestAreaRatio": 0.6951712176912954,
+        "lowerFaceLengthRatio": 0.9816534021415907,
+        "lowerFaceRestPixels": 60.79998779296875,
+        "lowerFacePosedPixels": 59.68451486713496,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          805.6666870117188,
+          532
+        ],
+        "sourceChin": [
+          805.6666870117188,
+          592.7999877929688
+        ],
+        "posedLip": [
+          773.0087280273438,
+          534.41650390625
+        ],
+        "posedChin": [
+          776.2421875,
+          594.0133666992188
+        ]
+      },
+      {
+        "name": "left intermediate tilted",
+        "yaw": -33,
+        "pitch": -15,
+        "roll": -15,
+        "view": "left45",
+        "opacity": 0.307266348586352,
+        "triangles": 316,
+        "inverted": 0,
+        "smallestAreaRatio": 0.5811633325671735,
+        "lowerFaceLengthRatio": 0.9160160726707555,
+        "lowerFaceRestPixels": 59.20001220703125,
+        "lowerFacePosedPixels": 54.22816268394555,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          535,
+          532
+        ],
+        "sourceChin": [
+          535,
+          591.2000122070312
+        ],
+        "posedLip": [
+          584.6007690429688,
+          590.8687133789062
+        ],
+        "posedChin": [
+          597.744873046875,
+          643.4797973632812
+        ]
+      },
+      {
+        "name": "right intermediate tilted",
+        "yaw": 33,
+        "pitch": 15,
+        "roll": 15,
+        "view": "right45",
+        "opacity": 0.307266348586352,
+        "triangles": 320,
+        "inverted": 0,
+        "smallestAreaRatio": 0.7305219094878381,
+        "lowerFaceLengthRatio": 1.046160008675231,
+        "lowerFaceRestPixels": 60.79998779296875,
+        "lowerFacePosedPixels": 63.60651575694612,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          805.6666870117188,
+          532
+        ],
+        "sourceChin": [
+          805.6666870117188,
+          592.7999877929688
+        ],
+        "posedLip": [
+          773.03955078125,
+          536.9746704101562
+        ],
+        "posedChin": [
+          771.3352661132812,
+          600.558349609375
+        ]
+      },
+      {
+        "name": "left intermediate speaking",
+        "yaw": -33,
+        "pitch": 0,
+        "roll": 0,
+        "view": "left45",
+        "opacity": 0.307266348586352,
+        "triangles": 316,
+        "inverted": 0,
+        "smallestAreaRatio": 0.5913812905243289,
+        "lowerFaceLengthRatio": 1.1197174257721028,
+        "lowerFaceRestPixels": 59.20001220703125,
+        "lowerFacePosedPixels": 66.28728527413409,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          535,
+          532
+        ],
+        "sourceChin": [
+          535,
+          591.2000122070312
+        ],
+        "posedLip": [
+          568.4979858398438,
+          535.4586791992188
+        ],
+        "posedChin": [
+          565.6957397460938,
+          601.6867065429688
+        ]
+      },
+      {
+        "name": "right intermediate speaking",
+        "yaw": 33,
+        "pitch": 0,
+        "roll": 0,
+        "view": "right45",
+        "opacity": 0.307266348586352,
+        "triangles": 320,
+        "inverted": 0,
+        "smallestAreaRatio": 0.631880435579565,
+        "lowerFaceLengthRatio": 1.1116140393830365,
+        "lowerFaceRestPixels": 60.79998779296875,
+        "lowerFacePosedPixels": 67.5861200249813,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          805.6666870117188,
+          532
+        ],
+        "sourceChin": [
+          805.6666870117188,
+          592.7999877929688
+        ],
+        "posedLip": [
+          773.0087280273438,
+          535.5960693359375
+        ],
+        "posedChin": [
+          776.2421875,
+          603.1047973632812
+        ]
+      }
+    ],
+    "invertedTriangles": 0,
+    "minimumLowerFaceLengthRatio": 0.9154273418766249,
+    "pass": true
+  },
+  "beforeSource": "Rerun from the supplied module.",
+  "current": {
+    "sourceSha256": "20633d06237567d1a2b49155a2f69dae4fcdaf56bd13c52ef17926fb244ab1c1",
+    "samples": [
+      {
+        "name": "left down roll",
+        "yaw": -65,
+        "pitch": -28,
+        "roll": -22,
+        "view": "left45",
+        "opacity": 0.9560215216448927,
+        "triangles": 101,
+        "inverted": 0,
+        "smallestAreaRatio": 0.7532262672556115,
+        "lowerFaceLengthRatio": 0.9161837811281247,
+        "lowerFaceRestPixels": 59.20001220703125,
+        "lowerFacePosedPixels": 54.23809102666903,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          535,
+          541.8666381835938
+        ],
+        "sourceChin": [
+          535,
+          601.066650390625
+        ],
+        "posedLip": [
+          547.4846801757812,
+          629.080810546875
+        ],
+        "posedChin": [
+          566.6065063476562,
+          679.8363647460938
+        ]
+      },
+      {
+        "name": "left down roll",
+        "yaw": -65,
+        "pitch": -28,
+        "roll": -22,
+        "view": "left90",
+        "opacity": 0.04397847835510728,
+        "triangles": 81,
+        "inverted": 0,
+        "smallestAreaRatio": 0.7531581790508114,
+        "lowerFaceLengthRatio": 0.9500834453230169,
+        "lowerFaceRestPixels": 61.9000244140625,
+        "lowerFacePosedPixels": 58.81018846089136,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          499.6666564941406,
+          515.2999877929688
+        ],
+        "sourceChin": [
+          499.6666564941406,
+          577.2000122070312
+        ],
+        "posedLip": [
+          567.1399536132812,
+          613.0457763671875
+        ],
+        "posedChin": [
+          589.997314453125,
+          667.2322998046875
+        ]
+      },
+      {
+        "name": "right down roll",
+        "yaw": 65,
+        "pitch": -28,
+        "roll": 22,
+        "view": "right45",
+        "opacity": 0.9560215216448927,
+        "triangles": 96,
+        "inverted": 0,
+        "smallestAreaRatio": 0.7387997545353169,
+        "lowerFaceLengthRatio": 0.9166654368956975,
+        "lowerFaceRestPixels": 60.800048828125,
+        "lowerFacePosedPixels": 55.73330332231294,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          805.6666870117188,
+          521.8666381835938
+        ],
+        "sourceChin": [
+          805.6666870117188,
+          582.6666870117188
+        ],
+        "posedLip": [
+          800.3453369140625,
+          613.9520874023438
+        ],
+        "posedChin": [
+          779.1368408203125,
+          665.4923706054688
+        ]
+      },
+      {
+        "name": "right down roll",
+        "yaw": 65,
+        "pitch": -28,
+        "roll": 22,
+        "view": "right90",
+        "opacity": 0.04397847835510728,
+        "triangles": 88,
+        "inverted": 0,
+        "smallestAreaRatio": 0.7822738398977029,
+        "lowerFaceLengthRatio": 0.9479548530956394,
+        "lowerFaceRestPixels": 64.00003051757812,
+        "lowerFacePosedPixels": 60.66913952740721,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          854,
+          509.6666564941406
+        ],
+        "sourceChin": [
+          854,
+          573.6666870117188
+        ],
+        "posedLip": [
+          791.2543334960938,
+          616.322021484375
+        ],
+        "posedChin": [
+          769.0789184570312,
+          672.793212890625
+        ]
+      },
+      {
+        "name": "left up roll",
+        "yaw": -65,
+        "pitch": 28,
+        "roll": -22,
+        "view": "left45",
+        "opacity": 0.9560215216448927,
+        "triangles": 101,
+        "inverted": 0,
+        "smallestAreaRatio": 0.8609966934218218,
+        "lowerFaceLengthRatio": 1.0571355056891494,
+        "lowerFaceRestPixels": 59.20001220703125,
+        "lowerFacePosedPixels": 62.5824348412838,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          535,
+          541.8666381835938
+        ],
+        "sourceChin": [
+          535,
+          601.066650390625
+        ],
+        "posedLip": [
+          525.7227172851562,
+          464.1658630371094
+        ],
+        "posedChin": [
+          507.98529052734375,
+          524.1820678710938
+        ]
+      },
+      {
+        "name": "left up roll",
+        "yaw": -65,
+        "pitch": 28,
+        "roll": -22,
+        "view": "left90",
+        "opacity": 0.04397847835510728,
+        "triangles": 81,
+        "inverted": 0,
+        "smallestAreaRatio": 0.889054749267281,
+        "lowerFaceLengthRatio": 1.0997399281611184,
+        "lowerFaceRestPixels": 61.9000244140625,
+        "lowerFacePosedPixels": 68.07392840229257,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          499.6666564941406,
+          515.2999877929688
+        ],
+        "sourceChin": [
+          499.6666564941406,
+          577.2000122070312
+        ],
+        "posedLip": [
+          551.835693359375,
+          459.9212341308594
+        ],
+        "posedChin": [
+          534.6941528320312,
+          525.8016357421875
+        ]
+      },
+      {
+        "name": "right up roll",
+        "yaw": 65,
+        "pitch": 28,
+        "roll": 22,
+        "view": "right45",
+        "opacity": 0.9560215216448927,
+        "triangles": 96,
+        "inverted": 0,
+        "smallestAreaRatio": 0.843171862884754,
+        "lowerFaceLengthRatio": 1.062272774559954,
+        "lowerFaceRestPixels": 60.800048828125,
+        "lowerFacePosedPixels": 64.58623656203302,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          805.6666870117188,
+          521.8666381835938
+        ],
+        "sourceChin": [
+          805.6666870117188,
+          582.6666870117188
+        ],
+        "posedLip": [
+          809.7356567382812,
+          442.1253967285156
+        ],
+        "posedChin": [
+          826.4530029296875,
+          504.5105895996094
+        ]
+      },
+      {
+        "name": "right up roll",
+        "yaw": 65,
+        "pitch": 28,
+        "roll": 22,
+        "view": "right90",
+        "opacity": 0.04397847835510728,
+        "triangles": 88,
+        "inverted": 0,
+        "smallestAreaRatio": 0.9218552402461911,
+        "lowerFaceLengthRatio": 1.0969879215439076,
+        "lowerFaceRestPixels": 64.00003051757812,
+        "lowerFacePosedPixels": 70.20726045622469,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          854,
+          509.6666564941406
+        ],
+        "sourceChin": [
+          854,
+          573.6666870117188
+        ],
+        "posedLip": [
+          803.712158203125,
+          448.05010986328125
+        ],
+        "posedChin": [
+          822.8523559570312,
+          515.5979614257812
+        ]
+      },
+      {
+        "name": "left down counter-roll",
+        "yaw": -65,
+        "pitch": -28,
+        "roll": 22,
+        "view": "left45",
+        "opacity": 0.9560215216448927,
+        "triangles": 101,
+        "inverted": 0,
+        "smallestAreaRatio": 0.7532288717333909,
+        "lowerFaceLengthRatio": 0.916458331725634,
+        "lowerFaceRestPixels": 59.20001220703125,
+        "lowerFacePosedPixels": 54.25434442539302,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          535,
+          541.8666381835938
+        ],
+        "sourceChin": [
+          535,
+          601.066650390625
+        ],
+        "posedLip": [
+          541.195556640625,
+          611.7611083984375
+        ],
+        "posedChin": [
+          555.1651000976562,
+          664.1861572265625
+        ]
+      },
+      {
+        "name": "left down counter-roll",
+        "yaw": -65,
+        "pitch": -28,
+        "roll": 22,
+        "view": "left90",
+        "opacity": 0.04397847835510728,
+        "triangles": 81,
+        "inverted": 0,
+        "smallestAreaRatio": 0.7531311288186973,
+        "lowerFaceLengthRatio": 0.9500829808814414,
+        "lowerFaceRestPixels": 61.9000244140625,
+        "lowerFacePosedPixels": 58.8101597119465,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          499.6666564941406,
+          515.2999877929688
+        ],
+        "sourceChin": [
+          499.6666564941406,
+          577.2000122070312
+        ],
+        "posedLip": [
+          562.3510131835938,
+          597.7646484375
+        ],
+        "posedChin": [
+          579.6945190429688,
+          653.9592895507812
+        ]
+      },
+      {
+        "name": "right down counter-roll",
+        "yaw": 65,
+        "pitch": -28,
+        "roll": -22,
+        "view": "right45",
+        "opacity": 0.9560215216448927,
+        "triangles": 96,
+        "inverted": 0,
+        "smallestAreaRatio": 0.7388029958637361,
+        "lowerFaceLengthRatio": 0.9166652874047533,
+        "lowerFaceRestPixels": 60.800048828125,
+        "lowerFacePosedPixels": 55.73329423325624,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          805.6666870117188,
+          521.8666381835938
+        ],
+        "sourceChin": [
+          805.6666870117188,
+          582.6666870117188
+        ],
+        "posedLip": [
+          805.06787109375,
+          595.5287475585938
+        ],
+        "posedChin": [
+          789.101318359375,
+          648.926025390625
+        ]
+      },
+      {
+        "name": "right down counter-roll",
+        "yaw": 65,
+        "pitch": -28,
+        "roll": -22,
+        "view": "right90",
+        "opacity": 0.04397847835510728,
+        "triangles": 88,
+        "inverted": 0,
+        "smallestAreaRatio": 0.78226985279523,
+        "lowerFaceLengthRatio": 0.9479553356380745,
+        "lowerFaceRestPixels": 64.00003051757812,
+        "lowerFacePosedPixels": 60.66917041013779,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          854,
+          509.6666564941406
+        ],
+        "sourceChin": [
+          854,
+          573.6666870117188
+        ],
+        "posedLip": [
+          796.2583618164062,
+          598.7928466796875
+        ],
+        "posedChin": [
+          779.821044921875,
+          657.19287109375
+        ]
+      },
+      {
+        "name": "left quarter neutral",
+        "yaw": -45,
+        "pitch": 0,
+        "roll": 0,
+        "view": "left45",
+        "opacity": 1,
+        "triangles": 101,
+        "inverted": 0,
+        "smallestAreaRatio": 0.9720294782770232,
+        "lowerFaceLengthRatio": 0.9977475096678811,
+        "lowerFaceRestPixels": 59.20001220703125,
+        "lowerFacePosedPixels": 59.06666475187359,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          535,
+          541.8666381835938
+        ],
+        "sourceChin": [
+          535,
+          601.066650390625
+        ],
+        "posedLip": [
+          537.76416015625,
+          529.294921875
+        ],
+        "posedChin": [
+          537.63720703125,
+          588.3614501953125
+        ]
+      },
+      {
+        "name": "right quarter neutral",
+        "yaw": 45,
+        "pitch": 0,
+        "roll": 0,
+        "view": "right45",
+        "opacity": 1,
+        "triangles": 96,
+        "inverted": 0,
+        "smallestAreaRatio": 0.9717155197235435,
+        "lowerFaceLengthRatio": 1.003740637322216,
+        "lowerFaceRestPixels": 60.800048828125,
+        "lowerFacePosedPixels": 61.02747975996403,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          805.6666870117188,
+          521.8666381835938
+        ],
+        "sourceChin": [
+          805.6666870117188,
+          582.6666870117188
+        ],
+        "posedLip": [
+          802.2824096679688,
+          508.98052978515625
+        ],
+        "posedChin": [
+          803.0650634765625,
+          570.0029907226562
+        ]
+      },
+      {
+        "name": "left intermediate neutral",
+        "yaw": -33,
+        "pitch": 0,
+        "roll": 0,
+        "view": "left45",
+        "opacity": 0.307266348586352,
+        "triangles": 101,
+        "inverted": 0,
+        "smallestAreaRatio": 0.689608881431772,
+        "lowerFaceLengthRatio": 0.9744834360933293,
+        "lowerFaceRestPixels": 59.20001220703125,
+        "lowerFacePosedPixels": 57.689431312274856,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          535,
+          541.8666381835938
+        ],
+        "sourceChin": [
+          535,
+          601.066650390625
+        ],
+        "posedLip": [
+          566.8681030273438,
+          544.3984375
+        ],
+        "posedChin": [
+          565.28125,
+          602.0660400390625
+        ]
+      },
+      {
+        "name": "right intermediate neutral",
+        "yaw": 33,
+        "pitch": 0,
+        "roll": 0,
+        "view": "right45",
+        "opacity": 0.307266348586352,
+        "triangles": 96,
+        "inverted": 0,
+        "smallestAreaRatio": 0.6874242152069822,
+        "lowerFaceLengthRatio": 1.0611531090231467,
+        "lowerFaceRestPixels": 60.800048828125,
+        "lowerFacePosedPixels": 64.51816084272397,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          805.6666870117188,
+          521.8666381835938
+        ],
+        "sourceChin": [
+          805.6666870117188,
+          582.6666870117188
+        ],
+        "posedLip": [
+          763.5921630859375,
+          520.78857421875
+        ],
+        "posedChin": [
+          775.7940673828125,
+          584.1423950195312
+        ]
+      },
+      {
+        "name": "left intermediate tilted",
+        "yaw": -33,
+        "pitch": -15,
+        "roll": -15,
+        "view": "left45",
+        "opacity": 0.307266348586352,
+        "triangles": 101,
+        "inverted": 0,
+        "smallestAreaRatio": 0.6076492696708391,
+        "lowerFaceLengthRatio": 0.9102482210692471,
+        "lowerFaceRestPixels": 59.20001220703125,
+        "lowerFacePosedPixels": 53.88670579872791,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          535,
+          541.8666381835938
+        ],
+        "sourceChin": [
+          535,
+          601.066650390625
+        ],
+        "posedLip": [
+          585.7604370117188,
+          600.2373657226562
+        ],
+        "posedChin": [
+          599.9661254882812,
+          652.2178955078125
+        ]
+      },
+      {
+        "name": "right intermediate tilted",
+        "yaw": 33,
+        "pitch": 15,
+        "roll": 15,
+        "view": "right45",
+        "opacity": 0.307266348586352,
+        "triangles": 96,
+        "inverted": 0,
+        "smallestAreaRatio": 0.7202177988052593,
+        "lowerFaceLengthRatio": 1.1258045518694109,
+        "lowerFaceRestPixels": 60.800048828125,
+        "lowerFacePosedPixels": 68.44897172458556,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          805.6666870117188,
+          521.8666381835938
+        ],
+        "sourceChin": [
+          805.6666870117188,
+          582.6666870117188
+        ],
+        "posedLip": [
+          764.7423095703125,
+          521.99560546875
+        ],
+        "posedChin": [
+          771.7007446289062,
+          590.0899658203125
+        ]
+      },
+      {
+        "name": "left intermediate speaking",
+        "yaw": -33,
+        "pitch": 0,
+        "roll": 0,
+        "view": "left45",
+        "opacity": 0.307266348586352,
+        "triangles": 101,
+        "inverted": 0,
+        "smallestAreaRatio": 0.6182438825462029,
+        "lowerFaceLengthRatio": 1.036778979593369,
+        "lowerFaceRestPixels": 59.20001220703125,
+        "lowerFacePosedPixels": 61.37732824792085,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          535,
+          541.8666381835938
+        ],
+        "sourceChin": [
+          535,
+          601.066650390625
+        ],
+        "posedLip": [
+          566.8681030273438,
+          549.170166015625
+        ],
+        "posedChin": [
+          565.28125,
+          610.5269775390625
+        ]
+      },
+      {
+        "name": "right intermediate speaking",
+        "yaw": 33,
+        "pitch": 0,
+        "roll": 0,
+        "view": "right45",
+        "opacity": 0.307266348586352,
+        "triangles": 96,
+        "inverted": 0,
+        "smallestAreaRatio": 0.6129429703469066,
+        "lowerFaceLengthRatio": 1.2174861954293936,
+        "lowerFaceRestPixels": 60.800048828125,
+        "lowerFacePosedPixels": 74.02322012967527,
+        "badSourceTriangles": [],
+        "sourceLip": [
+          805.6666870117188,
+          521.8666381835938
+        ],
+        "sourceChin": [
+          805.6666870117188,
+          582.6666870117188
+        ],
+        "posedLip": [
+          763.5921630859375,
+          520.78857421875
+        ],
+        "posedChin": [
+          775.7940673828125,
+          593.7991943359375
+        ]
+      }
+    ],
+    "invertedTriangles": 0,
+    "minimumLowerFaceLengthRatio": 0.9102482210692471,
+    "pass": true
+  }
+}

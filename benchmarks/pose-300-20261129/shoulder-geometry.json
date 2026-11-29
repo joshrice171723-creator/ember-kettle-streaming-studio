@@ -1,0 +1,1642 @@
+{
+  "scope": "Paint-alpha-filtered profile body mesh triangles in held shoulder poses.",
+  "limitations": [
+    "This does not evaluate front Cubism meshes, live tracking, animation timing, or visual quality.",
+    "The shoulder point is a grid probe, not a labelled anatomical landmark."
+  ],
+  "baseline": {
+    "sourceSha256": "20633d06237567d1a2b49155a2f69dae4fcdaf56bd13c52ef17926fb244ab1c1",
+    "rows": [
+      {
+        "name": "b-90_rest",
+        "view": "left90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -1,
+          "bodyTurn": -1,
+          "mountX": 55.623920010884845,
+          "mountY": 11.453932669875865,
+          "neckX": 7.216556241473882e-8,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1084,
+        "inverted": [],
+        "minimumAreaRatio": 0.9311761352561869,
+        "shoulderProbe": {
+          "rest": [
+            675.5,
+            726.9285888671875
+          ],
+          "posed": [
+            675.6112670898438,
+            719.900146484375
+          ]
+        }
+      },
+      {
+        "name": "b-90_left",
+        "view": "left90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -1,
+          "bodyTurn": -1,
+          "mountX": 49.79238001088484,
+          "mountY": 22.855150856218426,
+          "neckX": 7.216556241473882e-8,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1084,
+        "inverted": [],
+        "minimumAreaRatio": 0.802085794285889,
+        "shoulderProbe": {
+          "rest": [
+            675.5,
+            726.9285888671875
+          ],
+          "posed": [
+            675.6112670898438,
+            714.0645141601562
+          ]
+        }
+      },
+      {
+        "name": "b-90_right",
+        "view": "left90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -1,
+          "bodyTurn": -1,
+          "mountX": 61.45546001088484,
+          "mountY": 22.855150856218426,
+          "neckX": 7.216556241473882e-8,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1084,
+        "inverted": [],
+        "minimumAreaRatio": 0.826411713926016,
+        "shoulderProbe": {
+          "rest": [
+            675.5,
+            726.9285888671875
+          ],
+          "posed": [
+            675.6112670898438,
+            714.6857299804688
+          ]
+        }
+      },
+      {
+        "name": "b-90_both",
+        "view": "left90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -1,
+          "bodyTurn": -1,
+          "mountX": 55.623920010884845,
+          "mountY": 34.2563690425611,
+          "neckX": 7.216556241473882e-8,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1084,
+        "inverted": [],
+        "minimumAreaRatio": 0.7996421934851817,
+        "shoulderProbe": {
+          "rest": [
+            675.5,
+            726.9285888671875
+          ],
+          "posed": [
+            675.6112670898438,
+            708.85009765625
+          ]
+        }
+      },
+      {
+        "name": "b-90_opposed",
+        "view": "left90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -1,
+          "bodyTurn": -1,
+          "mountX": 46.65232001088484,
+          "mountY": 11.453932669875865,
+          "neckX": 7.216556241473882e-8,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1084,
+        "inverted": [],
+        "minimumAreaRatio": 0.8337569541467532,
+        "shoulderProbe": {
+          "rest": [
+            675.5,
+            726.9285888671875
+          ],
+          "posed": [
+            675.6112670898438,
+            719.4222412109375
+          ]
+        }
+      },
+      {
+        "name": "b-90_full",
+        "view": "left90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -1,
+          "bodyTurn": -1,
+          "mountX": 55.623920010884845,
+          "mountY": 46.53460401246848,
+          "neckX": 7.216556241473882e-8,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1084,
+        "inverted": [],
+        "minimumAreaRatio": 0.7288174742658668,
+        "shoulderProbe": {
+          "rest": [
+            675.5,
+            726.9285888671875
+          ],
+          "posed": [
+            675.6112670898438,
+            702.900146484375
+          ]
+        }
+      },
+      {
+        "name": "b-90_opposed-full",
+        "view": "left90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -1,
+          "bodyTurn": -1,
+          "mountX": 37.68072001088483,
+          "mountY": 11.453932669875865,
+          "neckX": 7.216556241473882e-8,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1084,
+        "inverted": [],
+        "minimumAreaRatio": 0.7363413824919735,
+        "shoulderProbe": {
+          "rest": [
+            675.5,
+            726.9285888671875
+          ],
+          "posed": [
+            675.6112670898438,
+            718.9443359375
+          ]
+        }
+      },
+      {
+        "name": "b-45_rest",
+        "view": "left45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -0.9543486287805041,
+          "bodyTurn": -0.9705996392386925,
+          "mountX": 27.811960017081226,
+          "mountY": 11.453932671239084,
+          "neckX": 1.3423353052296534,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1052,
+        "inverted": [],
+        "minimumAreaRatio": 0.9286846240495983,
+        "shoulderProbe": {
+          "rest": [
+            659.5,
+            728.6428833007812
+          ],
+          "posed": [
+            661.9088745117188,
+            721.8734130859375
+          ]
+        }
+      },
+      {
+        "name": "b-45_left",
+        "view": "left45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -0.9543486287805041,
+          "bodyTurn": -0.9705996392386925,
+          "mountX": 21.980420017081222,
+          "mountY": 22.855150857581645,
+          "neckX": 1.3423353052296534,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1052,
+        "inverted": [],
+        "minimumAreaRatio": 0.8003737182366811,
+        "shoulderProbe": {
+          "rest": [
+            659.5,
+            728.6428833007812
+          ],
+          "posed": [
+            661.9088745117188,
+            716.5970458984375
+          ]
+        }
+      },
+      {
+        "name": "b-45_right",
+        "view": "left45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -0.9543486287805041,
+          "bodyTurn": -0.9705996392386925,
+          "mountX": 33.64350001708122,
+          "mountY": 22.855150857581645,
+          "neckX": 1.3423353052296534,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1052,
+        "inverted": [],
+        "minimumAreaRatio": 0.823488796022412,
+        "shoulderProbe": {
+          "rest": [
+            659.5,
+            728.6428833007812
+          ],
+          "posed": [
+            661.9088745117188,
+            716.0997924804688
+          ]
+        }
+      },
+      {
+        "name": "b-45_both",
+        "view": "left45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -0.9543486287805041,
+          "bodyTurn": -0.9705996392386925,
+          "mountX": 27.811960017081226,
+          "mountY": 34.256369043924316,
+          "neckX": 1.3423353052296534,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1052,
+        "inverted": [],
+        "minimumAreaRatio": 0.7988944553944893,
+        "shoulderProbe": {
+          "rest": [
+            659.5,
+            728.6428833007812
+          ],
+          "posed": [
+            661.9088745117188,
+            710.8234252929688
+          ]
+        }
+      },
+      {
+        "name": "b-45_opposed",
+        "view": "left45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -0.9543486287805041,
+          "bodyTurn": -0.9705996392386925,
+          "mountX": 18.84036001708122,
+          "mountY": 11.453932671239084,
+          "neckX": 1.3423353052296534,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1052,
+        "inverted": [],
+        "minimumAreaRatio": 0.8308799780741382,
+        "shoulderProbe": {
+          "rest": [
+            659.5,
+            728.6428833007812
+          ],
+          "posed": [
+            661.9088745117188,
+            722.2559204101562
+          ]
+        }
+      },
+      {
+        "name": "b-45_full",
+        "view": "left45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -0.9543486287805041,
+          "bodyTurn": -0.9705996392386925,
+          "mountX": 27.811960017081226,
+          "mountY": 46.5346040138317,
+          "neckX": 1.3423353052296534,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1052,
+        "inverted": [],
+        "minimumAreaRatio": 0.7290059359931064,
+        "shoulderProbe": {
+          "rest": [
+            659.5,
+            728.6428833007812
+          ],
+          "posed": [
+            661.9088745117188,
+            704.8734130859375
+          ]
+        }
+      },
+      {
+        "name": "b-45_opposed-full",
+        "view": "left45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -0.9543486287805041,
+          "bodyTurn": -0.9705996392386925,
+          "mountX": 9.86876001708122,
+          "mountY": 11.453932671239084,
+          "neckX": 1.3423353052296534,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1052,
+        "inverted": [],
+        "minimumAreaRatio": 0.7325196036460002,
+        "shoulderProbe": {
+          "rest": [
+            659.5,
+            728.6428833007812
+          ],
+          "posed": [
+            661.9088745117188,
+            722.638427734375
+          ]
+        }
+      },
+      {
+        "name": "b45_rest",
+        "view": "right45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 0.9543486287805041,
+          "bodyTurn": 0.9705996392386925,
+          "mountX": -27.81196001561262,
+          "mountY": 11.453932670915986,
+          "neckX": -1.3423352490665366,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1069,
+        "inverted": [],
+        "minimumAreaRatio": 0.9278120506914815,
+        "shoulderProbe": {
+          "rest": [
+            649.5,
+            726.0714111328125
+          ],
+          "posed": [
+            646.814208984375,
+            719.2957763671875
+          ]
+        }
+      },
+      {
+        "name": "b45_left",
+        "view": "right45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 0.9543486287805041,
+          "bodyTurn": 0.9705996392386925,
+          "mountX": -33.64350001561262,
+          "mountY": 22.855150857258547,
+          "neckX": -1.3423352490665366,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1069,
+        "inverted": [],
+        "minimumAreaRatio": 0.8214641430684952,
+        "shoulderProbe": {
+          "rest": [
+            649.5,
+            726.0714111328125
+          ],
+          "posed": [
+            646.814208984375,
+            714.6326904296875
+          ]
+        }
+      },
+      {
+        "name": "b45_right",
+        "view": "right45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 0.9543486287805041,
+          "bodyTurn": 0.9705996392386925,
+          "mountX": -21.980420015612616,
+          "mountY": 22.855150857258547,
+          "neckX": -1.3423352490665366,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1069,
+        "inverted": [],
+        "minimumAreaRatio": 0.8001431329086865,
+        "shoulderProbe": {
+          "rest": [
+            649.5,
+            726.0714111328125
+          ],
+          "posed": [
+            646.814208984375,
+            712.9088745117188
+          ]
+        }
+      },
+      {
+        "name": "b45_both",
+        "view": "right45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 0.9543486287805041,
+          "bodyTurn": 0.9705996392386925,
+          "mountX": -27.81196001561262,
+          "mountY": 34.25636904360122,
+          "neckX": -1.3423352490665366,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1069,
+        "inverted": [],
+        "minimumAreaRatio": 0.7965993727005394,
+        "shoulderProbe": {
+          "rest": [
+            649.5,
+            726.0714111328125
+          ],
+          "posed": [
+            646.814208984375,
+            708.2457885742188
+          ]
+        }
+      },
+      {
+        "name": "b45_opposed",
+        "view": "right45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 0.9543486287805041,
+          "bodyTurn": 0.9705996392386925,
+          "mountX": -36.78356001561262,
+          "mountY": 11.453932670915986,
+          "neckX": -1.3423352490665366,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1069,
+        "inverted": [],
+        "minimumAreaRatio": 0.8630826880874672,
+        "shoulderProbe": {
+          "rest": [
+            649.5,
+            726.0714111328125
+          ],
+          "posed": [
+            646.814208984375,
+            720.621826171875
+          ]
+        }
+      },
+      {
+        "name": "b45_full",
+        "view": "right45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 0.9543486287805041,
+          "bodyTurn": 0.9705996392386925,
+          "mountX": -27.81196001561262,
+          "mountY": 46.5346040135086,
+          "neckX": -1.3423352490665366,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1069,
+        "inverted": [],
+        "minimumAreaRatio": 0.7259476395087283,
+        "shoulderProbe": {
+          "rest": [
+            649.5,
+            726.0714111328125
+          ],
+          "posed": [
+            646.814208984375,
+            702.2957763671875
+          ]
+        }
+      },
+      {
+        "name": "b45_opposed-full",
+        "view": "right45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 0.9543486287805041,
+          "bodyTurn": 0.9705996392386925,
+          "mountX": -45.755160015612624,
+          "mountY": 11.453932670915986,
+          "neckX": -1.3423352490665366,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1069,
+        "inverted": [],
+        "minimumAreaRatio": 0.7935785864404405,
+        "shoulderProbe": {
+          "rest": [
+            649.5,
+            726.0714111328125
+          ],
+          "posed": [
+            646.814208984375,
+            721.9478149414062
+          ]
+        }
+      },
+      {
+        "name": "b90_rest",
+        "view": "right90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 1,
+          "bodyTurn": 1,
+          "mountX": -55.62392011829503,
+          "mountY": 11.453932693506129,
+          "neckX": -4.4830278511653887e-7,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1041,
+        "inverted": [],
+        "minimumAreaRatio": 0.9313983948899444,
+        "shoulderProbe": {
+          "rest": [
+            670,
+            727.5714111328125
+          ],
+          "posed": [
+            670.0296630859375,
+            720.54296875
+          ]
+        }
+      },
+      {
+        "name": "b90_left",
+        "view": "right90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 1,
+          "bodyTurn": 1,
+          "mountX": -61.45546011829503,
+          "mountY": 22.85515087984869,
+          "neckX": -4.4830278511653887e-7,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1041,
+        "inverted": [],
+        "minimumAreaRatio": 0.8321367426037621,
+        "shoulderProbe": {
+          "rest": [
+            670,
+            727.5714111328125
+          ],
+          "posed": [
+            670.0296630859375,
+            714.93505859375
+          ]
+        }
+      },
+      {
+        "name": "b90_right",
+        "view": "right90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 1,
+          "bodyTurn": 1,
+          "mountX": -49.79238011829503,
+          "mountY": 22.85515087984869,
+          "neckX": -4.4830278511653887e-7,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1041,
+        "inverted": [],
+        "minimumAreaRatio": 0.808958814277493,
+        "shoulderProbe": {
+          "rest": [
+            670,
+            727.5714111328125
+          ],
+          "posed": [
+            670.0296630859375,
+            715.100830078125
+          ]
+        }
+      },
+      {
+        "name": "b90_both",
+        "view": "right90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 1,
+          "bodyTurn": 1,
+          "mountX": -55.62392011829503,
+          "mountY": 34.25636906619125,
+          "neckX": -4.4830278511653887e-7,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1041,
+        "inverted": [],
+        "minimumAreaRatio": 0.8002202608577318,
+        "shoulderProbe": {
+          "rest": [
+            670,
+            727.5714111328125
+          ],
+          "posed": [
+            670.0296630859375,
+            709.492919921875
+          ]
+        }
+      },
+      {
+        "name": "b90_opposed",
+        "view": "right90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 1,
+          "bodyTurn": 1,
+          "mountX": -64.59552011829503,
+          "mountY": 11.453932693506129,
+          "neckX": -4.4830278511653887e-7,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1041,
+        "inverted": [],
+        "minimumAreaRatio": 0.8795954534101467,
+        "shoulderProbe": {
+          "rest": [
+            670,
+            727.5714111328125
+          ],
+          "posed": [
+            670.0296630859375,
+            720.4154663085938
+          ]
+        }
+      },
+      {
+        "name": "b90_full",
+        "view": "right90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 1,
+          "bodyTurn": 1,
+          "mountX": -55.62392011829503,
+          "mountY": 46.53460403609874,
+          "neckX": -4.4830278511653887e-7,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1041,
+        "inverted": [],
+        "minimumAreaRatio": 0.7295856042088666,
+        "shoulderProbe": {
+          "rest": [
+            670,
+            727.5714111328125
+          ],
+          "posed": [
+            670.0296630859375,
+            703.54296875
+          ]
+        }
+      },
+      {
+        "name": "b90_opposed-full",
+        "view": "right90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 1,
+          "bodyTurn": 1,
+          "mountX": -73.56712011829504,
+          "mountY": 11.453932693506129,
+          "neckX": -4.4830278511653887e-7,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1041,
+        "inverted": [],
+        "minimumAreaRatio": 0.8277882948226093,
+        "shoulderProbe": {
+          "rest": [
+            670,
+            727.5714111328125
+          ],
+          "posed": [
+            670.0296630859375,
+            720.2879638671875
+          ]
+        }
+      }
+    ]
+  },
+  "proposed": {
+    "sourceSha256": "a10bb8b63517d133e5335aa4628feff6d587e6ba874bfd6956c8de19332b9683",
+    "rows": [
+      {
+        "name": "b-90_rest",
+        "view": "left90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -1,
+          "bodyTurn": -1,
+          "mountX": 55.623920010884845,
+          "mountY": 11.453932669875865,
+          "neckX": 7.216556241473882e-8,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1084,
+        "inverted": [],
+        "minimumAreaRatio": 0.9311761352561869,
+        "shoulderProbe": {
+          "rest": [
+            675.5,
+            726.9285888671875
+          ],
+          "posed": [
+            675.6112670898438,
+            719.900146484375
+          ]
+        }
+      },
+      {
+        "name": "b-90_left",
+        "view": "left90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -1,
+          "bodyTurn": -1,
+          "mountX": 49.79238001088484,
+          "mountY": 22.02695869765365,
+          "neckX": 7.216556241473882e-8,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1084,
+        "inverted": [],
+        "minimumAreaRatio": 0.7489347697795175,
+        "shoulderProbe": {
+          "rest": [
+            675.5,
+            726.9285888671875
+          ],
+          "posed": [
+            675.6112670898438,
+            711.6615600585938
+          ]
+        }
+      },
+      {
+        "name": "b-90_right",
+        "view": "left90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -1,
+          "bodyTurn": -1,
+          "mountX": 61.45546001088484,
+          "mountY": 22.02695869765365,
+          "neckX": 7.216556241473882e-8,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1084,
+        "inverted": [],
+        "minimumAreaRatio": 0.7832751213569592,
+        "shoulderProbe": {
+          "rest": [
+            675.5,
+            726.9285888671875
+          ],
+          "posed": [
+            675.6112670898438,
+            712.5386352539062
+          ]
+        }
+      },
+      {
+        "name": "b-90_both",
+        "view": "left90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -1,
+          "bodyTurn": -1,
+          "mountX": 55.623920010884845,
+          "mountY": 32.59998472543143,
+          "neckX": 7.216556241473882e-8,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1084,
+        "inverted": [],
+        "minimumAreaRatio": 0.7454805216757113,
+        "shoulderProbe": {
+          "rest": [
+            675.5,
+            726.9285888671875
+          ],
+          "posed": [
+            675.6112670898438,
+            704.3001098632812
+          ]
+        }
+      },
+      {
+        "name": "b-90_opposed",
+        "view": "left90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -1,
+          "bodyTurn": -1,
+          "mountX": 46.65232001088484,
+          "mountY": 11.453932669875865,
+          "neckX": 7.216556241473882e-8,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1084,
+        "inverted": [],
+        "minimumAreaRatio": 0.7936450845776855,
+        "shoulderProbe": {
+          "rest": [
+            675.5,
+            726.9285888671875
+          ],
+          "posed": [
+            675.6112670898438,
+            719.2254638671875
+          ]
+        }
+      },
+      {
+        "name": "b-90_full",
+        "view": "left90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -1,
+          "bodyTurn": -1,
+          "mountX": 55.623920010884845,
+          "mountY": 43.986320447653654,
+          "neckX": 7.216556241473882e-8,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1084,
+        "inverted": [],
+        "minimumAreaRatio": 0.6454914088526831,
+        "shoulderProbe": {
+          "rest": [
+            675.5,
+            726.9285888671875
+          ],
+          "posed": [
+            675.6112670898438,
+            695.900146484375
+          ]
+        }
+      },
+      {
+        "name": "b-90_opposed-full",
+        "view": "left90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -1,
+          "bodyTurn": -1,
+          "mountX": 37.68072001088483,
+          "mountY": 11.453932669875865,
+          "neckX": 7.216556241473882e-8,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1084,
+        "inverted": [],
+        "minimumAreaRatio": 0.656115838626511,
+        "shoulderProbe": {
+          "rest": [
+            675.5,
+            726.9285888671875
+          ],
+          "posed": [
+            675.6112670898438,
+            718.55078125
+          ]
+        }
+      },
+      {
+        "name": "b-45_rest",
+        "view": "left45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -0.9543486287805041,
+          "bodyTurn": -0.9705996392386925,
+          "mountX": 27.811960017081226,
+          "mountY": 11.453932671239084,
+          "neckX": 1.3423353052296534,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1052,
+        "inverted": [],
+        "minimumAreaRatio": 0.9286846240495983,
+        "shoulderProbe": {
+          "rest": [
+            659.5,
+            728.6428833007812
+          ],
+          "posed": [
+            661.9088745117188,
+            721.8734130859375
+          ]
+        }
+      },
+      {
+        "name": "b-45_left",
+        "view": "left45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -0.9543486287805041,
+          "bodyTurn": -0.9705996392386925,
+          "mountX": 21.980420017081222,
+          "mountY": 22.02695869901687,
+          "neckX": 1.3423353052296534,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1052,
+        "inverted": [],
+        "minimumAreaRatio": 0.7473099497348876,
+        "shoulderProbe": {
+          "rest": [
+            659.5,
+            728.6428833007812
+          ],
+          "posed": [
+            661.9088745117188,
+            714.4244384765625
+          ]
+        }
+      },
+      {
+        "name": "b-45_right",
+        "view": "left45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -0.9543486287805041,
+          "bodyTurn": -0.9705996392386925,
+          "mountX": 33.64350001708122,
+          "mountY": 22.02695869901687,
+          "neckX": 1.3423353052296534,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1052,
+        "inverted": [],
+        "minimumAreaRatio": 0.7747621496059194,
+        "shoulderProbe": {
+          "rest": [
+            659.5,
+            728.6428833007812
+          ],
+          "posed": [
+            661.9088745117188,
+            713.722412109375
+          ]
+        }
+      },
+      {
+        "name": "b-45_both",
+        "view": "left45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -0.9543486287805041,
+          "bodyTurn": -0.9705996392386925,
+          "mountX": 27.811960017081226,
+          "mountY": 32.59998472679465,
+          "neckX": 1.3423353052296534,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1052,
+        "inverted": [],
+        "minimumAreaRatio": 0.7454514447717974,
+        "shoulderProbe": {
+          "rest": [
+            659.5,
+            728.6428833007812
+          ],
+          "posed": [
+            661.9088745117188,
+            706.2733764648438
+          ]
+        }
+      },
+      {
+        "name": "b-45_opposed",
+        "view": "left45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -0.9543486287805041,
+          "bodyTurn": -0.9705996392386925,
+          "mountX": 18.84036001708122,
+          "mountY": 11.453932671239084,
+          "neckX": 1.3423353052296534,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1052,
+        "inverted": [],
+        "minimumAreaRatio": 0.7903784304816059,
+        "shoulderProbe": {
+          "rest": [
+            659.5,
+            728.6428833007812
+          ],
+          "posed": [
+            661.9088745117188,
+            722.4134521484375
+          ]
+        }
+      },
+      {
+        "name": "b-45_full",
+        "view": "left45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -0.9543486287805041,
+          "bodyTurn": -0.9705996392386925,
+          "mountX": 27.811960017081226,
+          "mountY": 43.98632044901687,
+          "neckX": 1.3423353052296534,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1052,
+        "inverted": [],
+        "minimumAreaRatio": 0.6467855090568206,
+        "shoulderProbe": {
+          "rest": [
+            659.5,
+            728.6428833007812
+          ],
+          "posed": [
+            661.9088745117188,
+            697.8734130859375
+          ]
+        }
+      },
+      {
+        "name": "b-45_opposed-full",
+        "view": "left45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": -0.9543486287805041,
+          "bodyTurn": -0.9705996392386925,
+          "mountX": 9.86876001708122,
+          "mountY": 11.453932671239084,
+          "neckX": 1.3423353052296534,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1052,
+        "inverted": [],
+        "minimumAreaRatio": 0.6515129988212159,
+        "shoulderProbe": {
+          "rest": [
+            659.5,
+            728.6428833007812
+          ],
+          "posed": [
+            661.9088745117188,
+            722.9534301757812
+          ]
+        }
+      },
+      {
+        "name": "b45_rest",
+        "view": "right45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 0.9543486287805041,
+          "bodyTurn": 0.9705996392386925,
+          "mountX": -27.81196001561262,
+          "mountY": 11.453932670915986,
+          "neckX": -1.3423352490665366,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1069,
+        "inverted": [],
+        "minimumAreaRatio": 0.9278120506914815,
+        "shoulderProbe": {
+          "rest": [
+            649.5,
+            726.0714111328125
+          ],
+          "posed": [
+            646.814208984375,
+            719.2957763671875
+          ]
+        }
+      },
+      {
+        "name": "b45_left",
+        "view": "right45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 0.9543486287805041,
+          "bodyTurn": 0.9705996392386925,
+          "mountX": -33.64350001561262,
+          "mountY": 22.02695869869377,
+          "neckX": -1.3423352490665366,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1069,
+        "inverted": [],
+        "minimumAreaRatio": 0.775709260728285,
+        "shoulderProbe": {
+          "rest": [
+            649.5,
+            726.0714111328125
+          ],
+          "posed": [
+            646.814208984375,
+            712.7125854492188
+          ]
+        }
+      },
+      {
+        "name": "b45_right",
+        "view": "right45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 0.9543486287805041,
+          "bodyTurn": 0.9705996392386925,
+          "mountX": -21.980420015612616,
+          "mountY": 22.02695869869377,
+          "neckX": -1.3423352490665366,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1069,
+        "inverted": [],
+        "minimumAreaRatio": 0.7465174927624865,
+        "shoulderProbe": {
+          "rest": [
+            649.5,
+            726.0714111328125
+          ],
+          "posed": [
+            646.814208984375,
+            710.2789916992188
+          ]
+        }
+      },
+      {
+        "name": "b45_both",
+        "view": "right45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 0.9543486287805041,
+          "bodyTurn": 0.9705996392386925,
+          "mountX": -27.81196001561262,
+          "mountY": 32.599984726471554,
+          "neckX": -1.3423352490665366,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1069,
+        "inverted": [],
+        "minimumAreaRatio": 0.7425728484513546,
+        "shoulderProbe": {
+          "rest": [
+            649.5,
+            726.0714111328125
+          ],
+          "posed": [
+            646.814208984375,
+            703.69580078125
+          ]
+        }
+      },
+      {
+        "name": "b45_opposed",
+        "view": "right45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 0.9543486287805041,
+          "bodyTurn": 0.9705996392386925,
+          "mountX": -36.78356001561262,
+          "mountY": 11.453932670915986,
+          "neckX": -1.3423352490665366,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1069,
+        "inverted": [],
+        "minimumAreaRatio": 0.8344622747523981,
+        "shoulderProbe": {
+          "rest": [
+            649.5,
+            726.0714111328125
+          ],
+          "posed": [
+            646.814208984375,
+            721.1678466796875
+          ]
+        }
+      },
+      {
+        "name": "b45_full",
+        "view": "right45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 0.9543486287805041,
+          "bodyTurn": 0.9705996392386925,
+          "mountX": -27.81196001561262,
+          "mountY": 43.986320448693775,
+          "neckX": -1.3423352490665366,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1069,
+        "inverted": [],
+        "minimumAreaRatio": 0.6428288012147312,
+        "shoulderProbe": {
+          "rest": [
+            649.5,
+            726.0714111328125
+          ],
+          "posed": [
+            646.814208984375,
+            695.2957763671875
+          ]
+        }
+      },
+      {
+        "name": "b45_opposed-full",
+        "view": "right45",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 0.9543486287805041,
+          "bodyTurn": 0.9705996392386925,
+          "mountX": -45.755160015612624,
+          "mountY": 11.453932670915986,
+          "neckX": -1.3423352490665366,
+          "neckY": 1.3796858857447205,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1069,
+        "inverted": [],
+        "minimumAreaRatio": 0.7363414132740861,
+        "shoulderProbe": {
+          "rest": [
+            649.5,
+            726.0714111328125
+          ],
+          "posed": [
+            646.814208984375,
+            723.0398559570312
+          ]
+        }
+      },
+      {
+        "name": "b90_rest",
+        "view": "right90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 1,
+          "bodyTurn": 1,
+          "mountX": -55.62392011829503,
+          "mountY": 11.453932693506129,
+          "neckX": -4.4830278511653887e-7,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1041,
+        "inverted": [],
+        "minimumAreaRatio": 0.9313983948899444,
+        "shoulderProbe": {
+          "rest": [
+            670,
+            727.5714111328125
+          ],
+          "posed": [
+            670.0296630859375,
+            720.54296875
+          ]
+        }
+      },
+      {
+        "name": "b90_left",
+        "view": "right90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 1,
+          "bodyTurn": 1,
+          "mountX": -61.45546011829503,
+          "mountY": 22.026958721283915,
+          "neckX": -4.4830278511653887e-7,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1041,
+        "inverted": [],
+        "minimumAreaRatio": 0.7912645718581143,
+        "shoulderProbe": {
+          "rest": [
+            670,
+            727.5714111328125
+          ],
+          "posed": [
+            670.0296630859375,
+            712.6259765625
+          ]
+        }
+      },
+      {
+        "name": "b90_right",
+        "view": "right90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 1,
+          "bodyTurn": 1,
+          "mountX": -49.79238011829503,
+          "mountY": 22.026958721283915,
+          "neckX": -4.4830278511653887e-7,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1041,
+        "inverted": [],
+        "minimumAreaRatio": 0.7585405682621732,
+        "shoulderProbe": {
+          "rest": [
+            670,
+            727.5714111328125
+          ],
+          "posed": [
+            670.0296630859375,
+            712.8599243164062
+          ]
+        }
+      },
+      {
+        "name": "b90_both",
+        "view": "right90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 1,
+          "bodyTurn": 1,
+          "mountX": -55.62392011829503,
+          "mountY": 32.5999847490617,
+          "neckX": -4.4830278511653887e-7,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1041,
+        "inverted": [],
+        "minimumAreaRatio": 0.7462057350797618,
+        "shoulderProbe": {
+          "rest": [
+            670,
+            727.5714111328125
+          ],
+          "posed": [
+            670.0296630859375,
+            704.9429321289062
+          ]
+        }
+      },
+      {
+        "name": "b90_opposed",
+        "view": "right90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 1,
+          "bodyTurn": 1,
+          "mountX": -64.59552011829503,
+          "mountY": 11.453932693506129,
+          "neckX": -4.4830278511653887e-7,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1041,
+        "inverted": [],
+        "minimumAreaRatio": 0.85826161237212,
+        "shoulderProbe": {
+          "rest": [
+            670,
+            727.5714111328125
+          ],
+          "posed": [
+            670.0296630859375,
+            720.3629760742188
+          ]
+        }
+      },
+      {
+        "name": "b90_full",
+        "view": "right90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 1,
+          "bodyTurn": 1,
+          "mountX": -55.62392011829503,
+          "mountY": 43.98632047128392,
+          "neckX": -4.4830278511653887e-7,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1041,
+        "inverted": [],
+        "minimumAreaRatio": 0.6464849498543908,
+        "shoulderProbe": {
+          "rest": [
+            670,
+            727.5714111328125
+          ],
+          "posed": [
+            670.0296630859375,
+            696.54296875
+          ]
+        }
+      },
+      {
+        "name": "b90_opposed-full",
+        "view": "right90",
+        "projection": {
+          "head": 0,
+          "body": 0,
+          "headShift": 0,
+          "headTurn": 1,
+          "bodyTurn": 1,
+          "mountX": -73.56712011829504,
+          "mountY": 11.453932693506129,
+          "neckX": -4.4830278511653887e-7,
+          "neckY": 0,
+          "neckTilt": 0
+        },
+        "paintedTriangles": 1041,
+        "inverted": [],
+        "minimumAreaRatio": 0.7851242109656547,
+        "shoulderProbe": {
+          "rest": [
+            670,
+            727.5714111328125
+          ],
+          "posed": [
+            670.0296630859375,
+            720.1829833984375
+          ]
+        }
+      }
+    ]
+  },
+  "newlyInverted": 0
+}

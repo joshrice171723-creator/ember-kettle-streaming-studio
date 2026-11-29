@@ -1,0 +1,28 @@
+✔ camera calibration and mouth authority use source time through delayed delivery (806.0545ms)
+✔ shoulder tracking reduces rest jitter and follows a deliberate lift (15.2713ms)
+✔ turn, nod, and tilt keep their directions with an angled webcam (4.2605ms)
+✔ head tracking limits prediction and holds through a short loss of the face (2.0209ms)
+✔ independent shoulder depth reaches both full profiles and falls back when the face is lost (2.4315ms)
+✔ profile angle is continuous and the artwork weights sum to a full pose (975.525ms)
+✔ the torso follows all head axes when shoulders are out of view (6.4085ms)
+✔ fresh closed lips win over voice and the microphone takes over through a loss (1.3033ms)
+✔ opposing full head and chair turns share the excessive rotation across the spine (1.8534ms)
+✔ a full chair swivel limits the neck twist when the head faces forward (1.4637ms)
+✔ a fractional head turn never switches all artwork at once (15.9881ms)
+✔ the gameplay overlay retains texture detail and a full-frame scene uses full resolution (466.5621ms)
+✔ the front rig caps both signs with a continuous turn near each limit (19.3092ms)
+✔ anchoring settings survive a legacy config, JSON import, and a studio restart (1468.1186ms)
+✔ movement smoothing ignores late samples and responds to a deliberate turn (2.4911ms)
+✔ expression presets preserve a tracked mouth opening and hotkeys remain distinct (2.8283ms)
+Live2D Cubism SDK Core Version 5.1.0
+✔ the rendered eyes tilt and nod, and the pendant swings relative to its chain anchors (2621.9539ms)
+Live2D Cubism SDK Core Version 5.1.0
+✔ vertical gaze stays within open eyes during a nod and blinks still close (2760.8223ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 16529.6528

@@ -162,12 +162,12 @@ export function shouldersToPose(sample, center, settings = trackingDefaults) {
   };
 }
 
-// The camera maps a modest chair swivel and head turn onto two independently
-// amplified art angles. Share excess counter-rotation across the upper spine.
+// The camera maps chair swivels and head turns onto independent art angles.
+// Share excess opposing rotation and a larger chair swivel under a forward head.
 export function coupleOpposingTurns(pose) {
   const head = pose.ParamAngleX, torso = pose.ParamBodyAngleX * 9;
   const difference = head - torso, magnitude = Math.abs(difference);
-  if (head * torso >= 0 || magnitude <= 62) return;
+  if (magnitude <= 62 || (head * torso >= 0 && Math.abs(head) >= Math.abs(torso))) return;
   const allowed = 62 + 22 * Math.tanh((magnitude - 62) / 22);
   const excess = Math.sign(difference) * (magnitude - allowed);
   pose.ParamAngleX -= excess * .32;

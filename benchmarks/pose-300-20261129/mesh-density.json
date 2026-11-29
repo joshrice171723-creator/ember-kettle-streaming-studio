@@ -1,0 +1,129 @@
+{
+  "scope": "CPU-only profile pose updates with stubbed drawing. This is not OBS or GPU frame timing.",
+  "framesPerBatch": 240,
+  "measuredBatches": 6,
+  "samplesMsPerPose": {
+    "reference": [
+      2.435317916666668,
+      2.147808333333334,
+      3.7070675000000013,
+      1.9056437500000054,
+      2.1330733333333227,
+      2.467729166666671
+    ],
+    "dense": [
+      6.827709166666663,
+      8.582555416666667,
+      10.181329999999996,
+      8.653826666666669,
+      5.997678749999992,
+      7.6099100000000055
+    ]
+  },
+  "reference": {
+    "sourceSha256": "20633d06237567d1a2b49155a2f69dae4fcdaf56bd13c52ef17926fb244ab1c1",
+    "sizes": {
+      "head": [
+        {
+          "view": "left45",
+          "vertices": 1332,
+          "triangles": 2520
+        },
+        {
+          "view": "right45",
+          "vertices": 1260,
+          "triangles": 2380
+        },
+        {
+          "view": "left90",
+          "vertices": 1155,
+          "triangles": 2176
+        },
+        {
+          "view": "right90",
+          "vertices": 1190,
+          "triangles": 2244
+        }
+      ],
+      "body": [
+        {
+          "view": "left45",
+          "vertices": 725,
+          "triangles": 1344
+        },
+        {
+          "view": "right45",
+          "vertices": 725,
+          "triangles": 1344
+        },
+        {
+          "view": "left90",
+          "vertices": 725,
+          "triangles": 1344
+        },
+        {
+          "view": "right90",
+          "vertices": 725,
+          "triangles": 1344
+        }
+      ]
+    },
+    "vertices": 7837,
+    "triangles": 14696,
+    "medianMsPerPose": 2.435317916666668
+  },
+  "dense": {
+    "sourceSha256": "96e80c78013b1e5b346af8292078ac12cfa5c223a3a409457a9c479adb76e783",
+    "sizes": {
+      "head": [
+        {
+          "view": "left45",
+          "vertices": 4224,
+          "triangles": 8190
+        },
+        {
+          "view": "right45",
+          "vertices": 4160,
+          "triangles": 8064
+        },
+        {
+          "view": "left90",
+          "vertices": 3968,
+          "triangles": 7686
+        },
+        {
+          "view": "right90",
+          "vertices": 4096,
+          "triangles": 7938
+        }
+      ],
+      "body": [
+        {
+          "view": "left45",
+          "vertices": 2793,
+          "triangles": 5376
+        },
+        {
+          "view": "right45",
+          "vertices": 2793,
+          "triangles": 5376
+        },
+        {
+          "view": "left90",
+          "vertices": 2793,
+          "triangles": 5376
+        },
+        {
+          "view": "right90",
+          "vertices": 2793,
+          "triangles": 5376
+        }
+      ]
+    },
+    "vertices": 27620,
+    "triangles": 53382,
+    "medianMsPerPose": 8.582555416666667
+  },
+  "vertexRatio": 3.524307770830675,
+  "cpuTimeRatio": 3.5242032910487544
+}

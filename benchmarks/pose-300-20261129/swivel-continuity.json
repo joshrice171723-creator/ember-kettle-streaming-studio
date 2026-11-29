@@ -1,0 +1,132 @@
+{
+  "scope": "Synthetic two-second swivel and return at 60 parameter updates per second.",
+  "limitations": [
+    "This tests the angle constraint, not image quality, webcam speed, or rendered frame rate."
+  ],
+  "baselineSha256": "dbb80d1e4aaaf6dcafb22d4660603381d61621914ad21b3711c593efe0be5bb2",
+  "currentSha256": "12fcc3c817b00ce2eb5c2ec131d7dca80a91bff7393585fcda5dfbb2217a2123",
+  "before": [
+    {
+      "requestedHead": 5,
+      "maximumRelativeYaw": 81.91326158018704,
+      "maximumHeadStep": 0.19526740631138617,
+      "maximumBodyStep": 0.75,
+      "fullSwivel": {
+        "head": 0.8122437056598573,
+        "body": -81.10101787452719
+      }
+    },
+    {
+      "requestedHead": 0,
+      "maximumRelativeYaw": 90,
+      "maximumHeadStep": 0,
+      "maximumBodyStep": 0.75,
+      "fullSwivel": {
+        "head": 0,
+        "body": -90
+      }
+    },
+    {
+      "requestedHead": -5,
+      "maximumRelativeYaw": 85,
+      "maximumHeadStep": 0,
+      "maximumBodyStep": 0.75,
+      "fullSwivel": {
+        "head": -5,
+        "body": -90
+      }
+    },
+    {
+      "requestedHead": -5,
+      "maximumRelativeYaw": 81.91326158018704,
+      "maximumHeadStep": 0.19526740631138617,
+      "maximumBodyStep": 0.75,
+      "fullSwivel": {
+        "head": -0.8122437056598573,
+        "body": 81.10101787452719
+      }
+    },
+    {
+      "requestedHead": 0,
+      "maximumRelativeYaw": 90,
+      "maximumHeadStep": 0,
+      "maximumBodyStep": 0.75,
+      "fullSwivel": {
+        "head": 0,
+        "body": 90
+      }
+    },
+    {
+      "requestedHead": 5,
+      "maximumRelativeYaw": 85,
+      "maximumHeadStep": 0,
+      "maximumBodyStep": 0.75,
+      "fullSwivel": {
+        "head": 5,
+        "body": 90
+      }
+    }
+  ],
+  "after": [
+    {
+      "requestedHead": 5,
+      "maximumRelativeYaw": 81.91326158018704,
+      "maximumHeadStep": 0.19526740631138617,
+      "maximumBodyStep": 0.75,
+      "fullSwivel": {
+        "head": 0.8122437056598573,
+        "body": -81.10101787452719
+      }
+    },
+    {
+      "requestedHead": 0,
+      "maximumRelativeYaw": 80.79977232512421,
+      "maximumHeadStep": 0.1733391249263514,
+      "maximumBodyStep": 0.75,
+      "fullSwivel": {
+        "head": -2.944072855960253,
+        "body": -83.74384518108447
+      }
+    },
+    {
+      "requestedHead": -5,
+      "maximumRelativeYaw": 79.16072360343759,
+      "maximumHeadStep": 0.1434995529121581,
+      "maximumBodyStep": 0.75,
+      "fullSwivel": {
+        "head": -6.868568446899972,
+        "body": -86.02929205033756
+      }
+    },
+    {
+      "requestedHead": -5,
+      "maximumRelativeYaw": 81.91326158018704,
+      "maximumHeadStep": 0.19526740631138617,
+      "maximumBodyStep": 0.75,
+      "fullSwivel": {
+        "head": -0.8122437056598573,
+        "body": 81.10101787452719
+      }
+    },
+    {
+      "requestedHead": 0,
+      "maximumRelativeYaw": 80.79977232512421,
+      "maximumHeadStep": 0.1733391249263514,
+      "maximumBodyStep": 0.75,
+      "fullSwivel": {
+        "head": 2.944072855960253,
+        "body": 83.74384518108447
+      }
+    },
+    {
+      "requestedHead": 5,
+      "maximumRelativeYaw": 79.16072360343759,
+      "maximumHeadStep": 0.1434995529121581,
+      "maximumBodyStep": 0.75,
+      "fullSwivel": {
+        "head": 6.868568446899972,
+        "body": 86.02929205033756
+      }
+    }
+  ]
+}
