@@ -1,4 +1,4 @@
-import { coupleOpposingTurns, followPose, neutralPose, parameterLimits, softClampHeadAngle } from "./tracking.mjs";
+import { coupleOpposingTurns, followPose, limitBodyMovement, neutralPose, parameterLimits, softClampHeadAngle } from "./tracking.mjs";
 import { createDeformer } from "./deform.mjs";
 import { loadProfiles } from "./profiles.mjs";
 import { expressionPose, expressions, framingPresets } from "./settings.mjs";
@@ -374,6 +374,7 @@ async function load() {
     if (profiles) {
       const tracking = state.settings.tracking;
       coupleOpposingTurns(renderedPose);
+      limitBodyMovement(renderedPose, tracking.bodyMovementScale);
       renderedPose.ParamAngleY = softClampHeadAngle(values.ParamAngleY, tracking.headTurnMaxY);
       const transform = { x: avatar.x - avatar.pivot.x * avatar.scale.x, y: avatar.y - avatar.pivot.y * avatar.scale.y,
         scaleX: avatar.scale.x * profiles.headLayer.scale.x, scaleY: avatar.scale.y * profiles.headLayer.scale.y,

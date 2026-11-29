@@ -9,7 +9,7 @@ import { join } from "node:path";
 import { test } from "node:test";
 import { setTimeout as wait } from "node:timers/promises";
 import vm from "node:vm";
-import { adaptiveFilter, bodyFollow, coupleOpposingTurns, faceToPose, headAngleFilter, headMotion, medianFace, neutralPose, profileAngle,
+import { adaptiveFilter, bodyFollow, coupleOpposingTurns, faceToPose, headAngleFilter, headMotion, limitBodyMovement, medianFace, neutralPose, profileAngle,
   shouldersToPose, softClampHeadAngle, speechMouth, trackingDefaults } from "./tracking.mjs";
 import { createDeformer } from "./deform.mjs";
 import { turnBlend } from "./profiles.mjs";
@@ -19,6 +19,26 @@ import { sceneResolution } from "./output-size.mjs";
 import { cameraController } from "./camera.mjs";
 
 const rad = Math.PI / 180;
+
+test("body movement limit preserves facial tracking and restores the full range", () => {
+  const original = { ...neutralPose, ParamBodyAngleX: 8, ParamBodyAngleY: -4, ParamBodyAngleZ: 6,
+    ParamShoulderLeft: .8, ParamShoulderRight: -.4, ParamAngleX: 25, ParamMouthOpenY: .7 };
+  const limited = { ...original };
+  limitBodyMovement(limited, .25);
+  assert.equal(limited.ParamBodyAngleX, 2);
+  assert.equal(limited.ParamBodyAngleY, -1);
+  assert.equal(limited.ParamBodyAngleZ, 1.5);
+  assert.equal(limited.ParamShoulderLeft, .2);
+  assert.equal(limited.ParamShoulderRight, -.1);
+  assert.equal(limited.ParamAngleX, 25);
+  assert.equal(limited.ParamMouthOpenY, .7);
+  const restored = { ...original };
+  limitBodyMovement(restored);
+  assert.deepEqual(restored, original);
+  assert.equal(studioSettings({ tracking: { bodyMovementScale: 2 } }).tracking.bodyMovementScale, 1);
+  assert.equal(studioSettings({ tracking: { bodyMovementScale: -.1 } }).tracking.bodyMovementScale, 0);
+  assert.equal(studioSettings({ tracking: { bodyMovementScale: .25 } }).tracking.bodyMovementScale, .25);
+});
 
 test("camera calibration and mouth authority use source time through delayed delivery", t => {
   const child = new EventEmitter();

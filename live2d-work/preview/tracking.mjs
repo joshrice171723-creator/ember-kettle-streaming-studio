@@ -29,6 +29,7 @@ export const trackingDefaults = {
   turnRange: 45,
   swivelRange: 45,
   smoothing: .45,
+  bodyMovementScale: 1,
   lipGain: 1,
   noiseGate: -48,
   linkBlinks: false,
@@ -172,6 +173,14 @@ export function coupleOpposingTurns(pose) {
   const excess = Math.sign(difference) * (magnitude - allowed);
   pose.ParamAngleX -= excess * .32;
   pose.ParamBodyAngleX += excess * .68 / 9;
+}
+
+export function limitBodyMovement(pose, scale = 1) {
+  const strength = clamp(scale);
+  for (const id of ["ParamBodyAngleX", "ParamBodyAngleY", "ParamBodyAngleZ",
+    "ParamShoulderLeft", "ParamShoulderRight"]) {
+    pose[id] *= strength;
+  }
 }
 
 export function speechMouth(visible, voice, gain = 1, visualConfidence = 1) {

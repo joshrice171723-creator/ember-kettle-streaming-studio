@@ -60,6 +60,7 @@ export function studioSettings(input = {}, current = {}) {
       turnRange: range(tracking.turnRange, 30, 65, trackingDefaults.turnRange),
       swivelRange: range(tracking.swivelRange, 30, 65, trackingDefaults.swivelRange),
       smoothing: range(tracking.smoothing, 0, 1, trackingDefaults.smoothing),
+      bodyMovementScale: range(tracking.bodyMovementScale, 0, 1, trackingDefaults.bodyMovementScale),
       lipGain: range(tracking.lipGain, .45, 2, trackingDefaults.lipGain),
       noiseGate: range(tracking.noiseGate, -65, -20, trackingDefaults.noiseGate),
       linkBlinks: flag(tracking.linkBlinks, trackingDefaults.linkBlinks),
