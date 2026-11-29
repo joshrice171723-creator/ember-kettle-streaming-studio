@@ -93,6 +93,9 @@ const poses = [
   ['left up roll', -65, 28, -22], ['right up roll', 65, 28, 22],
   ['left down counter-roll', -65, -28, 22], ['right down counter-roll', 65, -28, -22],
   ['left quarter neutral', -45, 0, 0], ['right quarter neutral', 45, 0, 0],
+  ['left intermediate neutral', -33, 0, 0], ['right intermediate neutral', 33, 0, 0],
+  ['left intermediate tilted', -33, -15, -15], ['right intermediate tilted', 33, 15, 15],
+  ['left intermediate speaking', -33, 0, 0, .55], ['right intermediate speaking', 33, 0, 0, .55],
 ];
 
 async function inspect(file) {
@@ -100,9 +103,10 @@ async function inspect(file) {
   const rewritten = source.replace(/from "\.\/(.*?)"/g, (_, name) => 'from ' + JSON.stringify(pathToFileURL(path.join(preview, name)).href));
   const { loadProfiles } = await import('data:text/javascript;base64,' + Buffer.from(rewritten).toString('base64'));
   const samples = [];
-  for (const [name, yaw, pitch, roll] of poses) {
+  for (const [name, yaw, pitch, roll, mouth = 0] of poses) {
     const rig = await loadProfiles(PIXI);
-    const pose = { ...neutralPose, ParamAngleX: yaw, ParamAngleY: pitch, ParamAngleZ: roll };
+    const pose = { ...neutralPose, ParamAngleX: yaw, ParamAngleY: pitch, ParamAngleZ: roll,
+      ParamMouthOpenY: mouth };
     for (let frame = 0; frame < 90; frame++) rig.render(pose, frame * 1000 / 60);
     for (const layer of rig.headLayer.children) {
       if (!layer.visible) continue;
