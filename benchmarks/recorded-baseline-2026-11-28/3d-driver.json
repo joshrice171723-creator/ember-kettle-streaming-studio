@@ -1,0 +1,11 @@
+{
+  "scope": "Offscreen Windows OpenGL driver capability. No 3D application or game benchmark.",
+  "windows_version": "10.0.26200",
+  "vendor": "Intel",
+  "renderer": "Intel(R) Iris(R) Xe Graphics",
+  "opengl_version": "4.6.0 - Build 32.0.101.6874",
+  "extensions": {
+    "GL_ARB_shader_draw_parameters": true,
+    "GL_ARB_clip_control": true
+  }
+}

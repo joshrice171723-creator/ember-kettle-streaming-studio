@@ -1,0 +1,93 @@
+{
+  "recording": "C:\\Users\\joshr\\AppData\\Local\\Temp\\ember-pro-obs\\qualification-2026-11-28-20-35-41.mkv",
+  "duration_ms": 30156,
+  "render_miss_percent": 76.87265917602997,
+  "encoder_skip_percent": 44.65709728867623,
+  "render_ms_median": 82.807841,
+  "render_ms_p95": 148.43384,
+  "sync_pairs": 2,
+  "audio_minus_picture_ms": [
+    -91.66666666666679,
+    -133.33333333333286
+  ],
+  "sync_pass": false,
+  "timing_resolution_ms": {
+    "video": 16.666666666666668,
+    "audio": 5
+  },
+  "limits": [
+    "Synthetic flash/beep measures recorded A/V alignment.",
+    "Physical face-to-monitor delay requires an external camera.",
+    "No WoW gameplay load was measured.",
+    "OBS render timings are rolling averages sampled every 100 ms."
+  ],
+  "source_audio_minus_picture_ms": 0.0,
+  "corrected_audio_minus_picture_ms": [
+    -91.66666666666679,
+    -133.33333333333286
+  ],
+  "stats_available": true,
+  "decoded_first_seconds": 30,
+  "counter_window": {
+    "first": {
+      "elapsed_ms": "234",
+      "total_frames": "341",
+      "lagged_frames": "200",
+      "average_render_ms": "15.595954",
+      "encoded_frames": "0",
+      "skipped_encode_frames": "0"
+    },
+    "last": {
+      "elapsed_ms": "30156",
+      "total_frames": "2136",
+      "lagged_frames": "1642",
+      "average_render_ms": "53.391216",
+      "encoded_frames": "1041",
+      "skipped_encode_frames": "840"
+    },
+    "increments": {
+      "total_frames": 1795.0,
+      "lagged_frames": 1442.0,
+      "encoded_frames": 1041.0,
+      "skipped_encode_frames": 840.0
+    },
+    "render_miss_percent_from_increments": 80.33426183844011
+  },
+  "obs_final_log": {
+    "path": "C:\\Users\\joshr\\AppData\\Local\\Temp\\ember-pro-obs\\config\\obs-studio\\logs\\2026-11-28 20-35-16.txt",
+    "lines": [
+      "20:36:36.290: Output 'adv_file_output': Total frames output: 1814",
+      "20:36:36.290: Output 'adv_file_output': Total drawn frames: 577 (3021 attempted)",
+      "20:36:36.290: Output 'adv_file_output': Number of lagged frames due to rendering lag/stalls: 2444 (80.9%)",
+      "20:36:40.136: Video stopped, number of skipped frames due to encoding lag: 1817/2029 (89.6%)"
+    ]
+  },
+  "available_video_encoders": [
+    "ffmpeg_aom_av1",
+    "ffmpeg_svt_av1",
+    "obs_qsv11_hevc",
+    "obs_qsv11_v2",
+    "obs_x264"
+  ],
+  "test_scope": "Single portable OBS instance with synthetic avatar640x720 plus file flash/beep,720p60 output,original x264 settings. No game. Background tracker state was not controlled in this earlier run.",
+  "qualification": "failed",
+  "process_shutdown": "Recording stopped and statistics flushed. The portable process exceeded the240s startup-plus-shutdown ceiling and was terminated by its owning runner after the recording.",
+  "normal_obs_restore": {
+    "pid": 8336,
+    "profile": "WoW Forge",
+    "saved_scene": "Ember Kettle Camera Test",
+    "window_visibility": "Parent restored SW_RESTORE after initial hidden relaunch."
+  },
+  "avatar_pixel_proof": {
+    "roi": "Right640x720 half of encoded1280x720 canvas, downscaled320x360. Excludes flash.",
+    "non_background_pixels_10s": 54578,
+    "non_background_pixels_14s": 48142,
+    "changed_pixels_over_12": 42061
+  },
+  "browser_telemetry": {
+    "polls": 67,
+    "nonempty_polls": 48,
+    "viewer_id": "ddb238ed-bd08-4178-bd99-491782984b40",
+    "version": "7b752847e81d"
+  }
+}

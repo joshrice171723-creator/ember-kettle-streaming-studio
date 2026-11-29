@@ -1,0 +1,33 @@
+{
+  "recording": "C:\\Users\\joshr\\AppData\\Local\\Temp\\ember-pro-obs\\qualification-2026-11-28-19-39-59.mkv",
+  "duration_ms": null,
+  "render_miss_percent": null,
+  "encoder_skip_percent": null,
+  "render_ms_median": null,
+  "render_ms_p95": null,
+  "sync_pairs": 2,
+  "audio_minus_picture_ms": [
+    50.00000000000426,
+    -136.66666666665606
+  ],
+  "sync_pass": false,
+  "timing_resolution_ms": {
+    "video": 16.666666666666668,
+    "audio": 5
+  },
+  "limits": [
+    "Synthetic flash/beep measures recorded A/V alignment.",
+    "Physical face-to-monitor delay requires an external camera.",
+    "No WoW gameplay load was measured.",
+    "OBS render timings are rolling averages sampled every 100 ms."
+  ],
+  "source_audio_minus_picture_ms": 0.0,
+  "corrected_audio_minus_picture_ms": [
+    50.00000000000426,
+    -136.66666666665606
+  ],
+  "stats_available": false,
+  "validity": "Exploratory partial recording. Timer errors interrupted the controlled duration and frame counters. A/V sample count is too small for qualification.",
+  "extra_load": "The production OBS instance remained open. Repeated Lua timer errors also added load.",
+  "timing_scope": "Synthetic movement and flash/beep. No webcam, microphone, or game used by the isolated profile."
+}

@@ -1,0 +1,176 @@
+{
+  "date": "2026-11-28",
+  "model": "Ember Kettle",
+  "scope": "Local OBS output source and live face tracker. OBS and WoW processes were open. Gameplay load was uncontrolled.",
+  "liveStatus": {
+    "method": "Read the live status roughly every half second. Summaries describe the values seen by these polls. Individual camera and inference frames were not independently timestamped by this test.",
+    "elapsedMs": 40580,
+    "polls": 52,
+    "errors": 0,
+    "faceReportedPolls": 36,
+    "stalledPolls": 1,
+    "darkPolls": 0,
+    "cameraFps": {
+      "samples": 52,
+      "min": 0.6,
+      "p10": 2.8,
+      "median": 13.1,
+      "p90": 19.8,
+      "max": 24.8
+    },
+    "faceTrackerAnalysesPerSecond": {
+      "samples": 52,
+      "min": 0.6,
+      "p10": 0.6,
+      "median": 4.7,
+      "p90": 7.8,
+      "max": 8.8
+    },
+    "readToFaceResultMsWhenFaceReported": {
+      "samples": 36,
+      "min": 30,
+      "p10": 106,
+      "median": 173,
+      "p90": 524,
+      "max": 1196
+    },
+    "timingDefinition": "The Python worker measures from completion of a Windows camera read to preparation of the face result. The metric excludes camera exposure, OBS rendering and the display."
+  },
+  "turnReplay": {
+    "method": "The profile renderer received each held yaw for 64 simulated output ticks at 60 Hz. All other inputs stayed neutral.",
+    "samples": [
+      {
+        "inputYawDegrees": 0,
+        "frontOpacity": 1,
+        "visibleProfileHeads": []
+      },
+      {
+        "inputYawDegrees": 38.4,
+        "frontOpacity": 1,
+        "visibleProfileHeads": []
+      },
+      {
+        "inputYawDegrees": 38.6,
+        "frontOpacity": 0,
+        "visibleProfileHeads": [
+          {
+            "angle": 45,
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "inputYawDegrees": 38.4,
+        "frontOpacity": 1,
+        "visibleProfileHeads": []
+      },
+      {
+        "inputYawDegrees": 73.4,
+        "frontOpacity": 0,
+        "visibleProfileHeads": [
+          {
+            "angle": 45,
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "inputYawDegrees": 73.6,
+        "frontOpacity": 0,
+        "visibleProfileHeads": [
+          {
+            "angle": 90,
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "inputYawDegrees": 73.4,
+        "frontOpacity": 0,
+        "visibleProfileHeads": [
+          {
+            "angle": 45,
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "inputYawDegrees": -38.4,
+        "frontOpacity": 1,
+        "visibleProfileHeads": []
+      },
+      {
+        "inputYawDegrees": -38.6,
+        "frontOpacity": 0,
+        "visibleProfileHeads": [
+          {
+            "angle": -45,
+            "opacity": 1
+          }
+        ]
+      }
+    ],
+    "visualCheck": "An isolated browser used the output renderer and a synthetic pose source. The screenshot shows the two settled poses at 38.4 and 38.6 degrees.",
+    "image": "ember-head-turn-comparison.png"
+  },
+  "mouth": {
+    "nativeParameters": [
+      {
+        "id": "ParamMouthForm",
+        "keys": 0
+      },
+      {
+        "id": "ParamMouthOpenY",
+        "keys": 2
+      }
+    ],
+    "syntheticMix": {
+      "visibleMouthOpen": 0,
+      "cases": [
+        {
+          "mic": 0,
+          "gain": 1,
+          "open": 0
+        },
+        {
+          "mic": 0.5,
+          "gain": 1,
+          "open": 0.36
+        },
+        {
+          "mic": 1,
+          "gain": 1,
+          "open": 0.72
+        }
+      ]
+    }
+  },
+  "verifiedSources": [
+    {
+      "file": "profiles.mjs",
+      "sha256": "0cc0322d11ee6b70dda05c2738741c8dd0fb4cacbd2ee19f15e715b68e78438c",
+      "matchesWorkspace": true
+    },
+    {
+      "file": "preview.mjs",
+      "sha256": "f04239bca93750e333d9699f4bb4fdcca6b5fdf7251967fc99dace9ca96800e8",
+      "matchesWorkspace": true
+    },
+    {
+      "file": "tracking.mjs",
+      "sha256": "b6d83427d4dae75c972c79e957d3dc3cf653beed5e7e9a1c8653dce9b12833c0",
+      "matchesWorkspace": true
+    },
+    {
+      "file": "model/Ember Kettle.moc3",
+      "sha256": "357023e85a4c808ad3ce654affed34efbf679703e1264600a5da0e039934ca04",
+      "matchesWorkspace": true
+    }
+  ],
+  "unmeasured": [
+    "Physical mouth motion to photons on the OBS monitor",
+    "Audio-to-picture offset in an OBS recording",
+    "Accuracy against labelled speech or head motion",
+    "Sustained OBS and game performance under representative gameplay"
+  ]
+}

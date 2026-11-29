@@ -1,0 +1,43 @@
+{
+  "method": "Generated yaw, 60 Hz render, 0.63 degree bounded input noise, 650 ms tracking loss. Filter response only.",
+  "before": [
+    {
+      "samplesPerSecond": 15,
+      "heldYawRmsDegrees": 0.37,
+      "slowTurnRmsDegrees": 0.51,
+      "stopSettleMs": 0,
+      "reverseSettleMs": 183.33,
+      "largestStepDuringLossDegrees": 1.44,
+      "reacquireWithinOneDegreeMs": 66.67
+    },
+    {
+      "samplesPerSecond": 30,
+      "heldYawRmsDegrees": 0.24,
+      "slowTurnRmsDegrees": 0.48,
+      "stopSettleMs": 0,
+      "reverseSettleMs": 0,
+      "largestStepDuringLossDegrees": 1.41,
+      "reacquireWithinOneDegreeMs": 33.33
+    }
+  ],
+  "after": [
+    {
+      "samplesPerSecond": 15,
+      "heldYawRmsDegrees": 0.36,
+      "slowTurnRmsDegrees": 0.53,
+      "stopSettleMs": 0,
+      "reverseSettleMs": 116.67,
+      "largestStepDuringLossDegrees": 1.44,
+      "reacquireWithinOneDegreeMs": 66.67
+    },
+    {
+      "samplesPerSecond": 30,
+      "heldYawRmsDegrees": 0.24,
+      "slowTurnRmsDegrees": 0.48,
+      "stopSettleMs": 0,
+      "reverseSettleMs": 0,
+      "largestStepDuringLossDegrees": 1.41,
+      "reacquireWithinOneDegreeMs": 33.33
+    }
+  ]
+}

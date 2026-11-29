@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8"><title>Raid desk</title>
+<style>
+*{box-sizing:border-box}body{margin:0;width:1280px;height:720px;overflow:hidden;background:linear-gradient(90deg,#06151cf0,#0a1821e8),url("citadel.jpg") center/cover;color:#eee6d5;font:20px "Segoe UI",sans-serif}
+header,footer{position:absolute;left:20px;right:20px;display:flex;align-items:center;justify-content:space-between}
+header{height:64px;border-bottom:1px solid #826543}h1{font:32px Georgia;margin:0}small,.label{font:bold 14px "Segoe UI";letter-spacing:2px;color:#dfb57a}
+main,aside,.portrait{position:absolute;border:1px solid #937249}main{left:13px;top:69px;width:1010px;height:569px;background:#071319}
+.portrait{left:1035px;top:69px;width:232px;height:132px;background:linear-gradient(0deg,#10232a37,transparent),url("citadel.jpg") 89% 46%/250%}
+aside{left:1035px;top:212px;width:232px;bottom:18px;padding:13px;background:#091820e8;display:flex;flex-direction:column}
+h2{font:24px Georgia;margin:0 0 7px}#status{font:13px "Segoe UI";color:#bcb9ac}#messages{overflow:hidden;margin-top:12px;display:flex;flex-direction:column;justify-content:flex-end;flex:1;gap:10px}
+.msg{flex:none;border-top:1px solid #34454b;padding-top:5px;overflow-wrap:anywhere;font:18px/1.24 "Segoe UI"}b{color:#f1bf84;font-size:15px;display:block}
+footer{top:647px;right:261px;height:58px;justify-content:flex-start;gap:125px}.notice{color:#ffd197}
+</style>
+<header><h1>Ember Kettle</h1><small>WORLD OF WARCRAFT</small></header>
+<main></main><div class="portrait"></div>
+<aside><h2>Raid chat</h2><div id="status">Connecting to Twitch…</div><div id="messages"></div></aside>
+
+<script src="chat.js"></script>

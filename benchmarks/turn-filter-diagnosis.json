@@ -1,0 +1,1175 @@
+{
+  "fingerprints": {
+    "after/preview.mjs": "d4f08eb724b2e273c6d5ecb490ad672b5c6d64e5f5a018ef02b7a1e2e7ec0de7",
+    "after/tracking.mjs": "36472ecbf3e42e77d1666ef636d3f15fd2c23e98253d0ff7e5567dac49ac8904",
+    "after/deform.mjs": "89da084314e5dd4e4515c9bda44ffb9500e4c42b600a6962015bc1b0a5e4895e",
+    "after/profiles.mjs": "6ef626a17a0721fae8f53c480926357416a1e24bed5e0d2f250fb2edfcfb7c36",
+    "after/settings.mjs": "e834df6e82e38cb0cf325b0caaa95569f23c295d1861c4ead36ba9635e0caa81",
+    "after/studio-ui.mjs": "62ee4b049607dcb3f56d99a7730d4c57632c48b6ff352f398c5885341f4b4811",
+    "after/model-files.mjs": "cf0e2cf62a2e5698d6b46f22def9334b1c8056763e05f4024af745f73be29be6",
+    "after/frame-report.mjs": "b4d9bccd2820efeb586bcd8c054b4863df8215981a3787a0924f336f051df7cb",
+    "after/turn-surface.mjs": "0ff41a495bf877db39fc787a539ca975573f5720df51db98058a6e3302eac7f9",
+    "after/registration.mjs": "eed0b9d72180f7b38dac7336b0c312c455afd9ffdc9f0270fe40e04095af6a19",
+    "after/articulation.mjs": "086dd9584fb1670598d043062aa2e80c05a4a6b188dc9352512f8931c0bb1bdf"
+  },
+  "attempts": [
+    {
+      "mode": "plain",
+      "rendered": true
+    },
+    {
+      "mode": "none",
+      "rendered": true
+    },
+    {
+      "mode": "all-renderable",
+      "rendered": true
+    }
+  ],
+  "errors": [],
+  "logs": [],
+  "inspection": {
+    "projection": {
+      "head": 0.8306920046301662,
+      "body": 1,
+      "headShift": 0,
+      "headTurn": 0.4276459333355711,
+      "bodyTurn": 0,
+      "mountX": 0,
+      "mountY": 0,
+      "neckX": -16.829526621832084,
+      "neckY": 17.297811792524964,
+      "neckTilt": 0
+    },
+    "pose": {
+      "ParamAngleX": 24,
+      "ParamAngleY": 0,
+      "ParamAngleZ": 0,
+      "ParamBodyAngleX": 0,
+      "ParamBodyAngleY": 0,
+      "ParamBodyAngleZ": 0,
+      "ParamEyeLOpen": 1,
+      "ParamEyeROpen": 1,
+      "ParamEyeLSmile": 0,
+      "ParamEyeRSmile": 0,
+      "ParamEyeBallX": 0,
+      "ParamEyeBallY": 0,
+      "ParamBrowLY": 0,
+      "ParamBrowRY": 0,
+      "ParamMouthOpenY": 0,
+      "ParamMouthForm": 0,
+      "ParamShoulderLeft": 0,
+      "ParamShoulderRight": 0
+    },
+    "avatar": {
+      "type": "r",
+      "renderable": true,
+      "visible": true,
+      "alpha": 1,
+      "worldAlpha": 1,
+      "worldTransform": {
+        "a": 0.5868263473053892,
+        "b": 0,
+        "c": 0,
+        "d": 0.5868263473053892,
+        "tx": 8,
+        "ty": 9.317365269461106
+      },
+      "bounds": {
+        "x": 235.10365295410156,
+        "y": 45.23650360107422,
+        "width": 365.21958923339844,
+        "height": 372.5612258911133,
+        "type": 1
+      },
+      "filterArea": null,
+      "children": [
+        {
+          "type": "ke",
+          "renderable": false,
+          "visible": true,
+          "alpha": 1,
+          "worldAlpha": 1,
+          "worldTransform": {
+            "a": 0.5868263473053892,
+            "b": 0,
+            "c": 0,
+            "d": 0.5868263473053892,
+            "tx": 8,
+            "ty": 9.317365269461106
+          },
+          "bounds": {
+            "x": 8,
+            "y": 9.317365269461106,
+            "width": 784,
+            "height": 901.3652694610778,
+            "type": 1
+          },
+          "filterArea": null,
+          "children": []
+        },
+        {
+          "type": "r",
+          "renderable": true,
+          "visible": true,
+          "alpha": 1,
+          "worldAlpha": 1,
+          "worldTransform": {
+            "a": 0.5868263473053892,
+            "b": 0,
+            "c": 0,
+            "d": 0.5868263473053892,
+            "tx": 8,
+            "ty": 9.317365269461106
+          },
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "type": 1
+          },
+          "filterArea": null,
+          "children": []
+        },
+        {
+          "type": "r",
+          "renderable": true,
+          "visible": true,
+          "alpha": 1,
+          "worldAlpha": 1,
+          "worldTransform": {
+            "a": 0.5868263473053892,
+            "b": 0,
+            "c": 0,
+            "d": 0.5868263473053892,
+            "tx": 8,
+            "ty": 9.317365269461106
+          },
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "type": 1
+          },
+          "filterArea": null,
+          "children": [
+            {
+              "type": "r",
+              "renderable": false,
+              "visible": false,
+              "alpha": 1,
+              "worldAlpha": 1,
+              "worldTransform": {
+                "a": 1,
+                "b": 0,
+                "c": 0,
+                "d": 1,
+                "tx": 0,
+                "ty": 0
+              },
+              "bounds": {
+                "x": 205,
+                "y": 521,
+                "width": 909,
+                "height": 969,
+                "type": 1
+              },
+              "filterArea": null,
+              "children": [
+                {
+                  "type": "e",
+                  "renderable": true,
+                  "visible": true,
+                  "alpha": 1,
+                  "worldAlpha": 1,
+                  "worldTransform": {
+                    "a": 1,
+                    "b": 0,
+                    "c": 0,
+                    "d": 1,
+                    "tx": 0,
+                    "ty": 0
+                  },
+                  "bounds": {
+                    "x": 205,
+                    "y": 521,
+                    "width": 909,
+                    "height": 969,
+                    "type": 1
+                  },
+                  "filterArea": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "r",
+              "renderable": false,
+              "visible": false,
+              "alpha": 1,
+              "worldAlpha": 1,
+              "worldTransform": {
+                "a": 1,
+                "b": 0,
+                "c": 0,
+                "d": 1,
+                "tx": 0,
+                "ty": 0
+              },
+              "bounds": {
+                "x": 175,
+                "y": 521,
+                "width": 949,
+                "height": 957,
+                "type": 1
+              },
+              "filterArea": null,
+              "children": [
+                {
+                  "type": "e",
+                  "renderable": true,
+                  "visible": true,
+                  "alpha": 1,
+                  "worldAlpha": 1,
+                  "worldTransform": {
+                    "a": 1,
+                    "b": 0,
+                    "c": 0,
+                    "d": 1,
+                    "tx": 0,
+                    "ty": 0
+                  },
+                  "bounds": {
+                    "x": 175,
+                    "y": 521,
+                    "width": 949,
+                    "height": 957,
+                    "type": 1
+                  },
+                  "filterArea": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "r",
+              "renderable": false,
+              "visible": false,
+              "alpha": 1,
+              "worldAlpha": 1,
+              "worldTransform": {
+                "a": 1,
+                "b": 0,
+                "c": 0,
+                "d": 1,
+                "tx": 0,
+                "ty": 0
+              },
+              "bounds": {
+                "x": 401,
+                "y": 521,
+                "width": 549,
+                "height": 961,
+                "type": 1
+              },
+              "filterArea": null,
+              "children": [
+                {
+                  "type": "e",
+                  "renderable": true,
+                  "visible": true,
+                  "alpha": 1,
+                  "worldAlpha": 1,
+                  "worldTransform": {
+                    "a": 1,
+                    "b": 0,
+                    "c": 0,
+                    "d": 1,
+                    "tx": 0,
+                    "ty": 0
+                  },
+                  "bounds": {
+                    "x": 401,
+                    "y": 521,
+                    "width": 549,
+                    "height": 961,
+                    "type": 1
+                  },
+                  "filterArea": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "r",
+              "renderable": false,
+              "visible": false,
+              "alpha": 1,
+              "worldAlpha": 1,
+              "worldTransform": {
+                "a": 1,
+                "b": 0,
+                "c": 0,
+                "d": 1,
+                "tx": 0,
+                "ty": 0
+              },
+              "bounds": {
+                "x": 392,
+                "y": 521,
+                "width": 556,
+                "height": 964,
+                "type": 1
+              },
+              "filterArea": null,
+              "children": [
+                {
+                  "type": "e",
+                  "renderable": true,
+                  "visible": true,
+                  "alpha": 1,
+                  "worldAlpha": 1,
+                  "worldTransform": {
+                    "a": 1,
+                    "b": 0,
+                    "c": 0,
+                    "d": 1,
+                    "tx": 0,
+                    "ty": 0
+                  },
+                  "bounds": {
+                    "x": 392,
+                    "y": 521,
+                    "width": 556,
+                    "height": 964,
+                    "type": 1
+                  },
+                  "filterArea": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "r",
+          "renderable": true,
+          "visible": true,
+          "alpha": 1,
+          "worldAlpha": 1,
+          "worldTransform": {
+            "a": 0.5868263473053892,
+            "b": 0,
+            "c": 0,
+            "d": 0.5868263473053892,
+            "tx": 8,
+            "ty": 9.317365269461106
+          },
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0,
+            "type": 1
+          },
+          "filterArea": {
+            "x": 0,
+            "y": 0,
+            "width": 800,
+            "height": 920,
+            "type": 1
+          },
+          "filters": [
+            {
+              "enabled": true,
+              "padding": 0,
+              "resolution": 1,
+              "uniforms": {
+                "origin": [
+                  8,
+                  9.317365646362305
+                ],
+                "inverseScale": [
+                  1.704081654548645,
+                  1.704081654548645
+                ],
+                "extent": [
+                  295,
+                  1040
+                ],
+                "phase": 0.16930799536983376,
+                "direction": 1,
+                "nextView": 0,
+                "filterGlobals": {
+                  "group": true,
+                  "syncUniforms": {},
+                  "dirtyId": 2,
+                  "id": 1,
+                  "static": true,
+                  "ubo": false,
+                  "uniforms": {
+                    "outputFrame": {
+                      "x": 0,
+                      "y": 0,
+                      "width": 800,
+                      "height": 920,
+                      "type": 1
+                    },
+                    "inputSize": {
+                      "0": 800,
+                      "1": 920,
+                      "2": 0.0012499999720603228,
+                      "3": 0.0010869564721360803
+                    },
+                    "inputPixel": {
+                      "0": 800,
+                      "1": 920,
+                      "2": 0.0012499999720603228,
+                      "3": 0.0010869564721360803
+                    },
+                    "inputClamp": {
+                      "0": 0.0006249999860301614,
+                      "1": 0.0005434782360680401,
+                      "2": 0.9993749856948853,
+                      "3": 0.9994564652442932
+                    },
+                    "resolution": 1,
+                    "filterArea": {
+                      "0": 800,
+                      "1": 920,
+                      "2": 0,
+                      "3": 0
+                    },
+                    "filterClamp": {
+                      "0": 0.0006249999860301614,
+                      "1": 0.0005434782360680401,
+                      "2": 0.9993749856948853,
+                      "3": 0.9994564652442932
+                    }
+                  }
+                },
+                "globals": {
+                  "group": true,
+                  "syncUniforms": {},
+                  "dirtyId": 7,
+                  "id": 0,
+                  "static": true,
+                  "ubo": false,
+                  "uniforms": {
+                    "projectionMatrix": {
+                      "array": {
+                        "0": 0.0024999999441206455,
+                        "1": 0,
+                        "2": 0,
+                        "3": 0,
+                        "4": -0.0021739129442721605,
+                        "5": 0,
+                        "6": -1,
+                        "7": 1,
+                        "8": 1
+                      },
+                      "a": 0.0025,
+                      "b": 0,
+                      "c": 0,
+                      "d": -0.002173913043478261,
+                      "tx": -1,
+                      "ty": 1
+                    }
+                  }
+                }
+              },
+              "fragment": "precision mediump float;\n#define SHADER_NAME pixi-shader-4\nprecision highp float;\nvarying vec2 vTextureCoord;\nuniform sampler2D uSampler;\nuniform vec4 inputSize;\nuniform vec4 outputFrame;\nuniform vec2 origin;\nuniform vec2 inverseScale;\nuniform vec2 extent;\nuniform float phase;\nuniform float direction;\nuniform float nextView;\nvoid main() {\n  vec2 art = (outputFrame.xy + vTextureCoord * inputSize.xy - origin) * inverseScale;\n  float x = 668.0 + direction * (art.x - 668.0);\n  float edge = mix(extent.y + 34.0, extent.x - 34.0, phase)\n    + 13.0 * sin((art.y - 350.0) / 137.0);\n  float reveal = smoothstep(edge - 5.0, edge + 5.0, x);\n  // The older surface covers the feather until the new surface is opaque.\n  float keep = 1.0 - smoothstep(edge + 5.0, edge + 6.5, x);\n  gl_FragColor = texture2D(uSampler, vTextureCoord) * mix(keep, reveal, nextView);\n}"
+            }
+          ],
+          "children": []
+        },
+        {
+          "type": "r",
+          "renderable": true,
+          "visible": true,
+          "alpha": 1,
+          "worldAlpha": 1,
+          "worldTransform": {
+            "a": 0.5868263473053892,
+            "b": 0,
+            "c": 0,
+            "d": 0.5868263473053892,
+            "tx": 8,
+            "ty": 9.317365269461106
+          },
+          "bounds": {
+            "x": 235.10365295410156,
+            "y": 45.23650360107422,
+            "width": 365.21958923339844,
+            "height": 372.5612258911133,
+            "type": 1
+          },
+          "filterArea": null,
+          "children": [
+            {
+              "type": "r",
+              "renderable": false,
+              "visible": false,
+              "alpha": 1,
+              "worldAlpha": 1,
+              "worldTransform": {
+                "a": 1,
+                "b": 0,
+                "c": 0,
+                "d": 1,
+                "tx": 0,
+                "ty": 0
+              },
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 927,
+                "height": 695,
+                "type": 1
+              },
+              "filterArea": null,
+              "children": [
+                {
+                  "type": "e",
+                  "renderable": true,
+                  "visible": true,
+                  "alpha": 1,
+                  "worldAlpha": 1,
+                  "worldTransform": {
+                    "a": 1,
+                    "b": 0,
+                    "c": 0,
+                    "d": 1,
+                    "tx": 0,
+                    "ty": 0
+                  },
+                  "bounds": {
+                    "x": 358,
+                    "y": 88,
+                    "width": 569,
+                    "height": 607,
+                    "type": 1
+                  },
+                  "filterArea": null,
+                  "children": []
+                },
+                {
+                  "type": "e",
+                  "renderable": true,
+                  "visible": true,
+                  "alpha": 1,
+                  "worldAlpha": 1,
+                  "worldTransform": {
+                    "a": 1,
+                    "b": 0,
+                    "c": 0,
+                    "d": 1,
+                    "tx": 0,
+                    "ty": 0
+                  },
+                  "bounds": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0,
+                    "type": 1
+                  },
+                  "filterArea": null,
+                  "children": []
+                },
+                {
+                  "type": "e",
+                  "renderable": true,
+                  "visible": true,
+                  "alpha": 1,
+                  "worldAlpha": 1,
+                  "worldTransform": {
+                    "a": 1,
+                    "b": 0,
+                    "c": 0,
+                    "d": 1,
+                    "tx": 0,
+                    "ty": 0
+                  },
+                  "bounds": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0,
+                    "type": 1
+                  },
+                  "filterArea": null,
+                  "children": []
+                },
+                {
+                  "type": "r",
+                  "renderable": true,
+                  "visible": true,
+                  "alpha": 1,
+                  "worldAlpha": 1,
+                  "worldTransform": {
+                    "a": 1,
+                    "b": 0,
+                    "c": 0,
+                    "d": 1,
+                    "tx": 0,
+                    "ty": 0
+                  },
+                  "bounds": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0,
+                    "type": 1
+                  },
+                  "filterArea": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "r",
+              "renderable": true,
+              "visible": true,
+              "alpha": 1,
+              "worldAlpha": 1,
+              "worldTransform": {
+                "a": 0.5868263473053892,
+                "b": 0,
+                "c": 0,
+                "d": 0.5868263473053892,
+                "tx": 8,
+                "ty": 9.317365269461106
+              },
+              "bounds": {
+                "x": 235.10365295410156,
+                "y": 45.23650360107422,
+                "width": 365.21958923339844,
+                "height": 372.5612258911133,
+                "type": 1
+              },
+              "filterArea": {
+                "x": 0,
+                "y": 0,
+                "width": 800,
+                "height": 920,
+                "type": 1
+              },
+              "filters": [
+                {
+                  "enabled": true,
+                  "padding": 0,
+                  "resolution": 1,
+                  "uniforms": {
+                    "origin": [
+                      8,
+                      9.317365646362305
+                    ],
+                    "inverseScale": [
+                      1.704081654548645,
+                      1.704081654548645
+                    ],
+                    "extent": [
+                      295,
+                      1040
+                    ],
+                    "phase": 0.16930799536983374,
+                    "direction": 1,
+                    "nextView": 1,
+                    "filterGlobals": {
+                      "group": true,
+                      "syncUniforms": {},
+                      "dirtyId": 2,
+                      "id": 1,
+                      "static": true,
+                      "ubo": false,
+                      "uniforms": {
+                        "outputFrame": {
+                          "x": 0,
+                          "y": 0,
+                          "width": 800,
+                          "height": 920,
+                          "type": 1
+                        },
+                        "inputSize": {
+                          "0": 800,
+                          "1": 920,
+                          "2": 0.0012499999720603228,
+                          "3": 0.0010869564721360803
+                        },
+                        "inputPixel": {
+                          "0": 800,
+                          "1": 920,
+                          "2": 0.0012499999720603228,
+                          "3": 0.0010869564721360803
+                        },
+                        "inputClamp": {
+                          "0": 0.0006249999860301614,
+                          "1": 0.0005434782360680401,
+                          "2": 0.9993749856948853,
+                          "3": 0.9994564652442932
+                        },
+                        "resolution": 1,
+                        "filterArea": {
+                          "0": 800,
+                          "1": 920,
+                          "2": 0,
+                          "3": 0
+                        },
+                        "filterClamp": {
+                          "0": 0.0006249999860301614,
+                          "1": 0.0005434782360680401,
+                          "2": 0.9993749856948853,
+                          "3": 0.9994564652442932
+                        }
+                      }
+                    },
+                    "globals": {
+                      "group": true,
+                      "syncUniforms": {},
+                      "dirtyId": 7,
+                      "id": 0,
+                      "static": true,
+                      "ubo": false,
+                      "uniforms": {
+                        "projectionMatrix": {
+                          "array": {
+                            "0": 0.0024999999441206455,
+                            "1": 0,
+                            "2": 0,
+                            "3": 0,
+                            "4": -0.0021739129442721605,
+                            "5": 0,
+                            "6": -1,
+                            "7": 1,
+                            "8": 1
+                          },
+                          "a": 0.0025,
+                          "b": 0,
+                          "c": 0,
+                          "d": -0.002173913043478261,
+                          "tx": -1,
+                          "ty": 1
+                        }
+                      }
+                    }
+                  },
+                  "fragment": "precision mediump float;\n#define SHADER_NAME pixi-shader-4\nprecision highp float;\nvarying vec2 vTextureCoord;\nuniform sampler2D uSampler;\nuniform vec4 inputSize;\nuniform vec4 outputFrame;\nuniform vec2 origin;\nuniform vec2 inverseScale;\nuniform vec2 extent;\nuniform float phase;\nuniform float direction;\nuniform float nextView;\nvoid main() {\n  vec2 art = (outputFrame.xy + vTextureCoord * inputSize.xy - origin) * inverseScale;\n  float x = 668.0 + direction * (art.x - 668.0);\n  float edge = mix(extent.y + 34.0, extent.x - 34.0, phase)\n    + 13.0 * sin((art.y - 350.0) / 137.0);\n  float reveal = smoothstep(edge - 5.0, edge + 5.0, x);\n  // The older surface covers the feather until the new surface is opaque.\n  float keep = 1.0 - smoothstep(edge + 5.0, edge + 6.5, x);\n  gl_FragColor = texture2D(uSampler, vTextureCoord) * mix(keep, reveal, nextView);\n}"
+                }
+              ],
+              "children": [
+                {
+                  "type": "e",
+                  "renderable": true,
+                  "visible": true,
+                  "alpha": 1,
+                  "worldAlpha": 1,
+                  "worldTransform": {
+                    "a": 0.5868263473053892,
+                    "b": 0,
+                    "c": 0,
+                    "d": 0.5868263473053892,
+                    "tx": 8,
+                    "ty": 9.317365269461106
+                  },
+                  "bounds": {
+                    "x": 235.10365295410156,
+                    "y": 45.23650360107422,
+                    "width": 365.21958923339844,
+                    "height": 372.5612258911133,
+                    "type": 1
+                  },
+                  "filterArea": null,
+                  "children": []
+                },
+                {
+                  "type": "e",
+                  "renderable": true,
+                  "visible": false,
+                  "alpha": 1,
+                  "worldAlpha": 1,
+                  "worldTransform": {
+                    "a": 1,
+                    "b": 0,
+                    "c": 0,
+                    "d": 1,
+                    "tx": 0,
+                    "ty": 0
+                  },
+                  "bounds": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0,
+                    "type": 1
+                  },
+                  "filterArea": null,
+                  "children": []
+                },
+                {
+                  "type": "e",
+                  "renderable": true,
+                  "visible": false,
+                  "alpha": 1,
+                  "worldAlpha": 1,
+                  "worldTransform": {
+                    "a": 1,
+                    "b": 0,
+                    "c": 0,
+                    "d": 1,
+                    "tx": 0,
+                    "ty": 0
+                  },
+                  "bounds": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0,
+                    "type": 1
+                  },
+                  "filterArea": null,
+                  "children": []
+                },
+                {
+                  "type": "r",
+                  "renderable": true,
+                  "visible": true,
+                  "alpha": 1,
+                  "worldAlpha": 1,
+                  "worldTransform": {
+                    "a": 0.5868263473053892,
+                    "b": 0,
+                    "c": 0,
+                    "d": 0.5868263473053892,
+                    "tx": 8,
+                    "ty": 9.317365269461106
+                  },
+                  "bounds": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0,
+                    "type": 1
+                  },
+                  "filterArea": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "r",
+              "renderable": false,
+              "visible": false,
+              "alpha": 1,
+              "worldAlpha": 1,
+              "worldTransform": {
+                "a": 1,
+                "b": 0,
+                "c": 0,
+                "d": 1,
+                "tx": 0,
+                "ty": 0
+              },
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 953,
+                "height": 701,
+                "type": 1
+              },
+              "filterArea": null,
+              "children": [
+                {
+                  "type": "e",
+                  "renderable": true,
+                  "visible": true,
+                  "alpha": 1,
+                  "worldAlpha": 1,
+                  "worldTransform": {
+                    "a": 1,
+                    "b": 0,
+                    "c": 0,
+                    "d": 1,
+                    "tx": 0,
+                    "ty": 0
+                  },
+                  "bounds": {
+                    "x": 409,
+                    "y": 82,
+                    "width": 544,
+                    "height": 619,
+                    "type": 1
+                  },
+                  "filterArea": null,
+                  "children": []
+                },
+                {
+                  "type": "e",
+                  "renderable": true,
+                  "visible": true,
+                  "alpha": 1,
+                  "worldAlpha": 1,
+                  "worldTransform": {
+                    "a": 1,
+                    "b": 0,
+                    "c": 0,
+                    "d": 1,
+                    "tx": 0,
+                    "ty": 0
+                  },
+                  "bounds": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0,
+                    "type": 1
+                  },
+                  "filterArea": null,
+                  "children": []
+                },
+                {
+                  "type": "e",
+                  "renderable": true,
+                  "visible": true,
+                  "alpha": 1,
+                  "worldAlpha": 1,
+                  "worldTransform": {
+                    "a": 1,
+                    "b": 0,
+                    "c": 0,
+                    "d": 1,
+                    "tx": 0,
+                    "ty": 0
+                  },
+                  "bounds": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0,
+                    "type": 1
+                  },
+                  "filterArea": null,
+                  "children": []
+                },
+                {
+                  "type": "r",
+                  "renderable": true,
+                  "visible": true,
+                  "alpha": 1,
+                  "worldAlpha": 1,
+                  "worldTransform": {
+                    "a": 1,
+                    "b": 0,
+                    "c": 0,
+                    "d": 1,
+                    "tx": 0,
+                    "ty": 0
+                  },
+                  "bounds": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0,
+                    "type": 1
+                  },
+                  "filterArea": null,
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "r",
+              "renderable": false,
+              "visible": false,
+              "alpha": 1,
+              "worldAlpha": 1,
+              "worldTransform": {
+                "a": 1,
+                "b": 0,
+                "c": 0,
+                "d": 1,
+                "tx": 0,
+                "ty": 0
+              },
+              "bounds": {
+                "x": 0,
+                "y": 0,
+                "width": 949,
+                "height": 723,
+                "type": 1
+              },
+              "filterArea": null,
+              "children": [
+                {
+                  "type": "e",
+                  "renderable": true,
+                  "visible": true,
+                  "alpha": 1,
+                  "worldAlpha": 1,
+                  "worldTransform": {
+                    "a": 1,
+                    "b": 0,
+                    "c": 0,
+                    "d": 1,
+                    "tx": 0,
+                    "ty": 0
+                  },
+                  "bounds": {
+                    "x": 405,
+                    "y": 83,
+                    "width": 544,
+                    "height": 640,
+                    "type": 1
+                  },
+                  "filterArea": null,
+                  "children": []
+                },
+                {
+                  "type": "e",
+                  "renderable": true,
+                  "visible": true,
+                  "alpha": 1,
+                  "worldAlpha": 1,
+                  "worldTransform": {
+                    "a": 1,
+                    "b": 0,
+                    "c": 0,
+                    "d": 1,
+                    "tx": 0,
+                    "ty": 0
+                  },
+                  "bounds": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0,
+                    "type": 1
+                  },
+                  "filterArea": null,
+                  "children": []
+                },
+                {
+                  "type": "e",
+                  "renderable": true,
+                  "visible": true,
+                  "alpha": 1,
+                  "worldAlpha": 1,
+                  "worldTransform": {
+                    "a": 1,
+                    "b": 0,
+                    "c": 0,
+                    "d": 1,
+                    "tx": 0,
+                    "ty": 0
+                  },
+                  "bounds": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0,
+                    "type": 1
+                  },
+                  "filterArea": null,
+                  "children": []
+                },
+                {
+                  "type": "r",
+                  "renderable": true,
+                  "visible": true,
+                  "alpha": 1,
+                  "worldAlpha": 1,
+                  "worldTransform": {
+                    "a": 1,
+                    "b": 0,
+                    "c": 0,
+                    "d": 1,
+                    "tx": 0,
+                    "ty": 0
+                  },
+                  "bounds": {
+                    "x": 0,
+                    "y": 0,
+                    "width": 0,
+                    "height": 0,
+                    "type": 1
+                  },
+                  "filterArea": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "glError": 0,
+    "shaders": [
+      {
+        "action": "link",
+        "status": true,
+        "log": ""
+      },
+      {
+        "action": "link",
+        "status": true,
+        "log": ""
+      },
+      {
+        "action": "link",
+        "status": true,
+        "log": ""
+      },
+      {
+        "action": "link",
+        "status": true,
+        "log": ""
+      },
+      {
+        "action": "compile",
+        "status": true,
+        "log": "",
+        "source": "precision highp float;\n#define SHADER_NAME pixi-shader-4\nattribute vec2 aVertexPosition;\n\nuniform mat3 projectionMatrix;\n\nvarying vec2 vTextureCoord;\n\nuniform vec4 inputSize;\nuniform vec4 outputFrame;\n\nvec4 filterVertexPosition( void )\n{\n    vec2 position = aVertexPosition * max(outputFrame.zw, vec2(0.)) + outputFrame.xy;\n\n    return vec4((projectionMatrix * vec3(position, 1.0)).xy, 0.0, 1.0);\n}\n\nvec2 filterTextureCoord( void )\n{\n    return aVertexPosition * (outputFrame.zw * inputSize.zw);\n}\n\nvoid main(void)\n{\n    gl_Position = filterVertexPosition();\n    vTextureCoord = filterTextureCoord();\n}"
+      },
+      {
+        "action": "compile",
+        "status": true,
+        "log": "",
+        "source": "precision mediump float;\n#define SHADER_NAME pixi-shader-4\nprecision highp float;\nvarying vec2 vTextureCoord;\nuniform sampler2D uSampler;\nuniform vec4 inputSize;\nuniform vec4 outputFrame;\nuniform vec2 origin;\nuniform vec2 inverseScale;\nuniform vec2 extent;\nuniform float phase;\nuniform float direction;\nuniform float nextView;\nvoid main() {\n  vec2 art = (outputFrame.xy + vTextureCoord * inputSize.xy - origin) * inverseScale;\n  float x = 668.0 + direction * (art.x - 668.0);\n  float edge = mix(extent.y + 34.0, extent.x - 34.0, phase)\n    + 13.0 * sin((art.y - 350.0) / 137.0);\n  float reveal = smoothstep(edge - 5.0, edge + 5.0, x);\n  // The older surface covers the feather until the new surface is opaque.\n  float keep = 1.0 - smoothstep(edge + 5.0, edge + 6.5, x);\n  gl_FragColor = texture2D(uSampler, vTextureCoord) * mix(keep, reveal, nextView);\n}"
+      },
+      {
+        "action": "link",
+        "status": true,
+        "log": ""
+      },
+      {
+        "action": "link",
+        "status": true,
+        "log": ""
+      },
+      {
+        "action": "compile",
+        "status": true,
+        "log": "",
+        "source": "precision highp float;\n#define SHADER_NAME pixi-shader-3\nattribute vec2 aVertexPosition;\nattribute vec2 aTextureCoord;\n\nuniform mat3 projectionMatrix;\nuniform mat3 translationMatrix;\nuniform mat3 uTextureMatrix;\n\nvarying vec2 vTextureCoord;\n\nvoid main(void)\n{\n    gl_Position = vec4((projectionMatrix * translationMatrix * vec3(aVertexPosition, 1.0)).xy, 0.0, 1.0);\n\n    vTextureCoord = (uTextureMatrix * vec3(aTextureCoord, 1.0)).xy;\n}"
+      },
+      {
+        "action": "compile",
+        "status": true,
+        "log": "",
+        "source": "precision mediump float;\n#define SHADER_NAME pixi-shader-3\nvarying vec2 vTextureCoord;\nuniform vec4 uColor;\n\nuniform sampler2D uSampler;\n\nvoid main(void)\n{\n    gl_FragColor = texture2D(uSampler, vTextureCoord) * uColor;\n}"
+      },
+      {
+        "action": "link",
+        "status": true,
+        "log": ""
+      },
+      {
+        "action": "link",
+        "status": true,
+        "log": ""
+      }
+    ]
+  }
+}

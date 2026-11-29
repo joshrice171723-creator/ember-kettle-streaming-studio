@@ -1,0 +1,330 @@
+{
+  "date": "2026-11-28",
+  "stages": [
+    {
+      "name": "hidden_x264",
+      "settings": {
+        "avatar_url": "",
+        "encoder": {
+          "rate_control": "CBR",
+          "bitrate": 3500,
+          "keyint_sec": 2,
+          "preset": "ultrafast",
+          "profile": "high",
+          "tune": "zerolatency"
+        },
+        "encoder_id": "obs_x264",
+        "browser_logical_size": [
+          400,
+          460
+        ],
+        "browser_scene_scale": 0.64,
+        "visible_footprint": [
+          256.0,
+          294.40000000000003
+        ],
+        "resolution": [
+          1280,
+          720
+        ],
+        "fps": 60,
+        "scope": "Single OBS instance with installed background tracking active. Synthetic avatar input and file audio. No game."
+      },
+      "duration_ms": 30125,
+      "timed_counter_window": {
+        "first": {
+          "elapsed_ms": "172",
+          "total_frames": "143",
+          "lagged_frames": "90",
+          "average_render_ms": "9.492612",
+          "encoded_frames": "0",
+          "skipped_encode_frames": "0"
+        },
+        "last": {
+          "elapsed_ms": "30125",
+          "total_frames": "1940",
+          "lagged_frames": "916",
+          "average_render_ms": "34.245542",
+          "encoded_frames": "1792",
+          "skipped_encode_frames": "105"
+        },
+        "increments": {
+          "total_frames": 1797.0,
+          "lagged_frames": 826.0,
+          "encoded_frames": 1792.0,
+          "skipped_encode_frames": 105.0
+        }
+      },
+      "timed_render_miss_percent": 45.96549805230941,
+      "native_final_render": {
+        "missed": 842,
+        "attempted": 1826,
+        "percent": 46.1
+      },
+      "native_final_encode": {
+        "skipped": 109,
+        "attempted": 1830,
+        "percent": 6.0
+      },
+      "source_corrected_audio_offsets_ms": [
+        -198.33333333333348,
+        -181.66666666666663,
+        -115.00000000000021,
+        -115.00000000000021,
+        -105.00000000000043,
+        -104.99999999999687,
+        -104.99999999999687,
+        -104.99999999999687,
+        -128.33333333333385,
+        -94.99999999999886
+      ],
+      "audio_event_count": 10,
+      "audio_sync_pass": false,
+      "container": "C:\\Users\\joshr\\AppData\\Local\\Temp\\ember-control-hidden\\qualification-2026-11-28-21-03-48.mkv",
+      "final_log": {
+        "path": "C:\\Users\\joshr\\AppData\\Local\\Temp\\ember-control-hidden\\config\\obs-studio\\logs\\2026-11-28 21-02-35.txt",
+        "lines": [
+          "21:04:19.120: Output 'adv_file_output': Total frames output: 1808",
+          "21:04:19.120: Output 'adv_file_output': Total drawn frames: 984 (1826 attempted)",
+          "21:04:19.120: Output 'adv_file_output': Number of lagged frames due to rendering lag/stalls: 842 (46.1%)",
+          "21:04:19.232: Video stopped, number of skipped frames due to encoding lag: 109/1830 (6.0%)"
+        ]
+      },
+      "targets_passed": false,
+      "encoder_counter_note": "Timed output-packet and skipped-video counters drain asynchronously. The native final log provides the final encoding denominator.",
+      "post_record_cleanup_error": "[string \"C:/Users/joshr/AppData/Local/Temp/ember-contr...\"]:56: attempt to call field 'obs_frontend_exit' (a nil value)\nstack traceback:\n\t[string \"C:/Users/joshr/AppData/Local/Temp/ember-contr...\"]:56: in function 'finish'\n\t[string \"C:/Users/joshr/AppData/Local/Temp/ember-contr...\"]:99: in function <[string \"C:/Users/joshr/AppData/Local/Temp/ember-contr...\"]:59>\n\t[C]: in function 'xpcall'\n\t[string \"C:/Users/joshr/AppData/Local/Temp/ember-contr...\"]:109: in function <[string \"C:/Users/joshr/AppData/Local/Temp/ember-contr...\"]:108>"
+    },
+    {
+      "name": "small_x264",
+      "settings": {
+        "avatar_url": "http://127.0.0.1:17868/?output",
+        "encoder": {
+          "rate_control": "CBR",
+          "bitrate": 3500,
+          "keyint_sec": 2,
+          "preset": "ultrafast",
+          "profile": "high",
+          "tune": "zerolatency"
+        },
+        "encoder_id": "obs_x264",
+        "browser_logical_size": [
+          400,
+          460
+        ],
+        "browser_scene_scale": 0.64,
+        "visible_footprint": [
+          256.0,
+          294.40000000000003
+        ],
+        "resolution": [
+          1280,
+          720
+        ],
+        "fps": 60,
+        "scope": "Single OBS instance with installed background tracking active. Synthetic avatar input and file audio. No game."
+      },
+      "duration_ms": 30094,
+      "timed_counter_window": {
+        "first": {
+          "elapsed_ms": "16",
+          "total_frames": "138",
+          "lagged_frames": "64",
+          "average_render_ms": "8.388981",
+          "encoded_frames": "0",
+          "skipped_encode_frames": "0"
+        },
+        "last": {
+          "elapsed_ms": "30094",
+          "total_frames": "1943",
+          "lagged_frames": "1467",
+          "average_render_ms": "72.524706",
+          "encoded_frames": "1329",
+          "skipped_encode_frames": "1102"
+        },
+        "increments": {
+          "total_frames": 1805.0,
+          "lagged_frames": 1403.0,
+          "encoded_frames": 1329.0,
+          "skipped_encode_frames": 1102.0
+        }
+      },
+      "timed_render_miss_percent": 77.72853185595568,
+      "native_final_render": {
+        "missed": 1863,
+        "attempted": 2437,
+        "percent": 76.4
+      },
+      "native_final_encode": {
+        "skipped": 1605,
+        "attempted": 1868,
+        "percent": 85.9
+      },
+      "source_corrected_audio_offsets_ms": [
+        -64.99999999999994,
+        -170.0000000000017
+      ],
+      "audio_event_count": 2,
+      "audio_sync_pass": false,
+      "container": "C:\\Users\\joshr\\AppData\\Local\\Temp\\ember-control-gameplay\\qualification-2026-11-28-21-06-32.mkv",
+      "final_log": {
+        "path": "C:\\Users\\joshr\\AppData\\Local\\Temp\\ember-control-gameplay\\config\\obs-studio\\logs\\2026-11-28 21-06-12.txt",
+        "lines": [
+          "21:07:14.774: Output 'adv_file_output': Total frames output: 1817",
+          "21:07:14.774: Output 'adv_file_output': Total drawn frames: 574 (2437 attempted)",
+          "21:07:14.774: Output 'adv_file_output': Number of lagged frames due to rendering lag/stalls: 1863 (76.4%)",
+          "21:07:15.679: Video stopped, number of skipped frames due to encoding lag: 1605/1868 (85.9%)"
+        ]
+      },
+      "targets_passed": false,
+      "encoder_counter_note": "Timed output-packet and skipped-video counters drain asynchronously. The native final log provides the final encoding denominator.",
+      "pixel_proof": {
+        "crop": [
+          1024,
+          426,
+          256,
+          294
+        ],
+        "non_background_pixels": [
+          37235,
+          35466
+        ],
+        "changed_pixels_over_12": 20776
+      }
+    },
+    {
+      "name": "small_qsv",
+      "settings": {
+        "avatar_url": "http://127.0.0.1:17868/?output",
+        "encoder": {
+          "rate_control": "CBR",
+          "bitrate": 3500,
+          "keyint_sec": 2,
+          "profile": "high"
+        },
+        "encoder_id": "obs_qsv11_v2",
+        "browser_logical_size": [
+          400,
+          460
+        ],
+        "browser_scene_scale": 0.64,
+        "visible_footprint": [
+          256.0,
+          294.40000000000003
+        ],
+        "resolution": [
+          1280,
+          720
+        ],
+        "fps": 60,
+        "scope": "Single OBS instance with installed background tracking active. Synthetic avatar input and file audio. No game."
+      },
+      "duration_ms": 30016,
+      "timed_counter_window": {
+        "first": {
+          "elapsed_ms": "0",
+          "total_frames": "1957",
+          "lagged_frames": "911",
+          "average_render_ms": "34.185755",
+          "encoded_frames": "0",
+          "skipped_encode_frames": "0"
+        },
+        "last": {
+          "elapsed_ms": "30016",
+          "total_frames": "3757",
+          "lagged_frames": "1482",
+          "average_render_ms": "9.511144",
+          "encoded_frames": "575",
+          "skipped_encode_frames": "550"
+        },
+        "increments": {
+          "total_frames": 1800.0,
+          "lagged_frames": 571.0,
+          "encoded_frames": 575.0,
+          "skipped_encode_frames": 550.0
+        }
+      },
+      "timed_render_miss_percent": 31.722222222222225,
+      "native_final_render": {
+        "missed": 1230,
+        "attempted": 5495,
+        "percent": 22.4
+      },
+      "native_final_encode": {
+        "skipped": 1774,
+        "attempted": 1817,
+        "percent": 97.6
+      },
+      "source_corrected_audio_offsets_ms": [],
+      "audio_event_count": 0,
+      "audio_sync_pass": false,
+      "container": "C:\\Users\\joshr\\AppData\\Local\\Temp\\ember-control-qsv\\qualification-2026-11-28-21-08-44.mkv",
+      "final_log": {
+        "path": "C:\\Users\\joshr\\AppData\\Local\\Temp\\ember-control-qsv\\config\\obs-studio\\logs\\2026-11-28 21-08-29.txt",
+        "lines": [
+          "21:10:48.711: Output 'adv_file_output': Total frames output: 1807",
+          "21:10:48.711: Output 'adv_file_output': Total drawn frames: 4265 (5495 attempted)",
+          "21:10:48.711: Output 'adv_file_output': Number of lagged frames due to rendering lag/stalls: 1230 (22.4%)",
+          "21:10:48.713: Video stopped, number of skipped frames due to encoding lag: 1774/1817 (97.6%)"
+        ]
+      },
+      "targets_passed": false,
+      "encoder_counter_note": "Timed output-packet and skipped-video counters drain asynchronously. The native final log provides the final encoding denominator.",
+      "pixel_proof": {
+        "crop": [
+          1024,
+          426,
+          256,
+          294
+        ],
+        "non_background_pixels": [
+          32283,
+          32293
+        ],
+        "changed_pixels_over_12": 0
+      },
+      "encoder_configuration_observed": {
+        "target_usage": "TU4",
+        "latency": "normal",
+        "bframes": 3,
+        "lookahead_depth_logged": 60,
+        "rate_control": "CBR",
+        "bitrate_kbps": 3500
+      }
+    }
+  ],
+  "acceptance_targets": {
+    "render_miss_percent_max": 0.1,
+    "encode_skip_percent_max": 0.1,
+    "audio_minus_picture_ms_min": -40,
+    "audio_minus_picture_ms_max": 60
+  },
+  "workload": {
+    "game": "none",
+    "avatar_input": "Synthetic loopback pose sequence on17868.",
+    "output": [
+      1280,
+      720,
+      60
+    ],
+    "small_browser_logical": [
+      400,
+      460
+    ],
+    "small_scene_scale": 0.64,
+    "small_footprint": [
+      256,
+      294
+    ],
+    "background_tracker": "Installed17838 tracker remained active across the matched pair. A read-only sample observed face and microphone ready,12.4face analyses/s and shoulder tracking.",
+    "ordering": "Sequential hidden x264, small x264, small QSV. Production OBS closed throughout."
+  },
+  "limits": [
+    "Three sequential runs do not establish repeatability or sustained game performance.",
+    "QSV results apply to the observed TU4/normal/three-B-frame configuration.",
+    "Only selected encoded avatar poses were compared for pixel changes.",
+    "A/V analysis uses the first30seconds and calibrates against the source clip.",
+    "The hidden run had an unsupported exit call after recording and statistics completed. The owning runner closed its portable process. Later runs use a corrected normal-close path."
+  ],
+  "recommendation": "Keep installed encoder and output frame rate unchanged. All measured configurations miss the accepted targets.",
+  "restoration": "Normal OBS remains closed as directed. Parent will launch the verified WoW Stream Studio shortcut after pending work."
+}

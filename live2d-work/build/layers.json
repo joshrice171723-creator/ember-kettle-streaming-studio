@@ -1,0 +1,56 @@
+{
+  "canvas": {
+    "width": 1336,
+    "height": 1536
+  },
+  "layerCount": 35,
+  "groups": [
+    "Front_Hair",
+    "Brow_R",
+    "Brow_L",
+    "Eye_R",
+    "Eye_L",
+    "Mouth",
+    "Face",
+    "Ear_R",
+    "Ear_L",
+    "Necklace",
+    "Neck",
+    "Body",
+    "Back_Hair"
+  ],
+  "hiddenLayers": [
+    "Closed_Lash_R",
+    "Closed_Lash_L",
+    "Open_Lips_and_Liner",
+    "Upper_Teeth",
+    "Tongue",
+    "Mouth_Interior"
+  ],
+  "clipping": [
+    [
+      "Highlight_L",
+      "Sclera_L"
+    ],
+    [
+      "Highlight_R",
+      "Sclera_R"
+    ],
+    [
+      "Pupil_L",
+      "Sclera_L"
+    ],
+    [
+      "Pupil_R",
+      "Sclera_R"
+    ],
+    [
+      "Iris_R",
+      "Sclera_R"
+    ],
+    [
+      "Iris_L",
+      "Sclera_L"
+    ]
+  ]
+}

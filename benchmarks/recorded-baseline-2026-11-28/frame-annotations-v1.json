@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "source_sha256": {
+    "A": "75575677a59aaa03c981818a37b25144f7c420604126986dbd7dbb975d69bc31",
+    "B": "755c53ae07970a2fbfac2dab1165b7c7baf0382f148dd42a5bf446818476cbd5"
+  },
+  "grade_definitions": {
+    "bad": "A clearly duplicated sleeve, cuff, pocket square, or separated face outline is visible.",
+    "poor": "A short flesh-colored strip projects behind the neck across the dark gap. It is visible at the native crop scale.",
+    "uncertain": "The eyes show mostly pale sclera with the iris difficult to see. Without performer footage, the intended gaze cannot be checked.",
+    "no_confirmed_issue": "This pass did not confirm one of the listed issues. This is not proof of a clean frame."
+  },
+  "limitations": [
+    "These labels are conservative visual findings on the supplied recordings. They are not complete ground truth.",
+    "Head contact sheets covered every decoded frame. Candidate body crops were checked for extra cuffs and pockets. The masks can miss small or merged defects.",
+    "Frame numbers start at zero. A frame displays until the next PTS; the last interval ends at the probed video stream duration.",
+    "The frame grade is the highest severity present. Issue counts may overlap, but frame-grade counts do not.",
+    "Pale eyes are uncertain. The recording does not show the performer, so gaze, blink accuracy, speech accuracy, and causal tracking errors cannot be verified.",
+    "A 35 percent image-change candidate is a screening threshold, not a defect. Three confirmed pose-pop edges describe the visible front/profile alternation, not its cause. Other edges remain unconfirmed.",
+    "JPEG crop screening can miss artifacts. The counts are lower bounds for confirmed defects and must not be called pass rates."
+  ],
+  "issues": {
+    "extra_cuff": {
+      "severity": "bad",
+      "ranges": {"A": [[51, 53], [196, 200], [248, 252]], "B": [[13, 18], [161, 175], [200, 208], [219, 219], [223, 223], [242, 249]]}
+    },
+    "extra_pocket_square": {
+      "severity": "bad",
+      "ranges": {"B": [[223, 223], [242, 244]]}
+    },
+    "split_face": {
+      "severity": "bad",
+      "ranges": {"A": [[112, 114], [240, 242]], "B": [[266, 267]]}
+    },
+    "nape_strip": {
+      "severity": "poor",
+      "ranges": {"A": [[44, 55], [115, 125], [189, 206], [240, 271]], "B": [[0, 24], [104, 109], [152, 179], [191, 208], [321, 338]]}
+    },
+    "pale_eyes_unlabelled_gaze": {
+      "severity": "uncertain",
+      "ranges": {"A": [[7, 16]], "B": [[128, 147], [291, 291]]}
+    }
+  },
+  "confirmed_pop_destination_frames": {"A": [], "B": [222, 223, 224]}
+}

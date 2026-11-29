@@ -1,0 +1,23 @@
+<!doctype html><meta charset="utf-8"><title>Stream scene</title>
+<style>
+*{box-sizing:border-box}body{margin:0;width:1280px;height:720px;overflow:hidden;color:#fff2d6;background:#0a1924 url("citadel.jpg") center/cover}
+main{width:100%;height:100%;padding:52px 66px;background:linear-gradient(90deg,#05121caa 0%,#07152155 46%,transparent 75%);display:flex;flex-direction:column;position:relative}
+header,footer{font:600 16px "Segoe UI";letter-spacing:3px;color:#f0cb99}section{margin:auto 0}h1{font:78px/1.06 Georgia;margin:15px 0 26px;letter-spacing:-2px}
+#time{font:38px Georgia;font-variant-numeric:tabular-nums}hr{width:88px;margin:0;border:0;height:2px;background:#d7a764}footer{font-size:14px;letter-spacing:2px}
+i{position:absolute;bottom:0;width:3px;height:3px;border-radius:100%;background:#efc285;opacity:0;animation:rise 9s infinite linear}
+@keyframes rise{0%{opacity:0}18%{opacity:.7}85%{opacity:.35}100%{transform:translate(35px,-280px);opacity:0}}
+</style>
+<main><header>EMBER KETTLE</header><section><hr><h1></h1><div id="time"></div></section></main>
+<script>
+const mode = location.pathname.split('/').pop().split('.')[0];
+const title = {starting:'Starting soon',break:'Be right back',ending:'Stream ended'};
+document.querySelector('h1').textContent = title[mode];
+const timer = document.querySelector('#time');
+let end;
+function reset(){end=Date.now()+180000;tick()}
+function tick(){if(mode!=='starting')return;const n=Math.max(0,Math.ceil((end-Date.now())/1000));timer.textContent=n?Math.floor(n/60)+':'+String(n%60).padStart(2,'0'):''}
+reset();setInterval(tick,500);
+window.addEventListener('obsSourceActiveChanged',event=>{if(event.detail.active)reset()});
+window.addEventListener('obsStreamingStarted',reset);
+for(let i=0;i<14;i++){const mote=document.createElement('i');mote.style.left=(36+(i*13)%63)+'%';mote.style.animationDelay=(-i*.79)+'s';document.querySelector('main').append(mote)}
+</script>

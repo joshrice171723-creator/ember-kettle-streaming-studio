@@ -1,0 +1,73 @@
+{
+  "recording": "C:\\Users\\joshr\\AppData\\Local\\Temp\\ember-control-gameplay\\qualification-2026-11-28-21-06-32.mkv",
+  "duration_ms": 30094,
+  "render_miss_percent": 77.72853185595568,
+  "encoder_skip_percent": 45.33113944878651,
+  "render_ms_median": 57.722818,
+  "render_ms_p95": 146.748728,
+  "sync_pairs": 2,
+  "audio_minus_picture_ms": [
+    -64.99999999999994,
+    -170.0000000000017
+  ],
+  "sync_pass": false,
+  "timing_resolution_ms": {
+    "video": 16.666666666666668,
+    "audio": 5
+  },
+  "limits": [
+    "Synthetic flash/beep measures recorded A/V alignment.",
+    "Physical face-to-monitor delay requires an external camera.",
+    "No WoW gameplay load was measured.",
+    "OBS render timings are rolling averages sampled every 100 ms."
+  ],
+  "source_audio_minus_picture_ms": 0.0,
+  "corrected_audio_minus_picture_ms": [
+    -64.99999999999994,
+    -170.0000000000017
+  ],
+  "stats_available": true,
+  "decoded_first_seconds": 30,
+  "counter_window": {
+    "first": {
+      "elapsed_ms": "16",
+      "total_frames": "138",
+      "lagged_frames": "64",
+      "average_render_ms": "8.388981",
+      "encoded_frames": "0",
+      "skipped_encode_frames": "0"
+    },
+    "last": {
+      "elapsed_ms": "30094",
+      "total_frames": "1943",
+      "lagged_frames": "1467",
+      "average_render_ms": "72.524706",
+      "encoded_frames": "1329",
+      "skipped_encode_frames": "1102"
+    },
+    "increments": {
+      "total_frames": 1805.0,
+      "lagged_frames": 1403.0,
+      "encoded_frames": 1329.0,
+      "skipped_encode_frames": 1102.0
+    }
+  },
+  "obs_final_log": {
+    "path": "C:\\Users\\joshr\\AppData\\Local\\Temp\\ember-control-gameplay\\config\\obs-studio\\logs\\2026-11-28 21-06-12.txt",
+    "lines": [
+      "21:07:14.774: Output 'adv_file_output': Total frames output: 1817",
+      "21:07:14.774: Output 'adv_file_output': Total drawn frames: 574 (2437 attempted)",
+      "21:07:14.774: Output 'adv_file_output': Number of lagged frames due to rendering lag/stalls: 1863 (76.4%)",
+      "21:07:15.679: Video stopped, number of skipped frames due to encoding lag: 1605/1868 (85.9%)"
+    ]
+  },
+  "available_video_encoders": [
+    "ffmpeg_aom_av1",
+    "ffmpeg_svt_av1",
+    "obs_qsv11_hevc",
+    "obs_qsv11_v2",
+    "obs_x264"
+  ],
+  "native_final_render_miss_percent": 76.4,
+  "native_final_encode_skip_percent": 85.9
+}

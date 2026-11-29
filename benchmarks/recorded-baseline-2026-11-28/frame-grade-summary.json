@@ -1,0 +1,863 @@
+{
+  "protocol": "ember-frame-grade-v1",
+  "source_sha256": {
+    "A": "75575677a59aaa03c981818a37b25144f7c420604126986dbd7dbb975d69bc31",
+    "B": "755c53ae07970a2fbfac2dab1165b7c7baf0382f148dd42a5bf446818476cbd5"
+  },
+  "source_end_s": {
+    "A": 17.329967,
+    "B": 22.213967
+  },
+  "grade_definitions": {
+    "bad": "A clearly duplicated sleeve, cuff, pocket square, or separated face outline is visible.",
+    "poor": "A short flesh-colored strip projects behind the neck across the dark gap. It is visible at the native crop scale.",
+    "uncertain": "The eyes show mostly pale sclera with the iris difficult to see. Without performer footage, the intended gaze cannot be checked.",
+    "no_confirmed_issue": "This pass did not confirm one of the listed issues. This is not proof of a clean frame."
+  },
+  "limitations": [
+    "These labels are conservative visual findings on the supplied recordings. They are not complete ground truth.",
+    "Head contact sheets covered every decoded frame. Candidate body crops were checked for extra cuffs and pockets. The masks can miss small or merged defects.",
+    "Frame numbers start at zero. A frame displays until the next PTS; the last interval ends at the probed video stream duration.",
+    "The frame grade is the highest severity present. Issue counts may overlap, but frame-grade counts do not.",
+    "Pale eyes are uncertain. The recording does not show the performer, so gaze, blink accuracy, speech accuracy, and causal tracking errors cannot be verified.",
+    "A 35 percent image-change candidate is a screening threshold, not a defect. Three confirmed pose-pop edges describe the visible front/profile alternation, not its cause. Other edges remain unconfirmed.",
+    "JPEG crop screening can miss artifacts. The counts are lower bounds for confirmed defects and must not be called pass rates."
+  ],
+  "clips": {
+    "A": {
+      "frames": 272,
+      "duration_s": 17.329967,
+      "grades": {
+        "bad": {
+          "frames": 19,
+          "frame_percent": 6.985,
+          "displayed_seconds": 1.123399,
+          "time_percent": 6.482,
+          "episodes": [
+            {
+              "clip": "A",
+              "first_frame": 51,
+              "last_frame": 53,
+              "start_s": 3.3127,
+              "end_s": 3.436133,
+              "frames": 3,
+              "duration_s": 0.123433
+            },
+            {
+              "clip": "A",
+              "first_frame": 112,
+              "last_frame": 114,
+              "start_s": 7.272267,
+              "end_s": 7.4858,
+              "frames": 3,
+              "duration_s": 0.213533
+            },
+            {
+              "clip": "A",
+              "first_frame": 196,
+              "last_frame": 200,
+              "start_s": 12.635167,
+              "end_s": 12.9717,
+              "frames": 5,
+              "duration_s": 0.336533
+            },
+            {
+              "clip": "A",
+              "first_frame": 240,
+              "last_frame": 242,
+              "start_s": 15.5019,
+              "end_s": 15.6832,
+              "frames": 3,
+              "duration_s": 0.1813
+            },
+            {
+              "clip": "A",
+              "first_frame": 248,
+              "last_frame": 252,
+              "start_s": 15.9834,
+              "end_s": 16.252,
+              "frames": 5,
+              "duration_s": 0.2686
+            }
+          ]
+        },
+        "poor": {
+          "frames": 57,
+          "frame_percent": 20.956,
+          "displayed_seconds": 3.589201,
+          "time_percent": 20.711,
+          "episodes": [
+            {
+              "clip": "A",
+              "first_frame": 44,
+              "last_frame": 50,
+              "start_s": 2.834867,
+              "end_s": 3.3127,
+              "frames": 7,
+              "duration_s": 0.477833
+            },
+            {
+              "clip": "A",
+              "first_frame": 54,
+              "last_frame": 55,
+              "start_s": 3.436133,
+              "end_s": 3.584567,
+              "frames": 2,
+              "duration_s": 0.148434
+            },
+            {
+              "clip": "A",
+              "first_frame": 115,
+              "last_frame": 125,
+              "start_s": 7.4858,
+              "end_s": 8.2563,
+              "frames": 11,
+              "duration_s": 0.7705
+            },
+            {
+              "clip": "A",
+              "first_frame": 189,
+              "last_frame": 195,
+              "start_s": 12.189967,
+              "end_s": 12.635167,
+              "frames": 7,
+              "duration_s": 0.4452
+            },
+            {
+              "clip": "A",
+              "first_frame": 201,
+              "last_frame": 206,
+              "start_s": 12.9717,
+              "end_s": 13.340767,
+              "frames": 6,
+              "duration_s": 0.369067
+            },
+            {
+              "clip": "A",
+              "first_frame": 243,
+              "last_frame": 247,
+              "start_s": 15.6832,
+              "end_s": 15.9834,
+              "frames": 5,
+              "duration_s": 0.3002
+            },
+            {
+              "clip": "A",
+              "first_frame": 253,
+              "last_frame": 271,
+              "start_s": 16.252,
+              "end_s": 17.329967,
+              "frames": 19,
+              "duration_s": 1.077967
+            }
+          ]
+        },
+        "uncertain": {
+          "frames": 10,
+          "frame_percent": 3.676,
+          "displayed_seconds": 0.8885,
+          "time_percent": 5.127,
+          "episodes": [
+            {
+              "clip": "A",
+              "first_frame": 7,
+              "last_frame": 16,
+              "start_s": 0.299533,
+              "end_s": 1.188033,
+              "frames": 10,
+              "duration_s": 0.8885
+            }
+          ]
+        },
+        "no_confirmed_issue": {
+          "frames": 186,
+          "frame_percent": 68.382,
+          "displayed_seconds": 11.728867,
+          "time_percent": 67.68,
+          "episodes": [
+            {
+              "clip": "A",
+              "first_frame": 0,
+              "last_frame": 6,
+              "start_s": 0.0,
+              "end_s": 0.299533,
+              "frames": 7,
+              "duration_s": 0.299533
+            },
+            {
+              "clip": "A",
+              "first_frame": 17,
+              "last_frame": 43,
+              "start_s": 1.188033,
+              "end_s": 2.834867,
+              "frames": 27,
+              "duration_s": 1.646834
+            },
+            {
+              "clip": "A",
+              "first_frame": 56,
+              "last_frame": 111,
+              "start_s": 3.584567,
+              "end_s": 7.272267,
+              "frames": 56,
+              "duration_s": 3.6877
+            },
+            {
+              "clip": "A",
+              "first_frame": 126,
+              "last_frame": 188,
+              "start_s": 8.2563,
+              "end_s": 12.189967,
+              "frames": 63,
+              "duration_s": 3.933667
+            },
+            {
+              "clip": "A",
+              "first_frame": 207,
+              "last_frame": 239,
+              "start_s": 13.340767,
+              "end_s": 15.5019,
+              "frames": 33,
+              "duration_s": 2.161133
+            }
+          ]
+        }
+      },
+      "issues": {
+        "extra_cuff": {
+          "frames": 13,
+          "displayed_seconds": 0.728566,
+          "episodes": [
+            {
+              "clip": "A",
+              "first_frame": 51,
+              "last_frame": 53,
+              "start_s": 3.3127,
+              "end_s": 3.436133,
+              "frames": 3,
+              "duration_s": 0.123433
+            },
+            {
+              "clip": "A",
+              "first_frame": 196,
+              "last_frame": 200,
+              "start_s": 12.635167,
+              "end_s": 12.9717,
+              "frames": 5,
+              "duration_s": 0.336533
+            },
+            {
+              "clip": "A",
+              "first_frame": 248,
+              "last_frame": 252,
+              "start_s": 15.9834,
+              "end_s": 16.252,
+              "frames": 5,
+              "duration_s": 0.2686
+            }
+          ]
+        },
+        "extra_pocket_square": {
+          "frames": 0,
+          "displayed_seconds": 0,
+          "episodes": []
+        },
+        "split_face": {
+          "frames": 6,
+          "displayed_seconds": 0.394833,
+          "episodes": [
+            {
+              "clip": "A",
+              "first_frame": 112,
+              "last_frame": 114,
+              "start_s": 7.272267,
+              "end_s": 7.4858,
+              "frames": 3,
+              "duration_s": 0.213533
+            },
+            {
+              "clip": "A",
+              "first_frame": 240,
+              "last_frame": 242,
+              "start_s": 15.5019,
+              "end_s": 15.6832,
+              "frames": 3,
+              "duration_s": 0.1813
+            }
+          ]
+        },
+        "nape_strip": {
+          "frames": 73,
+          "displayed_seconds": 4.499067,
+          "episodes": [
+            {
+              "clip": "A",
+              "first_frame": 44,
+              "last_frame": 55,
+              "start_s": 2.834867,
+              "end_s": 3.584567,
+              "frames": 12,
+              "duration_s": 0.7497
+            },
+            {
+              "clip": "A",
+              "first_frame": 115,
+              "last_frame": 125,
+              "start_s": 7.4858,
+              "end_s": 8.2563,
+              "frames": 11,
+              "duration_s": 0.7705
+            },
+            {
+              "clip": "A",
+              "first_frame": 189,
+              "last_frame": 206,
+              "start_s": 12.189967,
+              "end_s": 13.340767,
+              "frames": 18,
+              "duration_s": 1.1508
+            },
+            {
+              "clip": "A",
+              "first_frame": 240,
+              "last_frame": 271,
+              "start_s": 15.5019,
+              "end_s": 17.329967,
+              "frames": 32,
+              "duration_s": 1.828067
+            }
+          ]
+        },
+        "pale_eyes_unlabelled_gaze": {
+          "frames": 10,
+          "displayed_seconds": 0.8885,
+          "episodes": [
+            {
+              "clip": "A",
+              "first_frame": 7,
+              "last_frame": 16,
+              "start_s": 0.299533,
+              "end_s": 1.188033,
+              "frames": 10,
+              "duration_s": 0.8885
+            }
+          ]
+        }
+      },
+      "transitions": 271,
+      "candidate_edges": 62,
+      "confirmed_pop_edges": [],
+      "holds_ge_100ms": 5
+    },
+    "B": {
+      "frames": 347,
+      "duration_s": 22.213967,
+      "grades": {
+        "bad": {
+          "frames": 42,
+          "frame_percent": 12.104,
+          "displayed_seconds": 2.843399,
+          "time_percent": 12.8,
+          "episodes": [
+            {
+              "clip": "B",
+              "first_frame": 13,
+              "last_frame": 18,
+              "start_s": 0.55,
+              "end_s": 0.975433,
+              "frames": 6,
+              "duration_s": 0.425433
+            },
+            {
+              "clip": "B",
+              "first_frame": 161,
+              "last_frame": 175,
+              "start_s": 9.784667,
+              "end_s": 10.787733,
+              "frames": 15,
+              "duration_s": 1.003066
+            },
+            {
+              "clip": "B",
+              "first_frame": 200,
+              "last_frame": 208,
+              "start_s": 12.5848,
+              "end_s": 13.163267,
+              "frames": 9,
+              "duration_s": 0.578467
+            },
+            {
+              "clip": "B",
+              "first_frame": 219,
+              "last_frame": 219,
+              "start_s": 13.9342,
+              "end_s": 14.036967,
+              "frames": 1,
+              "duration_s": 0.102767
+            },
+            {
+              "clip": "B",
+              "first_frame": 223,
+              "last_frame": 223,
+              "start_s": 14.236767,
+              "end_s": 14.298833,
+              "frames": 1,
+              "duration_s": 0.062066
+            },
+            {
+              "clip": "B",
+              "first_frame": 242,
+              "last_frame": 249,
+              "start_s": 15.4765,
+              "end_s": 16.049533,
+              "frames": 8,
+              "duration_s": 0.573033
+            },
+            {
+              "clip": "B",
+              "first_frame": 266,
+              "last_frame": 267,
+              "start_s": 17.0763,
+              "end_s": 17.174867,
+              "frames": 2,
+              "duration_s": 0.098567
+            }
+          ]
+        },
+        "poor": {
+          "frames": 65,
+          "frame_percent": 18.732,
+          "displayed_seconds": 3.719533,
+          "time_percent": 16.744,
+          "episodes": [
+            {
+              "clip": "B",
+              "first_frame": 0,
+              "last_frame": 12,
+              "start_s": 0.0,
+              "end_s": 0.55,
+              "frames": 13,
+              "duration_s": 0.55
+            },
+            {
+              "clip": "B",
+              "first_frame": 19,
+              "last_frame": 24,
+              "start_s": 0.975433,
+              "end_s": 1.3,
+              "frames": 6,
+              "duration_s": 0.324567
+            },
+            {
+              "clip": "B",
+              "first_frame": 104,
+              "last_frame": 109,
+              "start_s": 6.056967,
+              "end_s": 6.414367,
+              "frames": 6,
+              "duration_s": 0.3574
+            },
+            {
+              "clip": "B",
+              "first_frame": 152,
+              "last_frame": 160,
+              "start_s": 9.116967,
+              "end_s": 9.784667,
+              "frames": 9,
+              "duration_s": 0.6677
+            },
+            {
+              "clip": "B",
+              "first_frame": 176,
+              "last_frame": 179,
+              "start_s": 10.787733,
+              "end_s": 11.0641,
+              "frames": 4,
+              "duration_s": 0.276367
+            },
+            {
+              "clip": "B",
+              "first_frame": 191,
+              "last_frame": 199,
+              "start_s": 11.866167,
+              "end_s": 12.5848,
+              "frames": 9,
+              "duration_s": 0.718633
+            },
+            {
+              "clip": "B",
+              "first_frame": 321,
+              "last_frame": 338,
+              "start_s": 20.901167,
+              "end_s": 21.726033,
+              "frames": 18,
+              "duration_s": 0.824866
+            }
+          ]
+        },
+        "uncertain": {
+          "frames": 21,
+          "frame_percent": 6.052,
+          "displayed_seconds": 1.397233,
+          "time_percent": 6.29,
+          "episodes": [
+            {
+              "clip": "B",
+              "first_frame": 128,
+              "last_frame": 147,
+              "start_s": 7.4846,
+              "end_s": 8.8158,
+              "frames": 20,
+              "duration_s": 1.3312
+            },
+            {
+              "clip": "B",
+              "first_frame": 291,
+              "last_frame": 291,
+              "start_s": 18.7664,
+              "end_s": 18.832433,
+              "frames": 1,
+              "duration_s": 0.066033
+            }
+          ]
+        },
+        "no_confirmed_issue": {
+          "frames": 219,
+          "frame_percent": 63.112,
+          "displayed_seconds": 14.253802,
+          "time_percent": 64.166,
+          "episodes": [
+            {
+              "clip": "B",
+              "first_frame": 25,
+              "last_frame": 103,
+              "start_s": 1.3,
+              "end_s": 6.056967,
+              "frames": 79,
+              "duration_s": 4.756967
+            },
+            {
+              "clip": "B",
+              "first_frame": 110,
+              "last_frame": 127,
+              "start_s": 6.414367,
+              "end_s": 7.4846,
+              "frames": 18,
+              "duration_s": 1.070233
+            },
+            {
+              "clip": "B",
+              "first_frame": 148,
+              "last_frame": 151,
+              "start_s": 8.8158,
+              "end_s": 9.116967,
+              "frames": 4,
+              "duration_s": 0.301167
+            },
+            {
+              "clip": "B",
+              "first_frame": 180,
+              "last_frame": 190,
+              "start_s": 11.0641,
+              "end_s": 11.866167,
+              "frames": 11,
+              "duration_s": 0.802067
+            },
+            {
+              "clip": "B",
+              "first_frame": 209,
+              "last_frame": 218,
+              "start_s": 13.163267,
+              "end_s": 13.9342,
+              "frames": 10,
+              "duration_s": 0.770933
+            },
+            {
+              "clip": "B",
+              "first_frame": 220,
+              "last_frame": 222,
+              "start_s": 14.036967,
+              "end_s": 14.236767,
+              "frames": 3,
+              "duration_s": 0.1998
+            },
+            {
+              "clip": "B",
+              "first_frame": 224,
+              "last_frame": 241,
+              "start_s": 14.298833,
+              "end_s": 15.4765,
+              "frames": 18,
+              "duration_s": 1.177667
+            },
+            {
+              "clip": "B",
+              "first_frame": 250,
+              "last_frame": 265,
+              "start_s": 16.049533,
+              "end_s": 17.0763,
+              "frames": 16,
+              "duration_s": 1.026767
+            },
+            {
+              "clip": "B",
+              "first_frame": 268,
+              "last_frame": 290,
+              "start_s": 17.174867,
+              "end_s": 18.7664,
+              "frames": 23,
+              "duration_s": 1.591533
+            },
+            {
+              "clip": "B",
+              "first_frame": 292,
+              "last_frame": 320,
+              "start_s": 18.832433,
+              "end_s": 20.901167,
+              "frames": 29,
+              "duration_s": 2.068734
+            },
+            {
+              "clip": "B",
+              "first_frame": 339,
+              "last_frame": 346,
+              "start_s": 21.726033,
+              "end_s": 22.213967,
+              "frames": 8,
+              "duration_s": 0.487934
+            }
+          ]
+        }
+      },
+      "issues": {
+        "extra_cuff": {
+          "frames": 40,
+          "displayed_seconds": 2.744832,
+          "episodes": [
+            {
+              "clip": "B",
+              "first_frame": 13,
+              "last_frame": 18,
+              "start_s": 0.55,
+              "end_s": 0.975433,
+              "frames": 6,
+              "duration_s": 0.425433
+            },
+            {
+              "clip": "B",
+              "first_frame": 161,
+              "last_frame": 175,
+              "start_s": 9.784667,
+              "end_s": 10.787733,
+              "frames": 15,
+              "duration_s": 1.003066
+            },
+            {
+              "clip": "B",
+              "first_frame": 200,
+              "last_frame": 208,
+              "start_s": 12.5848,
+              "end_s": 13.163267,
+              "frames": 9,
+              "duration_s": 0.578467
+            },
+            {
+              "clip": "B",
+              "first_frame": 219,
+              "last_frame": 219,
+              "start_s": 13.9342,
+              "end_s": 14.036967,
+              "frames": 1,
+              "duration_s": 0.102767
+            },
+            {
+              "clip": "B",
+              "first_frame": 223,
+              "last_frame": 223,
+              "start_s": 14.236767,
+              "end_s": 14.298833,
+              "frames": 1,
+              "duration_s": 0.062066
+            },
+            {
+              "clip": "B",
+              "first_frame": 242,
+              "last_frame": 249,
+              "start_s": 15.4765,
+              "end_s": 16.049533,
+              "frames": 8,
+              "duration_s": 0.573033
+            }
+          ]
+        },
+        "extra_pocket_square": {
+          "frames": 4,
+          "displayed_seconds": 0.263999,
+          "episodes": [
+            {
+              "clip": "B",
+              "first_frame": 223,
+              "last_frame": 223,
+              "start_s": 14.236767,
+              "end_s": 14.298833,
+              "frames": 1,
+              "duration_s": 0.062066
+            },
+            {
+              "clip": "B",
+              "first_frame": 242,
+              "last_frame": 244,
+              "start_s": 15.4765,
+              "end_s": 15.678433,
+              "frames": 3,
+              "duration_s": 0.201933
+            }
+          ]
+        },
+        "split_face": {
+          "frames": 2,
+          "displayed_seconds": 0.098567,
+          "episodes": [
+            {
+              "clip": "B",
+              "first_frame": 266,
+              "last_frame": 267,
+              "start_s": 17.0763,
+              "end_s": 17.174867,
+              "frames": 2,
+              "duration_s": 0.098567
+            }
+          ]
+        },
+        "nape_strip": {
+          "frames": 95,
+          "displayed_seconds": 5.726499,
+          "episodes": [
+            {
+              "clip": "B",
+              "first_frame": 0,
+              "last_frame": 24,
+              "start_s": 0.0,
+              "end_s": 1.3,
+              "frames": 25,
+              "duration_s": 1.3
+            },
+            {
+              "clip": "B",
+              "first_frame": 104,
+              "last_frame": 109,
+              "start_s": 6.056967,
+              "end_s": 6.414367,
+              "frames": 6,
+              "duration_s": 0.3574
+            },
+            {
+              "clip": "B",
+              "first_frame": 152,
+              "last_frame": 179,
+              "start_s": 9.116967,
+              "end_s": 11.0641,
+              "frames": 28,
+              "duration_s": 1.947133
+            },
+            {
+              "clip": "B",
+              "first_frame": 191,
+              "last_frame": 208,
+              "start_s": 11.866167,
+              "end_s": 13.163267,
+              "frames": 18,
+              "duration_s": 1.2971
+            },
+            {
+              "clip": "B",
+              "first_frame": 321,
+              "last_frame": 338,
+              "start_s": 20.901167,
+              "end_s": 21.726033,
+              "frames": 18,
+              "duration_s": 0.824866
+            }
+          ]
+        },
+        "pale_eyes_unlabelled_gaze": {
+          "frames": 21,
+          "displayed_seconds": 1.397233,
+          "episodes": [
+            {
+              "clip": "B",
+              "first_frame": 128,
+              "last_frame": 147,
+              "start_s": 7.4846,
+              "end_s": 8.8158,
+              "frames": 20,
+              "duration_s": 1.3312
+            },
+            {
+              "clip": "B",
+              "first_frame": 291,
+              "last_frame": 291,
+              "start_s": 18.7664,
+              "end_s": 18.832433,
+              "frames": 1,
+              "duration_s": 0.066033
+            }
+          ]
+        }
+      },
+      "transitions": 346,
+      "candidate_edges": 68,
+      "confirmed_pop_edges": [
+        {
+          "from_frame": 221,
+          "to_frame": 222,
+          "at_s": 14.153867
+        },
+        {
+          "from_frame": 222,
+          "to_frame": 223,
+          "at_s": 14.236767
+        },
+        {
+          "from_frame": 223,
+          "to_frame": 224,
+          "at_s": 14.298833
+        }
+      ],
+      "holds_ge_100ms": 18
+    }
+  },
+  "combined": {
+    "frames": 619,
+    "duration_s": 39.543934,
+    "grades": {
+      "bad": {
+        "frames": 61,
+        "frame_percent": 9.855,
+        "displayed_seconds": 3.966798,
+        "time_percent": 10.031
+      },
+      "poor": {
+        "frames": 122,
+        "frame_percent": 19.709,
+        "displayed_seconds": 7.308734,
+        "time_percent": 18.483
+      },
+      "uncertain": {
+        "frames": 31,
+        "frame_percent": 5.008,
+        "displayed_seconds": 2.285733,
+        "time_percent": 5.78
+      },
+      "no_confirmed_issue": {
+        "frames": 405,
+        "frame_percent": 65.428,
+        "displayed_seconds": 25.982669,
+        "time_percent": 65.706
+      }
+    },
+    "transitions": 617,
+    "candidate_edges": 130,
+    "confirmed_pop_edges": 3
+  }
+}

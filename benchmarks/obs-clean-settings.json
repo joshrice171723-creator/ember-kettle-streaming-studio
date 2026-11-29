@@ -1,0 +1,17 @@
+{
+  "avatar_url": "http://127.0.0.1:17868/?output",
+  "encoder": {
+    "rate_control": "CBR",
+    "bitrate": 3500,
+    "keyint_sec": 2,
+    "preset": "ultrafast",
+    "profile": "high",
+    "tune": "zerolatency"
+  },
+  "resolution": [
+    1280,
+    720
+  ],
+  "fps": 60,
+  "scope": "Local OBS recording. No gameplay load. Shared hardware with the open OBS instance."
+}

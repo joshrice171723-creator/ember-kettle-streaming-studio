@@ -1,0 +1,87 @@
+{
+  "recording": "C:\\Users\\joshr\\AppData\\Local\\Temp\\ember-control-hidden\\qualification-2026-11-28-21-03-48.mkv",
+  "duration_ms": 30125,
+  "render_miss_percent": 45.96549805230941,
+  "encoder_skip_percent": 5.535055350553505,
+  "render_ms_median": 26.600617,
+  "render_ms_p95": 46.269231,
+  "sync_pairs": 10,
+  "audio_minus_picture_ms": [
+    -198.33333333333348,
+    -181.66666666666663,
+    -115.00000000000021,
+    -115.00000000000021,
+    -105.00000000000043,
+    -104.99999999999687,
+    -104.99999999999687,
+    -104.99999999999687,
+    -128.33333333333385,
+    -94.99999999999886
+  ],
+  "sync_pass": false,
+  "timing_resolution_ms": {
+    "video": 16.666666666666668,
+    "audio": 5
+  },
+  "limits": [
+    "Synthetic flash/beep measures recorded A/V alignment.",
+    "Physical face-to-monitor delay requires an external camera.",
+    "No WoW gameplay load was measured.",
+    "OBS render timings are rolling averages sampled every 100 ms."
+  ],
+  "source_audio_minus_picture_ms": 0.0,
+  "corrected_audio_minus_picture_ms": [
+    -198.33333333333348,
+    -181.66666666666663,
+    -115.00000000000021,
+    -115.00000000000021,
+    -105.00000000000043,
+    -104.99999999999687,
+    -104.99999999999687,
+    -104.99999999999687,
+    -128.33333333333385,
+    -94.99999999999886
+  ],
+  "stats_available": true,
+  "decoded_first_seconds": 30,
+  "counter_window": {
+    "first": {
+      "elapsed_ms": "172",
+      "total_frames": "143",
+      "lagged_frames": "90",
+      "average_render_ms": "9.492612",
+      "encoded_frames": "0",
+      "skipped_encode_frames": "0"
+    },
+    "last": {
+      "elapsed_ms": "30125",
+      "total_frames": "1940",
+      "lagged_frames": "916",
+      "average_render_ms": "34.245542",
+      "encoded_frames": "1792",
+      "skipped_encode_frames": "105"
+    },
+    "increments": {
+      "total_frames": 1797.0,
+      "lagged_frames": 826.0,
+      "encoded_frames": 1792.0,
+      "skipped_encode_frames": 105.0
+    }
+  },
+  "obs_final_log": {
+    "path": "C:\\Users\\joshr\\AppData\\Local\\Temp\\ember-control-hidden\\config\\obs-studio\\logs\\2026-11-28 21-02-35.txt",
+    "lines": [
+      "21:04:19.120: Output 'adv_file_output': Total frames output: 1808",
+      "21:04:19.120: Output 'adv_file_output': Total drawn frames: 984 (1826 attempted)",
+      "21:04:19.120: Output 'adv_file_output': Number of lagged frames due to rendering lag/stalls: 842 (46.1%)",
+      "21:04:19.232: Video stopped, number of skipped frames due to encoding lag: 109/1830 (6.0%)"
+    ]
+  },
+  "available_video_encoders": [
+    "ffmpeg_aom_av1",
+    "ffmpeg_svt_av1",
+    "obs_x264"
+  ],
+  "native_final_render_miss_percent": 46.1,
+  "native_final_encode_skip_percent": 6.0
+}

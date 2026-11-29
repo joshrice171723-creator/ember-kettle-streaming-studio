@@ -1,0 +1,686 @@
+{
+  "generatedAtUtc": "2026-11-29T02:33:03.469Z",
+  "fingerprints": {
+    "before/": "c7e78d109c9e89db2eb7b7d5008511a69ff65a503647d9ce50e255fbdb6aecd4",
+    "before/preview.css": "6e5cc9b9cf0fa73db75c6153546591d4e9dc54133a746662ab47ad55caa4d3d9",
+    "before/preview.mjs": "f04239bca93750e333d9699f4bb4fdcca6b5fdf7251967fc99dace9ca96800e8",
+    "before/tracking.mjs": "b6d83427d4dae75c972c79e957d3dc3cf653beed5e7e9a1c8653dce9b12833c0",
+    "before/deform.mjs": "4ffc32cdd5a01eca26cd3e3d276bd98f98d590e38643749b4e160f16002b97e5",
+    "before/profiles.mjs": "0cc0322d11ee6b70dda05c2738741c8dd0fb4cacbd2ee19f15e715b68e78438c",
+    "before/settings.mjs": "e834df6e82e38cb0cf325b0caaa95569f23c295d1861c4ead36ba9635e0caa81",
+    "before/model-files.mjs": "cf0e2cf62a2e5698d6b46f22def9334b1c8056763e05f4024af745f73be29be6",
+    "before/studio-ui.mjs": "62ee4b049607dcb3f56d99a7730d4c57632c48b6ff352f398c5885341f4b4811",
+    "before/model/Ember Kettle.model3.json": "b957f99feced67cbb9db23a60a6d42d20ae548d9ce823a0ad7fd9d276060dd79",
+    "before/model/Ember Kettle.moc3": "357023e85a4c808ad3ce654affed34efbf679703e1264600a5da0e039934ca04",
+    "before/model/Ember Kettle.2048/texture_00.png": "6e32538caa918146f7c1bda04d9bca5eca34152669a1b63d796f6440d58a8ae6",
+    "before/turns/artwork.json": "f78f004d3f7804f0b80dfc78cb3985be80a6b1d39b7dbcea50325580a3945837",
+    "before/turns/left90-head.png": "dcf13710312faee62ad863f3fe1cf0eb6b784ecc7d721b506f64d3023e8ff1e8",
+    "before/turns/left45-head.png": "d2aed8bfdbd8fda81eced7a62dc8ef0d3eb429afea3b87dc0764c28be851313e",
+    "before/turns/right45-head.png": "430819fb43fc5e313698bac7a625698d9781e540b5f169a9bfbf07b95ac5fd3a",
+    "before/turns/right90-head.png": "4331b3dbbcd149e49d76cb77cdd61a95393607f9e5c2d2a2930331adae4b1421",
+    "before/turns/left90-body.png": "f537ba72103301d6a5195ea47d5c6b6f0b830404c9c235df46f89c5322cd9a9b",
+    "before/turns/left45-body.png": "3be57536d60e77b76f5f7c15862f0cb84fe1017dbea9a5a00bfc63b12e02cb64",
+    "before/turns/right45-body.png": "6df5a6886d1614081c570d7cf8e25280be3ab5a9b70f5be274ccd71d655eedd5",
+    "before/turns/right90-body.png": "69e73f1a8ac882e51210000b7f8c02165719d7e277c112d58bf6e5a15c90f7de",
+    "after/": "c7e78d109c9e89db2eb7b7d5008511a69ff65a503647d9ce50e255fbdb6aecd4",
+    "after/preview.css": "6e5cc9b9cf0fa73db75c6153546591d4e9dc54133a746662ab47ad55caa4d3d9",
+    "after/preview.mjs": "b9cea304cf579fa17aec07975d84313c501c4a2179db64a5547cea6448d31ada",
+    "after/tracking.mjs": "36472ecbf3e42e77d1666ef636d3f15fd2c23e98253d0ff7e5567dac49ac8904",
+    "after/deform.mjs": "5d4f688631105e5f18e5d5d029a2149dff6ca05eb21adfe97a48f9a1ca84fea5",
+    "after/profiles.mjs": "758021693463ba2088a1cb4f0e56656980b61e675ee9ccf1596bd22cf959d2de",
+    "after/settings.mjs": "e834df6e82e38cb0cf325b0caaa95569f23c295d1861c4ead36ba9635e0caa81",
+    "after/model-files.mjs": "cf0e2cf62a2e5698d6b46f22def9334b1c8056763e05f4024af745f73be29be6",
+    "after/studio-ui.mjs": "62ee4b049607dcb3f56d99a7730d4c57632c48b6ff352f398c5885341f4b4811",
+    "after/frame-report.mjs": "b4d9bccd2820efeb586bcd8c054b4863df8215981a3787a0924f336f051df7cb",
+    "after/turn-surface.mjs": "0ff41a495bf877db39fc787a539ca975573f5720df51db98058a6e3302eac7f9",
+    "after/registration.mjs": "eed0b9d72180f7b38dac7336b0c312c455afd9ffdc9f0270fe40e04095af6a19",
+    "after/articulation.mjs": "086dd9584fb1670598d043062aa2e80c05a4a6b188dc9352512f8931c0bb1bdf",
+    "after/model/Ember Kettle.model3.json": "b957f99feced67cbb9db23a60a6d42d20ae548d9ce823a0ad7fd9d276060dd79",
+    "after/model/Ember Kettle.moc3": "357023e85a4c808ad3ce654affed34efbf679703e1264600a5da0e039934ca04",
+    "after/model/Ember Kettle.2048/texture_00.png": "6e32538caa918146f7c1bda04d9bca5eca34152669a1b63d796f6440d58a8ae6",
+    "after/turns/artwork.json": "e55478b56d957626ad86ba87aaf2f2e3f7aa72e649e71539a12e77e35c5f90d4",
+    "after/turns/speech-atlas.png": "79ba1e8d8fa491945d15f1e5a03f40b56d792ee1a5ab0b79ee2b674fec4ac47d",
+    "after/turns/left90-head.png": "dcf13710312faee62ad863f3fe1cf0eb6b784ecc7d721b506f64d3023e8ff1e8",
+    "after/turns/left45-head.png": "2e9c5755a9563de99e115d57d55082c6731eebc42b1c1e701b3ff79cd2aa17c8",
+    "after/turns/right45-head.png": "f06255bd2191625546cf032a3d477439b3d14f2ed6742246bdca7a8a25de9497",
+    "after/turns/right90-head.png": "4331b3dbbcd149e49d76cb77cdd61a95393607f9e5c2d2a2930331adae4b1421",
+    "after/turns/left90-body.png": "a925a643dbc19d1ddf0bbd41b3d0eb2bb012c51fbb3c125a963383837afbf219",
+    "after/turns/left45-body.png": "ed4d75aa84542072c820b016986a2b5f538aad08185b035df24037a29e5540c3",
+    "after/turns/right45-body.png": "3194c6d0970819bf371357eb4d0edb3513b9f1b51c7c550f6fd7da73a0d22dee",
+    "after/turns/right90-body.png": "9a32ba15bb2390c43a39834bfab380d89e3aadb9704eca12afd2f7515445fc0d"
+  },
+  "variants": {
+    "before": {
+      "probes": [
+        {
+          "name": "32 degrees closed",
+          "input": {
+            "ParamAngleX": 32
+          },
+          "displayedPose": {
+            "ParamAngleX": 24,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleY": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamEyeLOpen": 1,
+            "ParamEyeROpen": 1,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamMouthOpenY": 0,
+            "ParamMouthForm": 0,
+            "ParamShoulderLeft": 0,
+            "ParamShoulderRight": 0
+          },
+          "projection": {
+            "head": 1,
+            "body": 1,
+            "headShift": 0,
+            "mountX": 0,
+            "mountY": 0,
+            "neckX": 0,
+            "neckY": 0,
+            "neckTilt": 0
+          }
+        },
+        {
+          "name": "32 degrees oo",
+          "input": {
+            "ParamAngleX": 32,
+            "ParamMouthOpenY": 0.5,
+            "ParamMouthForm": -0.9
+          },
+          "displayedPose": {
+            "ParamAngleX": 24,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleY": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamEyeLOpen": 1,
+            "ParamEyeROpen": 1,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamMouthOpenY": 0.5,
+            "ParamMouthForm": -0.9,
+            "ParamShoulderLeft": 0,
+            "ParamShoulderRight": 0
+          },
+          "projection": {
+            "head": 1,
+            "body": 1,
+            "headShift": 0,
+            "mountX": 0,
+            "mountY": 0,
+            "neckX": 0,
+            "neckY": 0,
+            "neckTilt": 0
+          }
+        },
+        {
+          "name": "32 degrees ee",
+          "input": {
+            "ParamAngleX": 32,
+            "ParamMouthOpenY": 0.5,
+            "ParamMouthForm": 0.9
+          },
+          "displayedPose": {
+            "ParamAngleX": 24,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleY": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamEyeLOpen": 1,
+            "ParamEyeROpen": 1,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamMouthOpenY": 0.5,
+            "ParamMouthForm": 0.9,
+            "ParamShoulderLeft": 0,
+            "ParamShoulderRight": 0
+          },
+          "projection": {
+            "head": 1,
+            "body": 1,
+            "headShift": 0,
+            "mountX": 0,
+            "mountY": 0,
+            "neckX": 0,
+            "neckY": 0,
+            "neckTilt": 0
+          }
+        },
+        {
+          "name": "left down roll",
+          "input": {
+            "ParamAngleX": -65,
+            "ParamAngleY": -28,
+            "ParamAngleZ": -22
+          },
+          "displayedPose": {
+            "ParamAngleX": -24,
+            "ParamAngleY": -23.83916376490899,
+            "ParamAngleZ": -22,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleY": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamEyeLOpen": 1,
+            "ParamEyeROpen": 1,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamMouthOpenY": 0,
+            "ParamMouthForm": 0,
+            "ParamShoulderLeft": 0,
+            "ParamShoulderRight": 0
+          },
+          "projection": {
+            "head": 0,
+            "body": 1,
+            "headShift": 0,
+            "mountX": 0,
+            "mountY": 0,
+            "neckX": -31.06411689991728,
+            "neckY": 18.99180481848647,
+            "neckTilt": -0.44382083862878896
+          }
+        },
+        {
+          "name": "right up roll",
+          "input": {
+            "ParamAngleX": 65,
+            "ParamAngleY": 28,
+            "ParamAngleZ": 22
+          },
+          "displayedPose": {
+            "ParamAngleX": 24,
+            "ParamAngleY": 23.83916376490899,
+            "ParamAngleZ": 22,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleY": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamEyeLOpen": 1,
+            "ParamEyeROpen": 1,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamMouthOpenY": 0,
+            "ParamMouthForm": 0,
+            "ParamShoulderLeft": 0,
+            "ParamShoulderRight": 0
+          },
+          "projection": {
+            "head": 0,
+            "body": 1,
+            "headShift": 0,
+            "mountX": 0,
+            "mountY": 0,
+            "neckX": 20.419266861060805,
+            "neckY": -6.901738512765732,
+            "neckTilt": -0.00041557567729713895
+          }
+        },
+        {
+          "name": "opposing swivel",
+          "input": {
+            "ParamAngleX": -45,
+            "ParamBodyAngleX": 8,
+            "ParamBodyAngleZ": 5,
+            "ParamShoulderLeft": 0.75,
+            "ParamShoulderRight": -0.4
+          },
+          "displayedPose": {
+            "ParamAngleX": -24,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleX": 8,
+            "ParamBodyAngleY": 0,
+            "ParamBodyAngleZ": 5,
+            "ParamEyeLOpen": 1,
+            "ParamEyeROpen": 1,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamMouthOpenY": 0,
+            "ParamMouthForm": 0,
+            "ParamShoulderLeft": 0.75,
+            "ParamShoulderRight": -0.4
+          },
+          "projection": {
+            "head": 0,
+            "body": 0,
+            "headShift": 0,
+            "mountX": -49.528110472376554,
+            "mountY": 17.42738137428198,
+            "neckX": 1.03084650807466,
+            "neckY": 0.06079219974344596,
+            "neckTilt": 0.020616930161493616
+          }
+        }
+      ],
+      "gl": {
+        "error": 0,
+        "programs": [
+          {
+            "action": "link",
+            "status": true,
+            "log": ""
+          },
+          {
+            "action": "link",
+            "status": true,
+            "log": ""
+          },
+          {
+            "action": "link",
+            "status": true,
+            "log": ""
+          },
+          {
+            "action": "link",
+            "status": true,
+            "log": ""
+          },
+          {
+            "action": "compile",
+            "status": true,
+            "log": ""
+          },
+          {
+            "action": "compile",
+            "status": true,
+            "log": ""
+          },
+          {
+            "action": "link",
+            "status": true,
+            "log": ""
+          },
+          {
+            "action": "link",
+            "status": true,
+            "log": ""
+          }
+        ]
+      },
+      "pageErrors": [],
+      "logs": []
+    },
+    "after": {
+      "probes": [
+        {
+          "name": "32 degrees closed",
+          "input": {
+            "ParamAngleX": 32
+          },
+          "displayedPose": {
+            "ParamAngleX": 24,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleY": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamEyeLOpen": 1,
+            "ParamEyeROpen": 1,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamMouthOpenY": 0,
+            "ParamMouthForm": 0,
+            "ParamShoulderLeft": 0,
+            "ParamShoulderRight": 0
+          },
+          "projection": {
+            "head": 0.8306920046301662,
+            "body": 1,
+            "headShift": 0,
+            "headTurn": 0.4276459333355711,
+            "bodyTurn": 0,
+            "mountX": 0,
+            "mountY": 0,
+            "neckX": -16.829526621832084,
+            "neckY": 17.297811792524964,
+            "neckTilt": 0
+          }
+        },
+        {
+          "name": "32 degrees oo",
+          "input": {
+            "ParamAngleX": 32,
+            "ParamMouthOpenY": 0.5,
+            "ParamMouthForm": -0.9
+          },
+          "displayedPose": {
+            "ParamAngleX": 24,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleY": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamEyeLOpen": 1,
+            "ParamEyeROpen": 1,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamMouthOpenY": 0.5,
+            "ParamMouthForm": -0.9,
+            "ParamShoulderLeft": 0,
+            "ParamShoulderRight": 0
+          },
+          "projection": {
+            "head": 0.8306920046301662,
+            "body": 1,
+            "headShift": 0,
+            "headTurn": 0.4276459333355711,
+            "bodyTurn": 0,
+            "mountX": 0,
+            "mountY": 0,
+            "neckX": -16.829526621832084,
+            "neckY": 18.91167759720157,
+            "neckTilt": 0.0418360758653736
+          }
+        },
+        {
+          "name": "32 degrees ee",
+          "input": {
+            "ParamAngleX": 32,
+            "ParamMouthOpenY": 0.5,
+            "ParamMouthForm": 0.9
+          },
+          "displayedPose": {
+            "ParamAngleX": 24,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleY": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamEyeLOpen": 1,
+            "ParamEyeROpen": 1,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamMouthOpenY": 0.5,
+            "ParamMouthForm": 0.9,
+            "ParamShoulderLeft": 0,
+            "ParamShoulderRight": 0
+          },
+          "projection": {
+            "head": 0.8306920046301662,
+            "body": 1,
+            "headShift": 0,
+            "headTurn": 0.4276459333355711,
+            "bodyTurn": 0,
+            "mountX": 0,
+            "mountY": 0,
+            "neckX": -16.829526621832084,
+            "neckY": 18.91167759720157,
+            "neckTilt": 0.0418360758653736
+          }
+        },
+        {
+          "name": "left down roll",
+          "input": {
+            "ParamAngleX": -65,
+            "ParamAngleY": -28,
+            "ParamAngleZ": -22
+          },
+          "displayedPose": {
+            "ParamAngleX": -24,
+            "ParamAngleY": -23.83916376490899,
+            "ParamAngleZ": -22,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleY": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamEyeLOpen": 1,
+            "ParamEyeROpen": 1,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamMouthOpenY": 0,
+            "ParamMouthForm": 0,
+            "ParamShoulderLeft": 0,
+            "ParamShoulderRight": 0
+          },
+          "projection": {
+            "head": 0,
+            "body": 1,
+            "headShift": 0,
+            "headTurn": -1,
+            "bodyTurn": 0,
+            "mountX": 0,
+            "mountY": 0,
+            "neckX": 11.142512725438511,
+            "neckY": 41.42605583719514,
+            "neckTilt": -0.376214214747061
+          }
+        },
+        {
+          "name": "right up roll",
+          "input": {
+            "ParamAngleX": 65,
+            "ParamAngleY": 28,
+            "ParamAngleZ": 22
+          },
+          "displayedPose": {
+            "ParamAngleX": 24,
+            "ParamAngleY": 23.83916376490899,
+            "ParamAngleZ": 22,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleY": 0,
+            "ParamBodyAngleZ": 0,
+            "ParamEyeLOpen": 1,
+            "ParamEyeROpen": 1,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamMouthOpenY": 0,
+            "ParamMouthForm": 0,
+            "ParamShoulderLeft": 0,
+            "ParamShoulderRight": 0
+          },
+          "projection": {
+            "head": 0,
+            "body": 1,
+            "headShift": 0,
+            "headTurn": 1,
+            "bodyTurn": 0,
+            "mountX": 0,
+            "mountY": 0,
+            "neckX": 20.03752941338173,
+            "neckY": -21.15410385654396,
+            "neckTilt": -0.2326270554278429
+          }
+        },
+        {
+          "name": "opposing swivel",
+          "input": {
+            "ParamAngleX": -45,
+            "ParamBodyAngleX": 8,
+            "ParamBodyAngleZ": 5,
+            "ParamShoulderLeft": 0.75,
+            "ParamShoulderRight": -0.4
+          },
+          "displayedPose": {
+            "ParamAngleX": -24,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamBodyAngleX": 5.484416655593932,
+            "ParamBodyAngleY": 0,
+            "ParamBodyAngleZ": 5,
+            "ParamEyeLOpen": 1,
+            "ParamEyeROpen": 1,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamMouthOpenY": 0,
+            "ParamMouthForm": 0,
+            "ParamShoulderLeft": 0.75,
+            "ParamShoulderRight": -0.4
+          },
+          "projection": {
+            "head": 0.4803928674009339,
+            "body": 0,
+            "headShift": 0,
+            "headTurn": -0.540883480742482,
+            "bodyTurn": 1,
+            "mountX": -40.415931913927984,
+            "mountY": 16.849743647922693,
+            "neckX": 13.499884308321725,
+            "neckY": 13.875521470893887,
+            "neckTilt": 0
+          }
+        }
+      ],
+      "gl": {
+        "error": 0,
+        "programs": [
+          {
+            "action": "link",
+            "status": true,
+            "log": ""
+          },
+          {
+            "action": "link",
+            "status": true,
+            "log": ""
+          },
+          {
+            "action": "link",
+            "status": true,
+            "log": ""
+          },
+          {
+            "action": "link",
+            "status": true,
+            "log": ""
+          },
+          {
+            "action": "compile",
+            "status": true,
+            "log": ""
+          },
+          {
+            "action": "compile",
+            "status": true,
+            "log": ""
+          },
+          {
+            "action": "link",
+            "status": true,
+            "log": ""
+          },
+          {
+            "action": "link",
+            "status": true,
+            "log": ""
+          },
+          {
+            "action": "compile",
+            "status": true,
+            "log": ""
+          },
+          {
+            "action": "compile",
+            "status": true,
+            "log": ""
+          },
+          {
+            "action": "link",
+            "status": true,
+            "log": ""
+          },
+          {
+            "action": "link",
+            "status": true,
+            "log": ""
+          },
+          {
+            "action": "compile",
+            "status": true,
+            "log": ""
+          },
+          {
+            "action": "compile",
+            "status": true,
+            "log": ""
+          },
+          {
+            "action": "link",
+            "status": true,
+            "log": ""
+          },
+          {
+            "action": "link",
+            "status": true,
+            "log": ""
+          }
+        ]
+      },
+      "pageErrors": [],
+      "logs": []
+    }
+  },
+  "protocol": "Two frozen versions. Six exact input poses. Reference row above updated row. Physics frozen for repeatability.",
+  "gameplay": {
+    "viewport": {
+      "width": 256,
+      "height": 294
+    },
+    "image": "turn-marked-gameplay.png",
+    "nativePixels": true
+  },
+  "closeup": {
+    "viewport": {
+      "width": 800,
+      "height": 920
+    },
+    "crop": {
+      "left": 120,
+      "top": 0,
+      "width": 560,
+      "height": 740
+    },
+    "image": "turn-marked-closeup.png"
+  }
+}

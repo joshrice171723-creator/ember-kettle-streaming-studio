@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200" role="img" aria-labelledby="title description">
+  <title id="title">Ember Kettle mountain and forge crest</title>
+  <desc id="description">An original copper shield with three mountain peaks, a forge flame, and the channel name.</desc>
+  <g fill="none" stroke="#bd8455" stroke-linejoin="miter">
+    <path d="M500 65 855 230v420c0 187-185 318-355 391C330 968 145 837 145 650V230Z" stroke-width="18"/>
+    <path d="M500 101 822 251v397c0 160-151 281-322 358-171-77-322-198-322-358V251Z" stroke-width="3"/>
+    <path d="m213 503 150-183 107 132 116-209 201 260" stroke-width="21"/>
+    <path d="m318 375 45-55 65 80-65-24-25 20M548 312l38-69 63 81-59-27-23 33" stroke-width="7"/>
+    <path d="M245 520h510M257 539h486" stroke-width="4"/>
+  </g>
+  <g fill="#bd8455">
+    <path d="M505 397c29 65-14 71 20 104 13-12 20-27 17-46 59 49 33 98-35 98-67 0-91-48-48-97-3 26 8 36 18 42-11-45 28-54 28-101Z"/>
+    <path d="M401 820h198l-20 29h-56v31h51v15H426v-15h51v-31h-56Z"/>
+    <path d="m500 169 5 14 15 1-12 9 4 15-12-8-12 8 4-15-12-9 15-1ZM274 690l6 10-6 10-6-10ZM726 690l6 10-6 10-6-10Z"/>
+  </g>
+  <g fill="#bd8455" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">
+    <text x="500" y="645" font-size="71" letter-spacing="5">EMBER</text>
+    <text x="500" y="729" font-size="54" letter-spacing="17">KETTLE</text>
+  </g>
+  <g stroke="#bd8455" stroke-width="3"><path d="M295 775h410"/><path d="M470 939h60"/></g>
+</svg>

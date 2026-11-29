@@ -1,0 +1,10 @@
+{
+	"Version": 3,
+	"FileReferences": {
+		"Moc": "Ember Kettle.moc3",
+		"Textures": [
+			"Ember Kettle.2048/texture_00.png"
+		],
+		"DisplayInfo": "Ember Kettle.cdi3.json"
+	}
+}

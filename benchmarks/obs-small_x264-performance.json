@@ -1,0 +1,1542 @@
+[
+  {
+    "elapsed": 0.062,
+    "data": []
+  },
+  {
+    "elapsed": 1.094,
+    "data": []
+  },
+  {
+    "elapsed": 2.094,
+    "data": []
+  },
+  {
+    "elapsed": 3.109,
+    "data": []
+  },
+  {
+    "elapsed": 4.125,
+    "data": []
+  },
+  {
+    "elapsed": 5.125,
+    "data": []
+  },
+  {
+    "elapsed": 6.14,
+    "data": []
+  },
+  {
+    "elapsed": 7.172,
+    "data": []
+  },
+  {
+    "elapsed": 8.297,
+    "data": []
+  },
+  {
+    "elapsed": 9.312,
+    "data": []
+  },
+  {
+    "elapsed": 10.344,
+    "data": []
+  },
+  {
+    "elapsed": 11.344,
+    "data": []
+  },
+  {
+    "elapsed": 12.375,
+    "data": []
+  },
+  {
+    "elapsed": 13.375,
+    "data": []
+  },
+  {
+    "elapsed": 14.39,
+    "data": []
+  },
+  {
+    "elapsed": 15.406,
+    "data": []
+  },
+  {
+    "elapsed": 16.422,
+    "data": []
+  },
+  {
+    "elapsed": 17.437,
+    "data": []
+  },
+  {
+    "elapsed": 18.515,
+    "data": []
+  },
+  {
+    "elapsed": 19.547,
+    "data": []
+  },
+  {
+    "elapsed": 20.609,
+    "data": []
+  },
+  {
+    "elapsed": 21.719,
+    "data": []
+  },
+  {
+    "elapsed": 22.734,
+    "data": []
+  },
+  {
+    "elapsed": 23.734,
+    "data": []
+  },
+  {
+    "elapsed": 24.75,
+    "data": []
+  },
+  {
+    "elapsed": 25.765,
+    "data": []
+  },
+  {
+    "elapsed": 26.812,
+    "data": []
+  },
+  {
+    "elapsed": 27.875,
+    "data": []
+  },
+  {
+    "elapsed": 28.89,
+    "data": []
+  },
+  {
+    "elapsed": 29.89,
+    "data": []
+  },
+  {
+    "elapsed": 30.89,
+    "data": []
+  },
+  {
+    "elapsed": 32.219,
+    "data": []
+  },
+  {
+    "elapsed": 33.234,
+    "data": []
+  },
+  {
+    "elapsed": 34.25,
+    "data": []
+  },
+  {
+    "elapsed": 35.265,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3022,
+        "frameGapMs": {
+          "count": 51,
+          "p50": 24.8,
+          "p95": 390.6,
+          "p99": 791.6,
+          "max": 791.6
+        },
+        "submitMs": {
+          "count": 51,
+          "p50": 15.8,
+          "p95": 382.1,
+          "p99": 788.8,
+          "max": 788.8
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921599690
+      }
+    ]
+  },
+  {
+    "elapsed": 36.359,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3022,
+        "frameGapMs": {
+          "count": 51,
+          "p50": 24.8,
+          "p95": 390.6,
+          "p99": 791.6,
+          "max": 791.6
+        },
+        "submitMs": {
+          "count": 51,
+          "p50": 15.8,
+          "p95": 382.1,
+          "p99": 788.8,
+          "max": 788.8
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921599690
+      }
+    ]
+  },
+  {
+    "elapsed": 37.562,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3062,
+        "frameGapMs": {
+          "count": 120,
+          "p50": 18.7,
+          "p95": 63.7,
+          "p99": 200.5,
+          "max": 214.3
+        },
+        "submitMs": {
+          "count": 120,
+          "p50": 13.9,
+          "p95": 36.6,
+          "p99": 99.7,
+          "max": 211.9
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921602769
+      }
+    ]
+  },
+  {
+    "elapsed": 38.562,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3062,
+        "frameGapMs": {
+          "count": 120,
+          "p50": 18.7,
+          "p95": 63.7,
+          "p99": 200.5,
+          "max": 214.3
+        },
+        "submitMs": {
+          "count": 120,
+          "p50": 13.9,
+          "p95": 36.6,
+          "p99": 99.7,
+          "max": 211.9
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921602769
+      }
+    ]
+  },
+  {
+    "elapsed": 39.734,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3062,
+        "frameGapMs": {
+          "count": 120,
+          "p50": 18.7,
+          "p95": 63.7,
+          "p99": 200.5,
+          "max": 214.3
+        },
+        "submitMs": {
+          "count": 120,
+          "p50": 13.9,
+          "p95": 36.6,
+          "p99": 99.7,
+          "max": 211.9
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921602769
+      }
+    ]
+  },
+  {
+    "elapsed": 40.781,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3002,
+        "frameGapMs": {
+          "count": 137,
+          "p50": 17.6,
+          "p95": 49.8,
+          "p99": 81.9,
+          "max": 182.4
+        },
+        "submitMs": {
+          "count": 137,
+          "p50": 9.7,
+          "p95": 34.1,
+          "p99": 67.2,
+          "max": 180.6
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921605751
+      }
+    ]
+  },
+  {
+    "elapsed": 41.781,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3002,
+        "frameGapMs": {
+          "count": 137,
+          "p50": 17.6,
+          "p95": 49.8,
+          "p99": 81.9,
+          "max": 182.4
+        },
+        "submitMs": {
+          "count": 137,
+          "p50": 9.7,
+          "p95": 34.1,
+          "p99": 67.2,
+          "max": 180.6
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921605751
+      }
+    ]
+  },
+  {
+    "elapsed": 42.797,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3002,
+        "frameGapMs": {
+          "count": 137,
+          "p50": 17.6,
+          "p95": 49.8,
+          "p99": 81.9,
+          "max": 182.4
+        },
+        "submitMs": {
+          "count": 137,
+          "p50": 9.7,
+          "p95": 34.1,
+          "p99": 67.2,
+          "max": 180.6
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921605751
+      }
+    ]
+  },
+  {
+    "elapsed": 43.828,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3006,
+        "frameGapMs": {
+          "count": 136,
+          "p50": 16.8,
+          "p95": 49.3,
+          "p99": 109.1,
+          "max": 183.5
+        },
+        "submitMs": {
+          "count": 136,
+          "p50": 10.1,
+          "p95": 38.1,
+          "p99": 80.8,
+          "max": 150.6
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921609005
+      }
+    ]
+  },
+  {
+    "elapsed": 44.984,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3006,
+        "frameGapMs": {
+          "count": 136,
+          "p50": 16.8,
+          "p95": 49.3,
+          "p99": 109.1,
+          "max": 183.5
+        },
+        "submitMs": {
+          "count": 136,
+          "p50": 10.1,
+          "p95": 38.1,
+          "p99": 80.8,
+          "max": 150.6
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921609005
+      }
+    ]
+  },
+  {
+    "elapsed": 46.0,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3006,
+        "frameGapMs": {
+          "count": 136,
+          "p50": 16.8,
+          "p95": 49.3,
+          "p99": 109.1,
+          "max": 183.5
+        },
+        "submitMs": {
+          "count": 136,
+          "p50": 10.1,
+          "p95": 38.1,
+          "p99": 80.8,
+          "max": 150.6
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921609005
+      }
+    ]
+  },
+  {
+    "elapsed": 47.109,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3022,
+        "frameGapMs": {
+          "count": 107,
+          "p50": 18.4,
+          "p95": 84.5,
+          "p99": 174.6,
+          "max": 176.8
+        },
+        "submitMs": {
+          "count": 107,
+          "p50": 9.5,
+          "p95": 48.4,
+          "p99": 81,
+          "max": 115.9
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921612226
+      }
+    ]
+  },
+  {
+    "elapsed": 48.453,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3022,
+        "frameGapMs": {
+          "count": 107,
+          "p50": 18.4,
+          "p95": 84.5,
+          "p99": 174.6,
+          "max": 176.8
+        },
+        "submitMs": {
+          "count": 107,
+          "p50": 9.5,
+          "p95": 48.4,
+          "p99": 81,
+          "max": 115.9
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921612226
+      }
+    ]
+  },
+  {
+    "elapsed": 49.469,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3022,
+        "frameGapMs": {
+          "count": 107,
+          "p50": 18.4,
+          "p95": 84.5,
+          "p99": 174.6,
+          "max": 176.8
+        },
+        "submitMs": {
+          "count": 107,
+          "p50": 9.5,
+          "p95": 48.4,
+          "p99": 81,
+          "max": 115.9
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921612226
+      }
+    ]
+  },
+  {
+    "elapsed": 50.484,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3046,
+        "frameGapMs": {
+          "count": 157,
+          "p50": 16.8,
+          "p95": 46.8,
+          "p99": 64.1,
+          "max": 74.4
+        },
+        "submitMs": {
+          "count": 157,
+          "p50": 9.1,
+          "p95": 30.9,
+          "p99": 47.9,
+          "max": 61.4
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921615199
+      }
+    ]
+  },
+  {
+    "elapsed": 51.609,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3046,
+        "frameGapMs": {
+          "count": 157,
+          "p50": 16.8,
+          "p95": 46.8,
+          "p99": 64.1,
+          "max": 74.4
+        },
+        "submitMs": {
+          "count": 157,
+          "p50": 9.1,
+          "p95": 30.9,
+          "p99": 47.9,
+          "max": 61.4
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921615199
+      }
+    ]
+  },
+  {
+    "elapsed": 52.625,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3025,
+        "frameGapMs": {
+          "count": 97,
+          "p50": 22.6,
+          "p95": 77.3,
+          "p99": 147.5,
+          "max": 147.5
+        },
+        "submitMs": {
+          "count": 97,
+          "p50": 10,
+          "p95": 60.1,
+          "p99": 106.4,
+          "max": 106.4
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921617847
+      }
+    ]
+  },
+  {
+    "elapsed": 53.64,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3025,
+        "frameGapMs": {
+          "count": 97,
+          "p50": 22.6,
+          "p95": 77.3,
+          "p99": 147.5,
+          "max": 147.5
+        },
+        "submitMs": {
+          "count": 97,
+          "p50": 10,
+          "p95": 60.1,
+          "p99": 106.4,
+          "max": 106.4
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921617847
+      }
+    ]
+  },
+  {
+    "elapsed": 54.656,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3025,
+        "frameGapMs": {
+          "count": 97,
+          "p50": 22.6,
+          "p95": 77.3,
+          "p99": 147.5,
+          "max": 147.5
+        },
+        "submitMs": {
+          "count": 97,
+          "p50": 10,
+          "p95": 60.1,
+          "p99": 106.4,
+          "max": 106.4
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921617847
+      }
+    ]
+  },
+  {
+    "elapsed": 55.672,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3005,
+        "frameGapMs": {
+          "count": 151,
+          "p50": 18.3,
+          "p95": 38.2,
+          "p99": 82.2,
+          "max": 98.6
+        },
+        "submitMs": {
+          "count": 151,
+          "p50": 9.8,
+          "p95": 27.8,
+          "p99": 80.1,
+          "max": 95.7
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921620853
+      }
+    ]
+  },
+  {
+    "elapsed": 57.015,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3005,
+        "frameGapMs": {
+          "count": 151,
+          "p50": 18.3,
+          "p95": 38.2,
+          "p99": 82.2,
+          "max": 98.6
+        },
+        "submitMs": {
+          "count": 151,
+          "p50": 9.8,
+          "p95": 27.8,
+          "p99": 80.1,
+          "max": 95.7
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921620853
+      }
+    ]
+  },
+  {
+    "elapsed": 58.031,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3005,
+        "frameGapMs": {
+          "count": 151,
+          "p50": 18.3,
+          "p95": 38.2,
+          "p99": 82.2,
+          "max": 98.6
+        },
+        "submitMs": {
+          "count": 151,
+          "p50": 9.8,
+          "p95": 27.8,
+          "p99": 80.1,
+          "max": 95.7
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921620853
+      }
+    ]
+  },
+  {
+    "elapsed": 59.109,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3007,
+        "frameGapMs": {
+          "count": 150,
+          "p50": 17,
+          "p95": 45.4,
+          "p99": 79.8,
+          "max": 89.3
+        },
+        "submitMs": {
+          "count": 150,
+          "p50": 10.4,
+          "p95": 31.5,
+          "p99": 73.7,
+          "max": 86.9
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921623859
+      }
+    ]
+  },
+  {
+    "elapsed": 60.14,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3007,
+        "frameGapMs": {
+          "count": 150,
+          "p50": 17,
+          "p95": 45.4,
+          "p99": 79.8,
+          "max": 89.3
+        },
+        "submitMs": {
+          "count": 150,
+          "p50": 10.4,
+          "p95": 31.5,
+          "p99": 73.7,
+          "max": 86.9
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921623859
+      }
+    ]
+  },
+  {
+    "elapsed": 61.406,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3007,
+        "frameGapMs": {
+          "count": 150,
+          "p50": 17,
+          "p95": 45.4,
+          "p99": 79.8,
+          "max": 89.3
+        },
+        "submitMs": {
+          "count": 150,
+          "p50": 10.4,
+          "p95": 31.5,
+          "p99": 73.7,
+          "max": 86.9
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921623859
+      }
+    ]
+  },
+  {
+    "elapsed": 62.422,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3026,
+        "frameGapMs": {
+          "count": 153,
+          "p50": 17.3,
+          "p95": 46.3,
+          "p99": 75.3,
+          "max": 79
+        },
+        "submitMs": {
+          "count": 153,
+          "p50": 10.7,
+          "p95": 25.3,
+          "p99": 39.9,
+          "max": 46.5
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921626900
+      }
+    ]
+  },
+  {
+    "elapsed": 63.484,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3026,
+        "frameGapMs": {
+          "count": 153,
+          "p50": 17.3,
+          "p95": 46.3,
+          "p99": 75.3,
+          "max": 79
+        },
+        "submitMs": {
+          "count": 153,
+          "p50": 10.7,
+          "p95": 25.3,
+          "p99": 39.9,
+          "max": 46.5
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921626900
+      }
+    ]
+  },
+  {
+    "elapsed": 64.625,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3026,
+        "frameGapMs": {
+          "count": 153,
+          "p50": 17.3,
+          "p95": 46.3,
+          "p99": 75.3,
+          "max": 79
+        },
+        "submitMs": {
+          "count": 153,
+          "p50": 10.7,
+          "p95": 25.3,
+          "p99": 39.9,
+          "max": 46.5
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921626900
+      }
+    ]
+  },
+  {
+    "elapsed": 65.734,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3002,
+        "frameGapMs": {
+          "count": 148,
+          "p50": 16.6,
+          "p95": 51.6,
+          "p99": 78.3,
+          "max": 134.2
+        },
+        "submitMs": {
+          "count": 148,
+          "p50": 7.8,
+          "p95": 32.7,
+          "p99": 57.7,
+          "max": 76.9
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921630005
+      }
+    ]
+  },
+  {
+    "elapsed": 67.031,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3002,
+        "frameGapMs": {
+          "count": 148,
+          "p50": 16.6,
+          "p95": 51.6,
+          "p99": 78.3,
+          "max": 134.2
+        },
+        "submitMs": {
+          "count": 148,
+          "p50": 7.8,
+          "p95": 32.7,
+          "p99": 57.7,
+          "max": 76.9
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921630005
+      }
+    ]
+  },
+  {
+    "elapsed": 68.515,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3003,
+        "frameGapMs": {
+          "count": 136,
+          "p50": 18.5,
+          "p95": 47.3,
+          "p99": 68.4,
+          "max": 74.2
+        },
+        "submitMs": {
+          "count": 136,
+          "p50": 11,
+          "p95": 40.7,
+          "p99": 67.4,
+          "max": 73
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921632912
+      }
+    ]
+  },
+  {
+    "elapsed": 69.797,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3003,
+        "frameGapMs": {
+          "count": 136,
+          "p50": 18.5,
+          "p95": 47.3,
+          "p99": 68.4,
+          "max": 74.2
+        },
+        "submitMs": {
+          "count": 136,
+          "p50": 11,
+          "p95": 40.7,
+          "p99": 67.4,
+          "max": 73
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921632912
+      }
+    ]
+  },
+  {
+    "elapsed": 71.078,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3018,
+        "frameGapMs": {
+          "count": 160,
+          "p50": 16.3,
+          "p95": 31.8,
+          "p99": 49.3,
+          "max": 219.7
+        },
+        "submitMs": {
+          "count": 160,
+          "p50": 8.4,
+          "p95": 21.1,
+          "p99": 31.9,
+          "max": 46.2
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921635916
+      }
+    ]
+  },
+  {
+    "elapsed": 72.125,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3018,
+        "frameGapMs": {
+          "count": 160,
+          "p50": 16.3,
+          "p95": 31.8,
+          "p99": 49.3,
+          "max": 219.7
+        },
+        "submitMs": {
+          "count": 160,
+          "p50": 8.4,
+          "p95": 21.1,
+          "p99": 31.9,
+          "max": 46.2
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921635916
+      }
+    ]
+  },
+  {
+    "elapsed": 73.14,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3018,
+        "frameGapMs": {
+          "count": 160,
+          "p50": 16.3,
+          "p95": 31.8,
+          "p99": 49.3,
+          "max": 219.7
+        },
+        "submitMs": {
+          "count": 160,
+          "p50": 8.4,
+          "p95": 21.1,
+          "p99": 31.9,
+          "max": 46.2
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921635916
+      }
+    ]
+  },
+  {
+    "elapsed": 74.156,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3018,
+        "frameGapMs": {
+          "count": 160,
+          "p50": 16.3,
+          "p95": 31.8,
+          "p99": 49.3,
+          "max": 219.7
+        },
+        "submitMs": {
+          "count": 160,
+          "p50": 8.4,
+          "p95": 21.1,
+          "p99": 31.9,
+          "max": 46.2
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921635916
+      }
+    ]
+  },
+  {
+    "elapsed": 75.172,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3018,
+        "frameGapMs": {
+          "count": 160,
+          "p50": 16.3,
+          "p95": 31.8,
+          "p99": 49.3,
+          "max": 219.7
+        },
+        "submitMs": {
+          "count": 160,
+          "p50": 8.4,
+          "p95": 21.1,
+          "p99": 31.9,
+          "max": 46.2
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921635916
+      }
+    ]
+  },
+  {
+    "elapsed": 76.187,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3018,
+        "frameGapMs": {
+          "count": 160,
+          "p50": 16.3,
+          "p95": 31.8,
+          "p99": 49.3,
+          "max": 219.7
+        },
+        "submitMs": {
+          "count": 160,
+          "p50": 8.4,
+          "p95": 21.1,
+          "p99": 31.9,
+          "max": 46.2
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921635916
+      }
+    ]
+  },
+  {
+    "elapsed": 77.203,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3018,
+        "frameGapMs": {
+          "count": 160,
+          "p50": 16.3,
+          "p95": 31.8,
+          "p99": 49.3,
+          "max": 219.7
+        },
+        "submitMs": {
+          "count": 160,
+          "p50": 8.4,
+          "p95": 21.1,
+          "p99": 31.9,
+          "max": 46.2
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921635916
+      }
+    ]
+  },
+  {
+    "elapsed": 78.219,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3018,
+        "frameGapMs": {
+          "count": 160,
+          "p50": 16.3,
+          "p95": 31.8,
+          "p99": 49.3,
+          "max": 219.7
+        },
+        "submitMs": {
+          "count": 160,
+          "p50": 8.4,
+          "p95": 21.1,
+          "p99": 31.9,
+          "max": 46.2
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921635916
+      }
+    ]
+  },
+  {
+    "elapsed": 79.234,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3018,
+        "frameGapMs": {
+          "count": 160,
+          "p50": 16.3,
+          "p95": 31.8,
+          "p99": 49.3,
+          "max": 219.7
+        },
+        "submitMs": {
+          "count": 160,
+          "p50": 8.4,
+          "p95": 21.1,
+          "p99": 31.9,
+          "max": 46.2
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921635916
+      }
+    ]
+  },
+  {
+    "elapsed": 80.234,
+    "data": [
+      {
+        "id": "6c02c1c3-7f46-4952-b95a-fbec92c71791",
+        "viewerVersion": "7b752847e81d",
+        "source": "OBS",
+        "width": 400,
+        "height": 460,
+        "bufferWidth": 400,
+        "bufferHeight": 460,
+        "elapsedMs": 3018,
+        "frameGapMs": {
+          "count": 160,
+          "p50": 16.3,
+          "p95": 31.8,
+          "p99": 49.3,
+          "max": 219.7
+        },
+        "submitMs": {
+          "count": 160,
+          "p50": 8.4,
+          "p95": 21.1,
+          "p99": 31.9,
+          "max": 46.2
+        },
+        "readToSubmitMs": null,
+        "sendToSubmitMs": null,
+        "at": 1795921635916
+      }
+    ]
+  },
+  {
+    "elapsed": 81.265,
+    "data": []
+  },
+  {
+    "elapsed": 82.281,
+    "data": []
+  },
+  {
+    "elapsed": 83.297,
+    "data": []
+  },
+  {
+    "elapsed": 84.297,
+    "data": []
+  },
+  {
+    "elapsed": 85.312,
+    "data": []
+  },
+  {
+    "elapsed": 86.328,
+    "data": []
+  },
+  {
+    "elapsed": 87.344,
+    "data": []
+  },
+  {
+    "elapsed": 88.359,
+    "data": []
+  },
+  {
+    "elapsed": 89.375,
+    "data": []
+  },
+  {
+    "elapsed": 90.406,
+    "data": []
+  },
+  {
+    "elapsed": 91.406,
+    "data": []
+  },
+  {
+    "elapsed": 92.437,
+    "data": []
+  },
+  {
+    "elapsed": 93.437,
+    "data": []
+  },
+  {
+    "elapsed": 94.453,
+    "data": []
+  },
+  {
+    "elapsed": 95.469,
+    "data": []
+  }
+]

@@ -1,0 +1,91 @@
+# Ember Kettle repair plan and evidence
+
+## Recorded baseline
+
+The two recordings contain 39.54 seconds of video. Each shows the avatar in OBS.
+The original recordings contain no synchronized view of the performer.
+
+| Clip | Frames | Bad | Poor | Recorded FPS | p95 frame interval | Holds ≥100 ms |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| A, 22:13:22 | 272 | 19 | 57 | 15.70 | 86.93 ms | 5 |
+| B, 22:15:12 | 347 | 42 | 65 | 15.62 | 100.55 ms | 18 |
+| Both | 619 | 61 | 122 | | | 23 |
+
+Bad or poor frames account for 29.56% of the frames and 28.51% of screen time.
+Another 31 frames have an uncertain eye appearance.
+The review found none of the graded defects in 405 frames. Smaller defects can escape these checks.
+The [grade definitions and evidence](FRAME-GRADE.md) explain the counting limits.
+
+Three of 617 adjacent transitions show a rapid profile reversal. All three occur in clip B.
+The image-change screen flagged 130 transitions. A large change can also occur during a clean turn.
+The 23 long holds account for 2.809 seconds of screen time.
+The [gallery](index.html) shows three distinct original pictures per started second, including both partial seconds.
+The [frame table](grades.csv) and [transition table](transitions.csv) retain the frame numbers.
+
+## Defects and likely causes
+
+Frame numbers start at zero. Several defects can affect the same frame.
+
+| What the recording shows | What the evidence establishes | Repair or measurement |
+| --- | --- | --- |
+| Extra blue cuff during torso rotation, including A198 and B17 | Two painted body views can expose different sleeve positions. The extra cuff is visible in the recording. | Inspect each body layer independently. Register corresponding edges. Inspect both turns and opposing head angles. |
+| Two white pocket squares, including B242 | An isolated body sweep reproduces the defect. Painted landmarks occupy different positions during the blend. | Register the pocket on both views. Require one square while turning in either direction. |
+| Split nose or facial contour at B266–267 | An intermediate head pose reproduces separated contours. Static end views alone miss the defect. | Check opacity and landmark alignment across intermediate turns. Test pitch, roll, blink, and open mouth together. |
+| Small skin-colored strip between the ponytail and collar | Only the front shirt reproduces the strip in the isolated body test. Its upper edge contains near-opaque skin pixels. | Correct the exposed shirt edge. Check side views, neutral, and the open collar before release. |
+| Pale, nearly pupil-free eyes, including B139 | A controlled upward gaze reproduces loss of visible iris area. Recorded gaze intent is unknown. | Reduce excessive vertical iris travel. Check the iris, pupil, and highlight together. Compare closed lids pixel by pixel. |
+| Shoulder outline cuts inward, including B51 | The recording shows an abrupt outline. A recorded frame contains no source mesh or pose values. | Compare both body silhouettes at the same yaw. Inspect the jacket hem at opposing head and body angles. |
+| Rapid front/profile alternation at B221–224 | Three changes occur at 14.154, 14.237, and 14.299 seconds. The recordings contain no tracking parameters. | Test timestamp ordering and dropouts. Capture raw pose and displayed pose together for further attribution. |
+| Held mouth shape during part of clip B | The rendered mouth changes little during some intervals. Quiet audio and missing performer images limit interpretation. | Use independently labelled lip closures and speech onset. Recheck visual closure, quiet speech, and audio fallback. |
+| Hair, neck, and coat can look flat during strong turns | A 2D transition exposes differences between independently painted views. Cursor overlap affects some samples. | Inspect original pixels at fixed poses. Check hair roots, collar edge, jaw overlap, and necklace attachment. |
+| Visible motion advances in large time steps | The supplied recordings average under 16 distinct frames per second. The longest holds are 200.0 and 155.6 ms. | Measure camera input, inference, browser submission, OBS render loss, and encoded output separately. |
+
+## Numbered work
+
+Steps 1–24 preserve the [original work plan and earlier measurements](../scorecard.md).
+Use that scorecard for the revision and limitations of each earlier test.
+Steps 25 onward apply the two original recordings to this repair.
+
+1. Preserve the model, renderer, settings, and distribution ZIP. The frozen pre-repair runtime is available on the studio PC.
+2. Use identical controls and simulation times for each before-and-after render.
+3. Compare Ember and a known Cubism model using their supported parameters.
+4. Measure camera read, tracking, motion delivery, frame submission, and encoded output separately.
+5. Record delivered camera formats and distinct input frames. Identify the camera exposure limits.
+6. Target 30 fresh camera updates per second. The earlier camera checks achieved about 15.
+7. Keep fresh visual lip closures during speech. Use microphone assistance when the camera loses the mouth.
+8. Score quiet openings, closed lips, and blinks against independently labelled video.
+9. Check closed, wide, round, and open mouth shapes at front and turned angles.
+10. Register the front, quarter, and side views using corresponding face and clothing landmarks.
+11. Keep the jaw above the collar. Check mouth-to-chin distance and inverted skin triangles.
+12. Test shoulders, blinking, gaze, breathing, hair, and pendant movement independently.
+13. Repeat a known mouth and blink sequence. Count misses, false openings, and independent eyelid closures.
+14. Render each user-marked turn with identical controls at close range and gameplay size.
+15. Measure software delay separately. Physical motion-to-display delay needs an external timing reference.
+16. Measure recorded flash and beep alignment. Stream end times alone cannot measure lip sync.
+17. Compare two matched ten-minute WoW runs with the avatar enabled and disabled. Gameplay measurement remains pending.
+18. Run the targeted regression tests. Verify the installed source and package against the tested files.
+19. Record output frame intervals and count stalls. Include scene, duration, resolution, and tracking state.
+20. Measure held-pose jitter, slow turns, and reversal settling at 15 Hz and 30 Hz.
+21. Interrupt tracking. Check the maximum jump, reacquisition time, and calibration behavior.
+22. Sweep intermediate head and torso angles. Inspect isolated contours and adjacent frames.
+23. Measure the drawing resolution for the close view and gameplay scene.
+24. Inspect the rendered result at the actual overlay size and in close-up.
+25. **Complete.** Decode all 619 original frames. Extract three distinct pictures per started second.
+26. **Complete.** Verify all 123 PNGs against independently decoded original pixels. Check every gallery link.
+27. **Complete.** Grade frames and transitions separately. Record uncertain cases, display time, and defect episodes.
+28. **Complete.** Reproduce intermediate body and face defects with the camera off. Record the controls.
+29. Repair the pocket, cuff, and face transitions. Check both directions and interior angles.
+30. Repair the extreme gaze and isolate the strip behind the neck. Check neutral and closed-eye controls.
+31. Investigate the three abrupt reversals. Require reproducible input evidence before changing tracking filters.
+32. Run the combined regression and rendering checks. Record revision-specific results and unresolved defects.
+33. Verify the installed OBS browser, camera, microphone, and package. Publish the source and evidence to private Git.
+
+## Calibration and acceptance
+
+The installed starting values are 45° head range, 45° chair range, smoothing 0.45, and lip gain 1.0.
+The microphone gate is −48 dB. Mirror and microphone are enabled. Independent blinks are enabled.
+The default torso ratios are 30% on each axis. Front head limits are 24° on X and Y.
+The default turn center compensation is 0 px. These values describe the baseline.
+
+Use the [acceptance table](PROTOCOL.md) for structural, timing, and audio gates.
+Any improvement from a controlled pose applies only to that test.
+Measuring a new real-world defect rate requires a new recording with the repaired avatar.

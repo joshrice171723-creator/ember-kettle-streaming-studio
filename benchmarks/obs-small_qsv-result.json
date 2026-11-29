@@ -1,0 +1,67 @@
+{
+  "recording": "C:\\Users\\joshr\\AppData\\Local\\Temp\\ember-control-qsv\\qualification-2026-11-28-21-08-44.mkv",
+  "duration_ms": 30016,
+  "render_miss_percent": 31.722222222222225,
+  "encoder_skip_percent": 48.888888888888886,
+  "render_ms_median": 7.171674,
+  "render_ms_p95": 28.627737,
+  "sync_pairs": 0,
+  "audio_minus_picture_ms": [],
+  "sync_pass": false,
+  "timing_resolution_ms": {
+    "video": 16.666666666666668,
+    "audio": 5
+  },
+  "limits": [
+    "Synthetic flash/beep measures recorded A/V alignment.",
+    "Physical face-to-monitor delay requires an external camera.",
+    "No WoW gameplay load was measured.",
+    "OBS render timings are rolling averages sampled every 100 ms."
+  ],
+  "source_audio_minus_picture_ms": 0.0,
+  "corrected_audio_minus_picture_ms": [],
+  "stats_available": true,
+  "decoded_first_seconds": 30,
+  "counter_window": {
+    "first": {
+      "elapsed_ms": "0",
+      "total_frames": "1957",
+      "lagged_frames": "911",
+      "average_render_ms": "34.185755",
+      "encoded_frames": "0",
+      "skipped_encode_frames": "0"
+    },
+    "last": {
+      "elapsed_ms": "30016",
+      "total_frames": "3757",
+      "lagged_frames": "1482",
+      "average_render_ms": "9.511144",
+      "encoded_frames": "575",
+      "skipped_encode_frames": "550"
+    },
+    "increments": {
+      "total_frames": 1800.0,
+      "lagged_frames": 571.0,
+      "encoded_frames": 575.0,
+      "skipped_encode_frames": 550.0
+    }
+  },
+  "obs_final_log": {
+    "path": "C:\\Users\\joshr\\AppData\\Local\\Temp\\ember-control-qsv\\config\\obs-studio\\logs\\2026-11-28 21-08-29.txt",
+    "lines": [
+      "21:10:48.711: Output 'adv_file_output': Total frames output: 1807",
+      "21:10:48.711: Output 'adv_file_output': Total drawn frames: 4265 (5495 attempted)",
+      "21:10:48.711: Output 'adv_file_output': Number of lagged frames due to rendering lag/stalls: 1230 (22.4%)",
+      "21:10:48.713: Video stopped, number of skipped frames due to encoding lag: 1774/1817 (97.6%)"
+    ]
+  },
+  "available_video_encoders": [
+    "ffmpeg_aom_av1",
+    "ffmpeg_svt_av1",
+    "obs_qsv11_hevc",
+    "obs_qsv11_v2",
+    "obs_x264"
+  ],
+  "native_final_render_miss_percent": 22.4,
+  "native_final_encode_skip_percent": 97.6
+}

@@ -1,0 +1,53 @@
+{
+  "source_sha256": {
+    "A": "75575677a59aaa03c981818a37b25144f7c420604126986dbd7dbb975d69bc31",
+    "B": "755c53ae07970a2fbfac2dab1165b7c7baf0382f148dd42a5bf446818476cbd5"
+  },
+  "seconds": {
+    "A": {
+      "0": "The head straightens. Both frontal eyes show bright, narrow bands. The pupils are difficult to see.",
+      "1": "The head tilts slightly while the coat stays nearly frontal. The eye whites stay exposed across several poses.",
+      "2": "The mouth opens widely near 2.22 seconds and closes by 2.77 seconds. The three pictures capture the opening.",
+      "3": "The head faces right, briefly returns toward the camera, then faces right again. The mouth also changes during the switches.",
+      "4": "The right-facing head gives way to a frontal face, then a left-facing face. Watch the ear and mouth during the change.",
+      "5": "The shoulders turn left. The raised collar approaches the jaw, and the apparent width of the vest changes.",
+      "6": "The left view switches toward the camera around frames 101–102. The far eye and mouth change outline during the transition.",
+      "7": "The face tilts, then changes to a right-facing view. Frame 112 follows frame 111 after a visible presentation gap.",
+      "8": "The right-facing view returns to the front. The pupils are visible near frame 129, which provides a frontal comparison.",
+      "9": "The head stays nearly frontal. Compare the thin eye shapes with the clearer pupils in the previous second.",
+      "10": "The face tips down and then rolls. The shirt front stays in approximately the same place.",
+      "11": "The roll increases across the three pictures. The shoulders stay close to level while the head tilts.",
+      "12": "The chin lifts during a right turn. A short skin-colored strip projects behind the neck. Frame 198 also shows a spare blue cuff.",
+      "13": "The face moves from an upward profile through the front toward the left. Inspect the ear and jaw in frames 207–216.",
+      "14": "The left-facing pose holds. The neck shading stays prominent while the pendant remains in the vest opening.",
+      "15": "The mouth opens on the return through the front. The face then switches to a right-facing profile.",
+      "16": "A separate blue sleeve fragment is visible beside the right arm near frame 251. The short neck strip is also visible.",
+      "17": "The recording ends in a right-facing three-quarter pose. This row covers the last partial second."
+    },
+    "B": {
+      "0": "The head faces right. A second right-hand cuff is visible near frame 17. The white pointer sits over the coat.",
+      "1": "The right-facing view changes to the front. The frontal eyes narrow to pale bands.",
+      "2": "The head turns left while the body faces forward. The viewer-left shoulder develops a sharp vertical edge near frame 51.",
+      "3": "The mouth opens while the head faces left. The pose switches to the front with the mouth still open.",
+      "4": "The head dips left. The ponytail changes silhouette rapidly. At the return, the ear and far eyelid change shape.",
+      "5": "The face remains nearly frontal. Pale eyes and limited pupil visibility persist across these pictures.",
+      "6": "The head briefly turns right and returns. In the frontal view, the iris can be difficult to distinguish from the eyelid.",
+      "7": "The head dips slightly and rises. Compare the eye openings before and after the pitch change.",
+      "8": "The mouth holds a similar wide-open shape across several frames, then closes. The original performer mouth is outside the recording.",
+      "9": "The head turns right in steps. A separate blue sleeve fragment enters at the far right near frame 161.",
+      "10": "A second right sleeve and cuff are visible beside the retained arm. The nape shows a horizontal strip of skin color.",
+      "11": "The head returns to the front. The eye whites remain visible while the pupils are difficult to read.",
+      "12": "The head turns right again. The second right cuff reappears as the vest begins the turn.",
+      "13": "The frontal view holds across much of this second. The iris and jaw are easier to read here than during the following direction change.",
+      "14": "Frames 221–224 alternate between frontal and side-on body shapes. The intermediate frontal frame includes duplicated costume details.",
+      "15": "The side pose returns to the front. Two separate white pocket squares appear near frame 242.",
+      "16": "The side-facing body holds, then rotates toward the camera. The visible collar changes width and the shoulders move across the frame.",
+      "17": "Near frame 267, the side-view nose and chin project from a mostly frontal face. The hair contour also splits.",
+      "18": "The torso swivels under a frontal head. The chin approaches the collar. The head and shoulder pose change abruptly near frame 291.",
+      "19": "The side-facing coat leans back under a frontal head, then returns. The body silhouette shifts substantially in one frame.",
+      "20": "The upper face tilts with the chest near the front. In the strongest tilt, the outer face and ear are hard to read.",
+      "21": "The head turns right and returns toward the front. The desktop pointer crosses the head at the start of this second.",
+      "22": "The recording ends with a narrow-eyed frontal pose. This row covers the last partial second."
+    }
+  }
+}

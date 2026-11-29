@@ -1,0 +1,44 @@
+{
+  "originalAuto": -1.0,
+  "originalExposure": -1.0,
+  "rows": [
+    {
+      "mode": "original",
+      "fps": 14.97,
+      "brightness": 159.46,
+      "auto": -1.0,
+      "exposure": -1.0,
+      "setAccepted": []
+    },
+    {
+      "mode": "manual_6",
+      "fps": 14.97,
+      "brightness": 161.06,
+      "auto": -1.0,
+      "exposure": -1.0,
+      "setAccepted": [
+        false,
+        false
+      ]
+    },
+    {
+      "mode": "manual_7",
+      "fps": 14.93,
+      "brightness": 173.23,
+      "auto": -1.0,
+      "exposure": -1.0,
+      "setAccepted": [
+        false,
+        false
+      ]
+    },
+    {
+      "mode": "restored",
+      "fps": 14.98,
+      "brightness": 174.85,
+      "auto": -1.0,
+      "exposure": -1.0,
+      "setAccepted": []
+    }
+  ]
+}

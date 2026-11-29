@@ -1,0 +1,202 @@
+{
+  "generatedAtUtc": "2026-11-29T02:02:33.393Z",
+  "fingerprints": {
+    "after/preview.mjs": "d4f08eb724b2e273c6d5ecb490ad672b5c6d64e5f5a018ef02b7a1e2e7ec0de7",
+    "after/tracking.mjs": "36472ecbf3e42e77d1666ef636d3f15fd2c23e98253d0ff7e5567dac49ac8904",
+    "after/deform.mjs": "89da084314e5dd4e4515c9bda44ffb9500e4c42b600a6962015bc1b0a5e4895e",
+    "after/profiles.mjs": "6ef626a17a0721fae8f53c480926357416a1e24bed5e0d2f250fb2edfcfb7c36",
+    "after/settings.mjs": "e834df6e82e38cb0cf325b0caaa95569f23c295d1861c4ead36ba9635e0caa81",
+    "after/model-files.mjs": "cf0e2cf62a2e5698d6b46f22def9334b1c8056763e05f4024af745f73be29be6",
+    "after/studio-ui.mjs": "62ee4b049607dcb3f56d99a7730d4c57632c48b6ff352f398c5885341f4b4811",
+    "after/frame-report.mjs": "b4d9bccd2820efeb586bcd8c054b4863df8215981a3787a0924f336f051df7cb",
+    "after/turn-surface.mjs": "0ff41a495bf877db39fc787a539ca975573f5720df51db98058a6e3302eac7f9",
+    "after/registration.mjs": "eed0b9d72180f7b38dac7336b0c312c455afd9ffdc9f0270fe40e04095af6a19",
+    "after/articulation.mjs": "086dd9584fb1670598d043062aa2e80c05a4a6b188dc9352512f8931c0bb1bdf"
+  },
+  "probes": [
+    {
+      "name": "updated -32 degrees closed",
+      "input": {
+        "ParamAngleX": -32,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0
+      },
+      "projection": {
+        "head": 0.8306920046301662,
+        "body": 1,
+        "headShift": 0,
+        "headTurn": -0.4276459333355711,
+        "bodyTurn": 0,
+        "mountX": 0,
+        "mountY": 0,
+        "neckX": 16.829526621832084,
+        "neckY": 17.297811792524964,
+        "neckTilt": 0
+      }
+    },
+    {
+      "name": "updated -32 degrees oo",
+      "input": {
+        "ParamAngleX": -32,
+        "ParamMouthOpenY": 0.5,
+        "ParamMouthForm": -0.9
+      },
+      "projection": {
+        "head": 0.8306920046301662,
+        "body": 1,
+        "headShift": 0,
+        "headTurn": -0.4276459333355711,
+        "bodyTurn": 0,
+        "mountX": 0,
+        "mountY": 0,
+        "neckX": 16.829526621832084,
+        "neckY": 18.594511345601642,
+        "neckTilt": -0.0339606617243672
+      }
+    },
+    {
+      "name": "updated -32 degrees ee",
+      "input": {
+        "ParamAngleX": -32,
+        "ParamMouthOpenY": 0.5,
+        "ParamMouthForm": 0.9
+      },
+      "projection": {
+        "head": 0.8306920046301662,
+        "body": 1,
+        "headShift": 0,
+        "headTurn": -0.4276459333355711,
+        "bodyTurn": 0,
+        "mountX": 0,
+        "mountY": 0,
+        "neckX": 16.829526621832084,
+        "neckY": 18.594511345601642,
+        "neckTilt": -0.0339606617243672
+      }
+    },
+    {
+      "name": "updated 32 degrees closed",
+      "input": {
+        "ParamAngleX": 32,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0
+      },
+      "projection": {
+        "head": 0.8306920046301662,
+        "body": 1,
+        "headShift": 0,
+        "headTurn": 0.4276459333355711,
+        "bodyTurn": 0,
+        "mountX": 0,
+        "mountY": 0,
+        "neckX": -16.829526621832084,
+        "neckY": 17.297811792524964,
+        "neckTilt": 0
+      }
+    },
+    {
+      "name": "updated 32 degrees oo",
+      "input": {
+        "ParamAngleX": 32,
+        "ParamMouthOpenY": 0.5,
+        "ParamMouthForm": -0.9
+      },
+      "projection": {
+        "head": 0.8306920046301662,
+        "body": 1,
+        "headShift": 0,
+        "headTurn": 0.4276459333355711,
+        "bodyTurn": 0,
+        "mountX": 0,
+        "mountY": 0,
+        "neckX": -16.829526621832084,
+        "neckY": 18.628593580499807,
+        "neckTilt": 0.03449771826172887
+      }
+    },
+    {
+      "name": "updated 32 degrees ee",
+      "input": {
+        "ParamAngleX": 32,
+        "ParamMouthOpenY": 0.5,
+        "ParamMouthForm": 0.9
+      },
+      "projection": {
+        "head": 0.8306920046301662,
+        "body": 1,
+        "headShift": 0,
+        "headTurn": 0.4276459333355711,
+        "bodyTurn": 0,
+        "mountX": 0,
+        "mountY": 0,
+        "neckX": -16.829526621832084,
+        "neckY": 18.628593580499807,
+        "neckTilt": 0.03449771826172887
+      }
+    },
+    {
+      "name": "updated left down roll",
+      "input": {
+        "ParamAngleX": -65,
+        "ParamAngleY": -28,
+        "ParamAngleZ": -22
+      },
+      "projection": {
+        "head": 0,
+        "body": 1,
+        "headShift": 0,
+        "headTurn": -1,
+        "bodyTurn": 0,
+        "mountX": 0,
+        "mountY": 0,
+        "neckX": -5.143999699628093,
+        "neckY": 10.113489831715306,
+        "neckTilt": -0.31022345470846413
+      }
+    },
+    {
+      "name": "updated right up roll",
+      "input": {
+        "ParamAngleX": 65,
+        "ParamAngleY": 28,
+        "ParamAngleZ": 22
+      },
+      "projection": {
+        "head": 0,
+        "body": 1,
+        "headShift": 0,
+        "headTurn": 1,
+        "bodyTurn": 0,
+        "mountX": 0,
+        "mountY": 0,
+        "neckX": 19.37690423763154,
+        "neckY": -18.43052893934183,
+        "neckTilt": -0.19182254674242602
+      }
+    },
+    {
+      "name": "updated independent swivel",
+      "input": {
+        "ParamAngleX": -45,
+        "ParamBodyAngleX": 8,
+        "ParamBodyAngleZ": 5,
+        "ParamShoulderLeft": 0.75,
+        "ParamShoulderRight": -0.4
+      },
+      "projection": {
+        "head": 0.4803928674009339,
+        "body": 0,
+        "headShift": 0,
+        "headTurn": -0.540883480742482,
+        "bodyTurn": 1,
+        "mountX": -40.415931913927984,
+        "mountY": 16.849743647922693,
+        "neckX": 14.22824640600902,
+        "neckY": 14.197769373154188,
+        "neckTilt": 0.015947960463936862
+      }
+    }
+  ],
+  "pageErrors": [],
+  "image": "turn-32-latest.png"
+}

@@ -1,0 +1,61 @@
+{
+  "source": "Official MediaPipe portrait image",
+  "camera_used": false,
+  "limitation": "Repeated still image measures throughput. It does not validate motion accuracy or physical latency.",
+  "results": [
+    {
+      "mode": "face_only",
+      "face": {
+        "n": 40,
+        "median_ms": 126.46,
+        "p95_ms": 215.85
+      },
+      "detected": 40,
+      "landmarks": 478,
+      "blendshapes": 52,
+      "shoulder": null
+    },
+    {
+      "mode": "face_and_shoulders",
+      "face": {
+        "n": 40,
+        "median_ms": 148.02,
+        "p95_ms": 423.84
+      },
+      "detected": 40,
+      "landmarks": 478,
+      "blendshapes": 52,
+      "shoulder": {
+        "n": 24,
+        "median_ms": 185.77,
+        "p95_ms": 450.11
+      }
+    }
+  ],
+  "flow": {
+    "method": "Translated fixed portrait, half-pixel image steps, reference reset every three inputs.",
+    "packets": 19,
+    "timing": {
+      "count": 19,
+      "window_samples": 18,
+      "last_age_ms": 168.7,
+      "gap_ms": {
+        "p50": 384.87,
+        "p95": 1288.0,
+        "p99": 1288.0
+      },
+      "inference_ms": {
+        "p50": 30.99,
+        "p95": 73.26,
+        "p99": 73.26
+      },
+      "result_age_ms": {
+        "p50": 34.29,
+        "p95": 118.28,
+        "p99": 118.28
+      }
+    },
+    "max_aperture_error": 0.00025098942142079417,
+    "max_blink_error": 0.0020748376846313477
+  }
+}
