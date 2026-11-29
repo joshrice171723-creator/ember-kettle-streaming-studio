@@ -13,6 +13,7 @@ It does not scale head, eye, or mouth parameters.
 
 The user's previous tracking settings are saved locally in
 `%LOCALAPPDATA%/WoW Broadcast/Live2D/tracking-before-temporary-limit.json`.
+To restore them, import the local `tracking-restore-import.json` file in the studio.
 The new body movement control defaults to 100% for existing installations.
 It can be adjusted in the Tracking section of the studio.
 
