@@ -77,3 +77,10 @@ Preserve chair-swivel tracking when correcting the offset.
 The user reported that the dense test felt worse.
 The test changes profile mesh density; it does not intentionally change tracking parameters.
 Compare the standard and dense modes under the same live conditions before assigning a cause.
+
+The user then held a forward-facing pose for a tracking-center reset.
+Before the reset, a live sample showed shoulder detection active and body X at -10.00.
+After the reset, a live sample showed shoulder detection active and body X at -0.13.
+The user reported that the body looked better after the reset.
+This supports a calibration offset, but it does not establish why the offset occurred.
+It does not prove shoulder tracking will stay stable during a stream.
