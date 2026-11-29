@@ -189,6 +189,10 @@ async function main() {
     { id: "baseline", cap: .26, falloff: [-30, 108], width: [76, 151] },
     { id: "feature-match", cap: .26, falloff: [-30, 108], width: [76, 151], featureMatch: true },
   ];
+  const wipeVariants = [
+    { id: "baseline", cap: .26, falloff: [-30, 108], width: [76, 151] },
+    { id: "wipe-line", cap: .26, falloff: [-30, 108], width: [76, 151], wipeLine: true },
+  ];
   let variants = process.env.EMBER_SEAM_GROUP === "face" ? faceVariants :
     process.env.EMBER_SEAM_GROUP === "landmarks" ? neckVariants.slice(0, 1) :
     process.env.EMBER_SEAM_GROUP === "adjusted" ? adjustedVariants :
@@ -198,6 +202,7 @@ async function main() {
     process.env.EMBER_SEAM_GROUP === "shoulder" ? shoulderVariants :
     process.env.EMBER_SEAM_GROUP === "guard" ? guardVariants :
     process.env.EMBER_SEAM_GROUP === "match" ? matchVariants :
+    process.env.EMBER_SEAM_GROUP === "wipe" ? wipeVariants :
     process.env.EMBER_SEAM_GROUP === "underpaint" ? underpaintVariants : neckVariants;
   if (process.env.EMBER_SEAM_ONLY) {
     variants = variants.filter(variant => variant.id === process.env.EMBER_SEAM_ONLY);
@@ -394,6 +399,18 @@ async function main() {
           "float coherent = mix(1.0, fade, nextView); " +
           "gl_FragColor = texture2D(uSampler, vTextureCoord) * mix(wipe, coherent, face * headSurface);",
         );
+        shader = shader.replace("nextView: 0,", "nextView: 0, headSurface: head ? 1 : 0,");
+        files.set("/turn-surface.mjs", { ...shaderFile, body: Buffer.from(shader) });
+      }
+      if (variant.wipeLine) {
+        const shaderFile = base.get("/turn-surface.mjs");
+        let shader = shaderFile.body.toString("utf8");
+        const marker = "gl_FragColor = texture2D(uSampler, vTextureCoord) * mix(keep, reveal, nextView);";
+        assert.ok(shader.includes(marker), "The turn wipe shader changed.");
+        shader = shader.replace("uniform float nextView;", "uniform float nextView;\\nuniform float headSurface;");
+        shader = shader.replace(marker, marker +
+          " float mark = (1.0 - smoothstep(1.0, 4.0, abs(x - edge))) * headSurface;" +
+          " gl_FragColor.rgb = mix(gl_FragColor.rgb, vec3(gl_FragColor.a, 0.0, 0.0), mark);");
         shader = shader.replace("nextView: 0,", "nextView: 0, headSurface: head ? 1 : 0,");
         files.set("/turn-surface.mjs", { ...shaderFile, body: Buffer.from(shader) });
       }

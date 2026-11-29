@@ -1,0 +1,2952 @@
+{
+  "scope": "Synthetic front Cubism meshes in held poses. All mesh triangles are counted.",
+  "limitations": [
+    "Transparent or masked triangles are included, so inversion counts are not a visible-quality score.",
+    "The lip and chin are nearest mesh points, not manually labelled anatomy.",
+    "The source video does not contain the user's face or measured model parameters."
+  ],
+  "samples": {
+    "lip": [
+      -0.01583382859826088,
+      0.13205161690711975
+    ],
+    "chin": [
+      0.003707024734467268,
+      0.09464894980192184
+    ],
+    "restLength": 0.04219957885516686
+  },
+  "rows": [
+    {
+      "name": "head-front-rest-roll-minus22",
+      "input": {
+        "ParamAngleY": 0,
+        "ParamAngleZ": -22
+      },
+      "renderedPose": {
+        "ParamAngleX": 0,
+        "ParamAngleY": 0,
+        "ParamAngleZ": -22,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "frontHeadOpacity": 1,
+      "frontBodyOpacity": 1,
+      "lowerFaceLengthRatio": 1.0000000139283938,
+      "invertedTriangles": 0,
+      "parts": [
+        {
+          "name": "Fringe_R",
+          "tested": 53,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9992148734916381
+        },
+        {
+          "name": "Fringe_L",
+          "tested": 57,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9967824699941534
+        },
+        {
+          "name": "Crown_and_Hairline",
+          "tested": 126,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999955274656448
+        },
+        {
+          "name": "Eyebrow_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999941929774184
+        },
+        {
+          "name": "Eyebrow_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999896557353919
+        },
+        {
+          "name": "Upper_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999983245990236
+        },
+        {
+          "name": "Lower_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999984502045657
+        },
+        {
+          "name": "Highlight_R",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999938953645138
+        },
+        {
+          "name": "Pupil_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999920018677935
+        },
+        {
+          "name": "Iris_R",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999989174415641
+        },
+        {
+          "name": "Sclera_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999966896151357
+        },
+        {
+          "name": "Upper_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999973521186716
+        },
+        {
+          "name": "Lower_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999957360985908
+        },
+        {
+          "name": "Highlight_L",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.99999810889054
+        },
+        {
+          "name": "Pupil_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999913862448686
+        },
+        {
+          "name": "Iris_L",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999992047213417
+        },
+        {
+          "name": "Sclera_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999944028350675
+        },
+        {
+          "name": "Neutral_Lips",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 1.119999430611612
+        },
+        {
+          "name": "Open_Lips_and_Liner",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.1200002026757792
+        },
+        {
+          "name": "Upper_Teeth",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.1199931797023572
+        },
+        {
+          "name": "Tongue",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.11999758341584
+        },
+        {
+          "name": "Mouth_Interior",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.1200014224880044
+        },
+        {
+          "name": "Face_Skin_and_Beard",
+          "tested": 82,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999987201400063
+        },
+        {
+          "name": "Ear_Skin_R",
+          "tested": 22,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999977737303931
+        },
+        {
+          "name": "Ear_Skin_L",
+          "tested": 19,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999986209727835
+        },
+        {
+          "name": "Ponytail",
+          "tested": 37,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9985821169103175
+        },
+        {
+          "name": "Back_Hair_Cap",
+          "tested": 181,
+          "inverted": 0,
+          "minimumAreaRatio": 0.999966527832158
+        }
+      ]
+    },
+    {
+      "name": "head-front-rest",
+      "input": {
+        "ParamAngleY": 0,
+        "ParamAngleZ": 0
+      },
+      "renderedPose": {
+        "ParamAngleX": 0,
+        "ParamAngleY": 0,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "frontHeadOpacity": 1,
+      "frontBodyOpacity": 1,
+      "lowerFaceLengthRatio": 1,
+      "invertedTriangles": 0,
+      "parts": [
+        {
+          "name": "Fringe_R",
+          "tested": 53,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9975833542138721
+        },
+        {
+          "name": "Fringe_L",
+          "tested": 57,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9934067530309482
+        },
+        {
+          "name": "Crown_and_Hairline",
+          "tested": 126,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999989887044712
+        },
+        {
+          "name": "Eyebrow_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 1
+        },
+        {
+          "name": "Eyebrow_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 1
+        },
+        {
+          "name": "Upper_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 1
+        },
+        {
+          "name": "Lower_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 1
+        },
+        {
+          "name": "Highlight_R",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 1
+        },
+        {
+          "name": "Pupil_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 1
+        },
+        {
+          "name": "Iris_R",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 1
+        },
+        {
+          "name": "Sclera_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 1
+        },
+        {
+          "name": "Upper_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 1
+        },
+        {
+          "name": "Lower_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 1
+        },
+        {
+          "name": "Highlight_L",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 1
+        },
+        {
+          "name": "Pupil_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 1
+        },
+        {
+          "name": "Iris_L",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 1
+        },
+        {
+          "name": "Sclera_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 1
+        },
+        {
+          "name": "Neutral_Lips",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 1.1199992856293595
+        },
+        {
+          "name": "Open_Lips_and_Liner",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.119998729836149
+        },
+        {
+          "name": "Upper_Teeth",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.1200042208561956
+        },
+        {
+          "name": "Tongue",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.1200043729561184
+        },
+        {
+          "name": "Mouth_Interior",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.1199992846007327
+        },
+        {
+          "name": "Face_Skin_and_Beard",
+          "tested": 82,
+          "inverted": 0,
+          "minimumAreaRatio": 1
+        },
+        {
+          "name": "Ear_Skin_R",
+          "tested": 22,
+          "inverted": 0,
+          "minimumAreaRatio": 1
+        },
+        {
+          "name": "Ear_Skin_L",
+          "tested": 19,
+          "inverted": 0,
+          "minimumAreaRatio": 1
+        },
+        {
+          "name": "Ponytail",
+          "tested": 37,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9961260200603511
+        },
+        {
+          "name": "Back_Hair_Cap",
+          "tested": 181,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999801340825438
+        }
+      ]
+    },
+    {
+      "name": "head-front-rest-roll-plus22",
+      "input": {
+        "ParamAngleY": 0,
+        "ParamAngleZ": 22
+      },
+      "renderedPose": {
+        "ParamAngleX": 0,
+        "ParamAngleY": 0,
+        "ParamAngleZ": 22,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "frontHeadOpacity": 1,
+      "frontBodyOpacity": 1,
+      "lowerFaceLengthRatio": 1.0000003212397843,
+      "invertedTriangles": 0,
+      "parts": [
+        {
+          "name": "Fringe_R",
+          "tested": 53,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9948298436596373
+        },
+        {
+          "name": "Fringe_L",
+          "tested": 57,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9935614550502145
+        },
+        {
+          "name": "Crown_and_Hairline",
+          "tested": 126,
+          "inverted": 0,
+          "minimumAreaRatio": 0.99999541483774
+        },
+        {
+          "name": "Eyebrow_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999915701881242
+        },
+        {
+          "name": "Eyebrow_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999925811821215
+        },
+        {
+          "name": "Upper_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999980094489939
+        },
+        {
+          "name": "Lower_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999972343299862
+        },
+        {
+          "name": "Highlight_R",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999978975603039
+        },
+        {
+          "name": "Pupil_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999942572923592
+        },
+        {
+          "name": "Iris_R",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 1.00000002597475
+        },
+        {
+          "name": "Sclera_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999959320949449
+        },
+        {
+          "name": "Upper_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999969986284611
+        },
+        {
+          "name": "Lower_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999961821013468
+        },
+        {
+          "name": "Highlight_L",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999943599016763
+        },
+        {
+          "name": "Pupil_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999953711781248
+        },
+        {
+          "name": "Iris_L",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999994406061885
+        },
+        {
+          "name": "Sclera_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999933946127619
+        },
+        {
+          "name": "Neutral_Lips",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 1.1199990847740626
+        },
+        {
+          "name": "Open_Lips_and_Liner",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.119997825903228
+        },
+        {
+          "name": "Upper_Teeth",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.1199807218876656
+        },
+        {
+          "name": "Tongue",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.1200032930119892
+        },
+        {
+          "name": "Mouth_Interior",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.1199952179321364
+        },
+        {
+          "name": "Face_Skin_and_Beard",
+          "tested": 82,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999977731528984
+        },
+        {
+          "name": "Ear_Skin_R",
+          "tested": 22,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999971251737678
+        },
+        {
+          "name": "Ear_Skin_L",
+          "tested": 19,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999983504989919
+        },
+        {
+          "name": "Ponytail",
+          "tested": 37,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9930817546815901
+        },
+        {
+          "name": "Back_Hair_Cap",
+          "tested": 181,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9999932024871325
+        }
+      ]
+    },
+    {
+      "name": "head-front-up15-roll-minus22",
+      "input": {
+        "ParamAngleY": 15,
+        "ParamAngleZ": -22
+      },
+      "renderedPose": {
+        "ParamAngleX": 0,
+        "ParamAngleY": 15,
+        "ParamAngleZ": -22,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "frontHeadOpacity": 1,
+      "frontBodyOpacity": 1,
+      "lowerFaceLengthRatio": 1.049167513766003,
+      "invertedTriangles": 0,
+      "parts": [
+        {
+          "name": "Fringe_R",
+          "tested": 53,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8024469170663052
+        },
+        {
+          "name": "Fringe_L",
+          "tested": 57,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7370979383886476
+        },
+        {
+          "name": "Crown_and_Hairline",
+          "tested": 126,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7276716095112553
+        },
+        {
+          "name": "Eyebrow_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8357747981252502
+        },
+        {
+          "name": "Eyebrow_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7750879649774948
+        },
+        {
+          "name": "Upper_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8408575563976498
+        },
+        {
+          "name": "Lower_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8573292145350322
+        },
+        {
+          "name": "Highlight_R",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.89111475145228
+        },
+        {
+          "name": "Pupil_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8880678932017744
+        },
+        {
+          "name": "Iris_R",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8880357055259522
+        },
+        {
+          "name": "Sclera_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8469736580777754
+        },
+        {
+          "name": "Upper_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8088505993758853
+        },
+        {
+          "name": "Lower_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8119237386679629
+        },
+        {
+          "name": "Highlight_L",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8724215238837709
+        },
+        {
+          "name": "Pupil_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8737369675937321
+        },
+        {
+          "name": "Iris_L",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8710543131951035
+        },
+        {
+          "name": "Sclera_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8094861885500615
+        },
+        {
+          "name": "Neutral_Lips",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 1.087580744131542
+        },
+        {
+          "name": "Open_Lips_and_Liner",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.1264660266584152
+        },
+        {
+          "name": "Upper_Teeth",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.111077798366024
+        },
+        {
+          "name": "Tongue",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.116770563577609
+        },
+        {
+          "name": "Mouth_Interior",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.1215588549943876
+        },
+        {
+          "name": "Face_Skin_and_Beard",
+          "tested": 82,
+          "inverted": 0,
+          "minimumAreaRatio": 0.6926256883868369
+        },
+        {
+          "name": "Ear_Skin_R",
+          "tested": 22,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9417993004375861
+        },
+        {
+          "name": "Ear_Skin_L",
+          "tested": 19,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9404787489500271
+        },
+        {
+          "name": "Ponytail",
+          "tested": 37,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9659244231376187
+        },
+        {
+          "name": "Back_Hair_Cap",
+          "tested": 181,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9659031656725588
+        }
+      ]
+    },
+    {
+      "name": "head-front-up15",
+      "input": {
+        "ParamAngleY": 15,
+        "ParamAngleZ": 0
+      },
+      "renderedPose": {
+        "ParamAngleX": 0,
+        "ParamAngleY": 15,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "frontHeadOpacity": 1,
+      "frontBodyOpacity": 1,
+      "lowerFaceLengthRatio": 1.0497149174995857,
+      "invertedTriangles": 0,
+      "parts": [
+        {
+          "name": "Fringe_R",
+          "tested": 53,
+          "inverted": 0,
+          "minimumAreaRatio": 0.779183710021122
+        },
+        {
+          "name": "Fringe_L",
+          "tested": 57,
+          "inverted": 0,
+          "minimumAreaRatio": 0.754665626773152
+        },
+        {
+          "name": "Crown_and_Hairline",
+          "tested": 126,
+          "inverted": 0,
+          "minimumAreaRatio": 0.714621335316262
+        },
+        {
+          "name": "Eyebrow_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8042037054141169
+        },
+        {
+          "name": "Eyebrow_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8005080518433343
+        },
+        {
+          "name": "Upper_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.82921713905298
+        },
+        {
+          "name": "Lower_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8344537400825355
+        },
+        {
+          "name": "Highlight_R",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.884103297932271
+        },
+        {
+          "name": "Pupil_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8807975961209018
+        },
+        {
+          "name": "Iris_R",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.877889238253538
+        },
+        {
+          "name": "Sclera_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.822185547621808
+        },
+        {
+          "name": "Upper_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8316322954051815
+        },
+        {
+          "name": "Lower_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8331944358393836
+        },
+        {
+          "name": "Highlight_L",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8787959880785375
+        },
+        {
+          "name": "Pupil_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8800732386041565
+        },
+        {
+          "name": "Iris_L",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8772826336304405
+        },
+        {
+          "name": "Sclera_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.830569337785883
+        },
+        {
+          "name": "Neutral_Lips",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0912190624957625
+        },
+        {
+          "name": "Open_Lips_and_Liner",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.1272024981979312
+        },
+        {
+          "name": "Upper_Teeth",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.111920638095665
+        },
+        {
+          "name": "Tongue",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.1176948814029515
+        },
+        {
+          "name": "Mouth_Interior",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.122440998024835
+        },
+        {
+          "name": "Face_Skin_and_Beard",
+          "tested": 82,
+          "inverted": 0,
+          "minimumAreaRatio": 0.6994415167584341
+        },
+        {
+          "name": "Ear_Skin_R",
+          "tested": 22,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9418009009891085
+        },
+        {
+          "name": "Ear_Skin_L",
+          "tested": 19,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9404757344663098
+        },
+        {
+          "name": "Ponytail",
+          "tested": 37,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9659256688336121
+        },
+        {
+          "name": "Back_Hair_Cap",
+          "tested": 181,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9659236048259251
+        }
+      ]
+    },
+    {
+      "name": "head-front-up15-roll-plus22",
+      "input": {
+        "ParamAngleY": 15,
+        "ParamAngleZ": 22
+      },
+      "renderedPose": {
+        "ParamAngleX": 0,
+        "ParamAngleY": 15,
+        "ParamAngleZ": 22,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "frontHeadOpacity": 1,
+      "frontBodyOpacity": 1,
+      "lowerFaceLengthRatio": 1.0498446405225916,
+      "invertedTriangles": 0,
+      "parts": [
+        {
+          "name": "Fringe_R",
+          "tested": 53,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7610173972351395
+        },
+        {
+          "name": "Fringe_L",
+          "tested": 57,
+          "inverted": 0,
+          "minimumAreaRatio": 0.762946670656071
+        },
+        {
+          "name": "Crown_and_Hairline",
+          "tested": 126,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7328841088819136
+        },
+        {
+          "name": "Eyebrow_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7761238854901439
+        },
+        {
+          "name": "Eyebrow_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8294051439791045
+        },
+        {
+          "name": "Upper_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8090819439973574
+        },
+        {
+          "name": "Lower_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8146169263938866
+        },
+        {
+          "name": "Highlight_R",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8790177723411882
+        },
+        {
+          "name": "Pupil_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8743225990007295
+        },
+        {
+          "name": "Iris_R",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8698126860488812
+        },
+        {
+          "name": "Sclera_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8005822480440905
+        },
+        {
+          "name": "Upper_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.843317055397375
+        },
+        {
+          "name": "Lower_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8575095465312881
+        },
+        {
+          "name": "Highlight_L",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8872316899967058
+        },
+        {
+          "name": "Pupil_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8872224194030511
+        },
+        {
+          "name": "Iris_L",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8855944543238765
+        },
+        {
+          "name": "Sclera_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8546331170135717
+        },
+        {
+          "name": "Neutral_Lips",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 1.09130981470564
+        },
+        {
+          "name": "Open_Lips_and_Liner",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.1270833461413172
+        },
+        {
+          "name": "Upper_Teeth",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.1121551370102183
+        },
+        {
+          "name": "Tongue",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.1179907433896827
+        },
+        {
+          "name": "Mouth_Interior",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.1225605858132373
+        },
+        {
+          "name": "Face_Skin_and_Beard",
+          "tested": 82,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7053281425012318
+        },
+        {
+          "name": "Ear_Skin_R",
+          "tested": 22,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9417987259821242
+        },
+        {
+          "name": "Ear_Skin_L",
+          "tested": 19,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9404780586532372
+        },
+        {
+          "name": "Ponytail",
+          "tested": 37,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9659252161415641
+        },
+        {
+          "name": "Back_Hair_Cap",
+          "tested": 181,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9659113854103619
+        }
+      ]
+    },
+    {
+      "name": "head-front-up28-roll-minus22",
+      "input": {
+        "ParamAngleY": 28,
+        "ParamAngleZ": -22
+      },
+      "renderedPose": {
+        "ParamAngleX": 0,
+        "ParamAngleY": 23.83916376490899,
+        "ParamAngleZ": -22,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "frontHeadOpacity": 1,
+      "frontBodyOpacity": 1,
+      "lowerFaceLengthRatio": 1.0550988520266356,
+      "invertedTriangles": 0,
+      "parts": [
+        {
+          "name": "Fringe_R",
+          "tested": 53,
+          "inverted": 0,
+          "minimumAreaRatio": 0.6587354183443568
+        },
+        {
+          "name": "Fringe_L",
+          "tested": 57,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5574070690764702
+        },
+        {
+          "name": "Crown_and_Hairline",
+          "tested": 126,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5415712931556204
+        },
+        {
+          "name": "Eyebrow_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7090160648980514
+        },
+        {
+          "name": "Eyebrow_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.6141089557805299
+        },
+        {
+          "name": "Upper_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7190679683328598
+        },
+        {
+          "name": "Lower_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7417117116061758
+        },
+        {
+          "name": "Highlight_R",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7959943080714759
+        },
+        {
+          "name": "Pupil_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7912249768636854
+        },
+        {
+          "name": "Iris_R",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7911093383426476
+        },
+        {
+          "name": "Sclera_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7257805807360895
+        },
+        {
+          "name": "Upper_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.6653082853198597
+        },
+        {
+          "name": "Lower_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.6695266233850391
+        },
+        {
+          "name": "Highlight_L",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7668872955542628
+        },
+        {
+          "name": "Pupil_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7689454404271646
+        },
+        {
+          "name": "Iris_L",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7647557137670269
+        },
+        {
+          "name": "Sclera_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.6667093376514563
+        },
+        {
+          "name": "Neutral_Lips",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 1.032934737354194
+        },
+        {
+          "name": "Open_Lips_and_Liner",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0937356016354838
+        },
+        {
+          "name": "Upper_Teeth",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.070040939767534
+        },
+        {
+          "name": "Tongue",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.078634111924891
+        },
+        {
+          "name": "Mouth_Interior",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0861377476254592
+        },
+        {
+          "name": "Face_Skin_and_Beard",
+          "tested": 82,
+          "inverted": 0,
+          "minimumAreaRatio": 0.493644524627586
+        },
+        {
+          "name": "Ear_Skin_R",
+          "tested": 22,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8784108538127385
+        },
+        {
+          "name": "Ear_Skin_L",
+          "tested": 19,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8764286969912585
+        },
+        {
+          "name": "Ponytail",
+          "tested": 37,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9146822981328651
+        },
+        {
+          "name": "Back_Hair_Cap",
+          "tested": 181,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9146485441624398
+        }
+      ]
+    },
+    {
+      "name": "head-front-up28",
+      "input": {
+        "ParamAngleY": 28,
+        "ParamAngleZ": 0
+      },
+      "renderedPose": {
+        "ParamAngleX": 0,
+        "ParamAngleY": 23.83916376490899,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "frontHeadOpacity": 1,
+      "frontBodyOpacity": 1,
+      "lowerFaceLengthRatio": 1.0514365618456452,
+      "invertedTriangles": 0,
+      "parts": [
+        {
+          "name": "Fringe_R",
+          "tested": 53,
+          "inverted": 0,
+          "minimumAreaRatio": 0.6230648284300925
+        },
+        {
+          "name": "Fringe_L",
+          "tested": 57,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5846776310990555
+        },
+        {
+          "name": "Crown_and_Hairline",
+          "tested": 126,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5216013864129239
+        },
+        {
+          "name": "Eyebrow_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.6594263763985352
+        },
+        {
+          "name": "Eyebrow_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.6540466712811791
+        },
+        {
+          "name": "Upper_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.6986016046729223
+        },
+        {
+          "name": "Lower_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7055577024842542
+        },
+        {
+          "name": "Highlight_R",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7850824163054769
+        },
+        {
+          "name": "Pupil_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.779890196100787
+        },
+        {
+          "name": "Iris_R",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7752950677197784
+        },
+        {
+          "name": "Sclera_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.6867258076473691
+        },
+        {
+          "name": "Upper_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7036614852018558
+        },
+        {
+          "name": "Lower_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7031103181366292
+        },
+        {
+          "name": "Highlight_L",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7767765659839432
+        },
+        {
+          "name": "Pupil_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7787635690437981
+        },
+        {
+          "name": "Iris_L",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7744396667863158
+        },
+        {
+          "name": "Sclera_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.6998818852029711
+        },
+        {
+          "name": "Neutral_Lips",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0392296146336246
+        },
+        {
+          "name": "Open_Lips_and_Liner",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0948894818606623
+        },
+        {
+          "name": "Upper_Teeth",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.07137795606005
+        },
+        {
+          "name": "Tongue",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0800736936721456
+        },
+        {
+          "name": "Mouth_Interior",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.087516955843484
+        },
+        {
+          "name": "Face_Skin_and_Beard",
+          "tested": 82,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5043753246938605
+        },
+        {
+          "name": "Ear_Skin_R",
+          "tested": 22,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8784111013397077
+        },
+        {
+          "name": "Ear_Skin_L",
+          "tested": 19,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8764277082815747
+        },
+        {
+          "name": "Ponytail",
+          "tested": 37,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9146833031318236
+        },
+        {
+          "name": "Back_Hair_Cap",
+          "tested": 181,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9146820465937358
+        }
+      ]
+    },
+    {
+      "name": "head-front-up28-roll-plus22",
+      "input": {
+        "ParamAngleY": 28,
+        "ParamAngleZ": 22
+      },
+      "renderedPose": {
+        "ParamAngleX": 0,
+        "ParamAngleY": 23.83916376490899,
+        "ParamAngleZ": 22,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "frontHeadOpacity": 1,
+      "frontBodyOpacity": 1,
+      "lowerFaceLengthRatio": 1.0480431384119075,
+      "invertedTriangles": 0,
+      "parts": [
+        {
+          "name": "Fringe_R",
+          "tested": 53,
+          "inverted": 0,
+          "minimumAreaRatio": 0.595413283719364
+        },
+        {
+          "name": "Fringe_L",
+          "tested": 57,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5969367209567161
+        },
+        {
+          "name": "Crown_and_Hairline",
+          "tested": 126,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5497240400573215
+        },
+        {
+          "name": "Eyebrow_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.615355042088163
+        },
+        {
+          "name": "Eyebrow_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.6994944976955456
+        },
+        {
+          "name": "Upper_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.666906502348445
+        },
+        {
+          "name": "Lower_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.6742389589673832
+        },
+        {
+          "name": "Highlight_R",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7772237107640709
+        },
+        {
+          "name": "Pupil_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7698507635123687
+        },
+        {
+          "name": "Iris_R",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7627653066065474
+        },
+        {
+          "name": "Sclera_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.652739898692749
+        },
+        {
+          "name": "Upper_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.72295447440256
+        },
+        {
+          "name": "Lower_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.741548245671028
+        },
+        {
+          "name": "Highlight_L",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7899067153415009
+        },
+        {
+          "name": "Pupil_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7899207128581646
+        },
+        {
+          "name": "Iris_L",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7873813242936172
+        },
+        {
+          "name": "Sclera_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7377674841623881
+        },
+        {
+          "name": "Neutral_Lips",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 1.039373170733268
+        },
+        {
+          "name": "Open_Lips_and_Liner",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0947155944570328
+        },
+        {
+          "name": "Upper_Teeth",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.071695221145763
+        },
+        {
+          "name": "Tongue",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0805243913472984
+        },
+        {
+          "name": "Mouth_Interior",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.087710048178353
+        },
+        {
+          "name": "Face_Skin_and_Beard",
+          "tested": 82,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5120458288293765
+        },
+        {
+          "name": "Ear_Skin_R",
+          "tested": 22,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8784105208504367
+        },
+        {
+          "name": "Ear_Skin_L",
+          "tested": 19,
+          "inverted": 0,
+          "minimumAreaRatio": 0.876428824010017
+        },
+        {
+          "name": "Ponytail",
+          "tested": 37,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9146829126647017
+        },
+        {
+          "name": "Back_Hair_Cap",
+          "tested": 181,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9146642060349404
+        }
+      ]
+    },
+    {
+      "name": "head-left20-up28-roll-minus22",
+      "input": {
+        "ParamAngleX": -20,
+        "ParamAngleY": 28,
+        "ParamAngleZ": -22
+      },
+      "renderedPose": {
+        "ParamAngleX": -19.861040515053723,
+        "ParamAngleY": 23.83916376490899,
+        "ParamAngleZ": -22,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "frontHeadOpacity": 1,
+      "frontBodyOpacity": 1,
+      "lowerFaceLengthRatio": 1.0315978987657242,
+      "invertedTriangles": 0,
+      "parts": [
+        {
+          "name": "Fringe_R",
+          "tested": 53,
+          "inverted": 0,
+          "minimumAreaRatio": 0.4823163605605378
+        },
+        {
+          "name": "Fringe_L",
+          "tested": 57,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5412392329172012
+        },
+        {
+          "name": "Crown_and_Hairline",
+          "tested": 126,
+          "inverted": 0,
+          "minimumAreaRatio": 0.48565888858609296
+        },
+        {
+          "name": "Eyebrow_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.49239918266584715
+        },
+        {
+          "name": "Eyebrow_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7925795860407212
+        },
+        {
+          "name": "Upper_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5678094417161843
+        },
+        {
+          "name": "Lower_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5819678277490647
+        },
+        {
+          "name": "Highlight_R",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.787819011545512
+        },
+        {
+          "name": "Pupil_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7768881926073671
+        },
+        {
+          "name": "Iris_R",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7699057467174177
+        },
+        {
+          "name": "Sclera_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5589967272723644
+        },
+        {
+          "name": "Upper_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7980022720872872
+        },
+        {
+          "name": "Lower_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8418190846682012
+        },
+        {
+          "name": "Highlight_L",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8312966391933315
+        },
+        {
+          "name": "Pupil_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8287857924181056
+        },
+        {
+          "name": "Iris_L",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8276534823172873
+        },
+        {
+          "name": "Sclera_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8376709065245557
+        },
+        {
+          "name": "Neutral_Lips",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9005294936756192
+        },
+        {
+          "name": "Open_Lips_and_Liner",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0287895752785705
+        },
+        {
+          "name": "Upper_Teeth",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0126185969534993
+        },
+        {
+          "name": "Tongue",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0283197115973355
+        },
+        {
+          "name": "Mouth_Interior",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0269741826879915
+        },
+        {
+          "name": "Face_Skin_and_Beard",
+          "tested": 82,
+          "inverted": 0,
+          "minimumAreaRatio": 0.33913039975290543
+        },
+        {
+          "name": "Ear_Skin_R",
+          "tested": 22,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7692539471372142
+        },
+        {
+          "name": "Ear_Skin_L",
+          "tested": 19,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9167542727759328
+        },
+        {
+          "name": "Ponytail",
+          "tested": 37,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8855218321784325
+        },
+        {
+          "name": "Back_Hair_Cap",
+          "tested": 181,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8763474707335758
+        }
+      ]
+    },
+    {
+      "name": "head-left20-up28",
+      "input": {
+        "ParamAngleX": -20,
+        "ParamAngleY": 28,
+        "ParamAngleZ": 0
+      },
+      "renderedPose": {
+        "ParamAngleX": -19.861040515053723,
+        "ParamAngleY": 23.83916376490899,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "frontHeadOpacity": 1,
+      "frontBodyOpacity": 1,
+      "lowerFaceLengthRatio": 1.031081025969592,
+      "invertedTriangles": 0,
+      "parts": [
+        {
+          "name": "Fringe_R",
+          "tested": 53,
+          "inverted": 0,
+          "minimumAreaRatio": 0.46016378984089734
+        },
+        {
+          "name": "Fringe_L",
+          "tested": 57,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5655725328047685
+        },
+        {
+          "name": "Crown_and_Hairline",
+          "tested": 126,
+          "inverted": 0,
+          "minimumAreaRatio": 0.4956717110123086
+        },
+        {
+          "name": "Eyebrow_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.4523826750596428
+        },
+        {
+          "name": "Eyebrow_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7994566259693838
+        },
+        {
+          "name": "Upper_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5391089952871482
+        },
+        {
+          "name": "Lower_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5541785396981639
+        },
+        {
+          "name": "Highlight_R",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7794919512495534
+        },
+        {
+          "name": "Pupil_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.766490194604398
+        },
+        {
+          "name": "Iris_R",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7572035617233338
+        },
+        {
+          "name": "Sclera_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5286033845180844
+        },
+        {
+          "name": "Upper_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8044263493868983
+        },
+        {
+          "name": "Lower_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8639098459801563
+        },
+        {
+          "name": "Highlight_L",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8457416449449603
+        },
+        {
+          "name": "Pupil_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8409381586010484
+        },
+        {
+          "name": "Iris_L",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8417684689358754
+        },
+        {
+          "name": "Sclera_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8473388537306583
+        },
+        {
+          "name": "Neutral_Lips",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8859405023197975
+        },
+        {
+          "name": "Open_Lips_and_Liner",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.024189856655489
+        },
+        {
+          "name": "Upper_Teeth",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0090046873444443
+        },
+        {
+          "name": "Tongue",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.025202836543792
+        },
+        {
+          "name": "Mouth_Interior",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0230748843125135
+        },
+        {
+          "name": "Face_Skin_and_Beard",
+          "tested": 82,
+          "inverted": 0,
+          "minimumAreaRatio": 0.3115784698293898
+        },
+        {
+          "name": "Ear_Skin_R",
+          "tested": 22,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7690869268893415
+        },
+        {
+          "name": "Ear_Skin_L",
+          "tested": 19,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9162374398972088
+        },
+        {
+          "name": "Ponytail",
+          "tested": 37,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8842306197080364
+        },
+        {
+          "name": "Back_Hair_Cap",
+          "tested": 181,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8764140543934889
+        }
+      ]
+    },
+    {
+      "name": "head-left20-up28-roll-plus22",
+      "input": {
+        "ParamAngleX": -20,
+        "ParamAngleY": 28,
+        "ParamAngleZ": 22
+      },
+      "renderedPose": {
+        "ParamAngleX": -19.861040515053723,
+        "ParamAngleY": 23.83916376490899,
+        "ParamAngleZ": 22,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "frontHeadOpacity": 1,
+      "frontBodyOpacity": 1,
+      "lowerFaceLengthRatio": 1.0331977535887498,
+      "invertedTriangles": 0,
+      "parts": [
+        {
+          "name": "Fringe_R",
+          "tested": 53,
+          "inverted": 0,
+          "minimumAreaRatio": 0.4487008898761625
+        },
+        {
+          "name": "Fringe_L",
+          "tested": 57,
+          "inverted": 0,
+          "minimumAreaRatio": 0.6089076988704006
+        },
+        {
+          "name": "Crown_and_Hairline",
+          "tested": 126,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5056014643333598
+        },
+        {
+          "name": "Eyebrow_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.4199912464141448
+        },
+        {
+          "name": "Eyebrow_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8078983863259412
+        },
+        {
+          "name": "Upper_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5158206728489486
+        },
+        {
+          "name": "Lower_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5323082202100168
+        },
+        {
+          "name": "Highlight_R",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7712889317789979
+        },
+        {
+          "name": "Pupil_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7589657965473765
+        },
+        {
+          "name": "Iris_R",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7475879529252488
+        },
+        {
+          "name": "Sclera_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5044991739626014
+        },
+        {
+          "name": "Upper_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8114153464265882
+        },
+        {
+          "name": "Lower_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8666858547673606
+        },
+        {
+          "name": "Highlight_L",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8589163744514214
+        },
+        {
+          "name": "Pupil_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.854134523033072
+        },
+        {
+          "name": "Iris_L",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8516564699356609
+        },
+        {
+          "name": "Sclera_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.854915758763835
+        },
+        {
+          "name": "Neutral_Lips",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8716975385185485
+        },
+        {
+          "name": "Open_Lips_and_Liner",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0183505764023397
+        },
+        {
+          "name": "Upper_Teeth",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0045050979797288
+        },
+        {
+          "name": "Tongue",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0211522336337215
+        },
+        {
+          "name": "Mouth_Interior",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.018064891546086
+        },
+        {
+          "name": "Face_Skin_and_Beard",
+          "tested": 82,
+          "inverted": 0,
+          "minimumAreaRatio": 0.2935102900711442
+        },
+        {
+          "name": "Ear_Skin_R",
+          "tested": 22,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7690235166831404
+        },
+        {
+          "name": "Ear_Skin_L",
+          "tested": 19,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9156351454694676
+        },
+        {
+          "name": "Ponytail",
+          "tested": 37,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8829893757557512
+        },
+        {
+          "name": "Back_Hair_Cap",
+          "tested": 181,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8765167684461785
+        }
+      ]
+    },
+    {
+      "name": "head-right20-up28-roll-minus22",
+      "input": {
+        "ParamAngleX": 20,
+        "ParamAngleY": 28,
+        "ParamAngleZ": -22
+      },
+      "renderedPose": {
+        "ParamAngleX": 19.861040515053723,
+        "ParamAngleY": 23.83916376490899,
+        "ParamAngleZ": -22,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "frontHeadOpacity": 1,
+      "frontBodyOpacity": 1,
+      "lowerFaceLengthRatio": 1.059602303851369,
+      "invertedTriangles": 0,
+      "parts": [
+        {
+          "name": "Fringe_R",
+          "tested": 53,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7264488614519293
+        },
+        {
+          "name": "Fringe_L",
+          "tested": 57,
+          "inverted": 0,
+          "minimumAreaRatio": 0.4627917169312461
+        },
+        {
+          "name": "Crown_and_Hairline",
+          "tested": 126,
+          "inverted": 0,
+          "minimumAreaRatio": 0.4964636027052177
+        },
+        {
+          "name": "Eyebrow_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.804131165482958
+        },
+        {
+          "name": "Eyebrow_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.43214523853668685
+        },
+        {
+          "name": "Upper_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8171189152518478
+        },
+        {
+          "name": "Lower_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8604034734975385
+        },
+        {
+          "name": "Highlight_R",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8533419033298338
+        },
+        {
+          "name": "Pupil_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8555443915010437
+        },
+        {
+          "name": "Iris_R",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8421584952673037
+        },
+        {
+          "name": "Sclera_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8428912905208105
+        },
+        {
+          "name": "Upper_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.49731037183046495
+        },
+        {
+          "name": "Lower_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5165628229416506
+        },
+        {
+          "name": "Highlight_L",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7531542925793415
+        },
+        {
+          "name": "Pupil_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7590948299486109
+        },
+        {
+          "name": "Iris_L",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7427188660673576
+        },
+        {
+          "name": "Sclera_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.516514697913865
+        },
+        {
+          "name": "Neutral_Lips",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8455204192189746
+        },
+        {
+          "name": "Open_Lips_and_Liner",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.025801253943886
+        },
+        {
+          "name": "Upper_Teeth",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0002066582699585
+        },
+        {
+          "name": "Tongue",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.008607292301752
+        },
+        {
+          "name": "Mouth_Interior",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.017014464941375
+        },
+        {
+          "name": "Face_Skin_and_Beard",
+          "tested": 82,
+          "inverted": 0,
+          "minimumAreaRatio": 0.3019505796760485
+        },
+        {
+          "name": "Ear_Skin_R",
+          "tested": 22,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9130594019370539
+        },
+        {
+          "name": "Ear_Skin_L",
+          "tested": 19,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7618060212213433
+        },
+        {
+          "name": "Ponytail",
+          "tested": 37,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8762240396404828
+        },
+        {
+          "name": "Back_Hair_Cap",
+          "tested": 181,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8759270769341809
+        }
+      ]
+    },
+    {
+      "name": "head-right20-up28",
+      "input": {
+        "ParamAngleX": 20,
+        "ParamAngleY": 28,
+        "ParamAngleZ": 0
+      },
+      "renderedPose": {
+        "ParamAngleX": 19.861040515053723,
+        "ParamAngleY": 23.83916376490899,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "frontHeadOpacity": 1,
+      "frontBodyOpacity": 1,
+      "lowerFaceLengthRatio": 1.059817117245836,
+      "invertedTriangles": 0,
+      "parts": [
+        {
+          "name": "Fringe_R",
+          "tested": 53,
+          "inverted": 0,
+          "minimumAreaRatio": 0.6817964365919162
+        },
+        {
+          "name": "Fringe_L",
+          "tested": 57,
+          "inverted": 0,
+          "minimumAreaRatio": 0.45709759806265404
+        },
+        {
+          "name": "Crown_and_Hairline",
+          "tested": 126,
+          "inverted": 0,
+          "minimumAreaRatio": 0.48705142341109586
+        },
+        {
+          "name": "Eyebrow_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7974461749653192
+        },
+        {
+          "name": "Eyebrow_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.4605461491862565
+        },
+        {
+          "name": "Upper_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8119672841299626
+        },
+        {
+          "name": "Lower_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8581407378464597
+        },
+        {
+          "name": "Highlight_R",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8433934590118072
+        },
+        {
+          "name": "Pupil_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8423108449352975
+        },
+        {
+          "name": "Iris_R",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8334500632891442
+        },
+        {
+          "name": "Sclera_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8369825898998349
+        },
+        {
+          "name": "Upper_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5270118109259027
+        },
+        {
+          "name": "Lower_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5410618717970723
+        },
+        {
+          "name": "Highlight_L",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7619681497421618
+        },
+        {
+          "name": "Pupil_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7663716281343239
+        },
+        {
+          "name": "Iris_L",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7530484532199773
+        },
+        {
+          "name": "Sclera_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5411154634866666
+        },
+        {
+          "name": "Neutral_Lips",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8633559442391829
+        },
+        {
+          "name": "Open_Lips_and_Liner",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0329590253987806
+        },
+        {
+          "name": "Upper_Teeth",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0057590365004572
+        },
+        {
+          "name": "Tongue",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0142471400745172
+        },
+        {
+          "name": "Mouth_Interior",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0231857632558226
+        },
+        {
+          "name": "Face_Skin_and_Beard",
+          "tested": 82,
+          "inverted": 0,
+          "minimumAreaRatio": 0.3090455061786629
+        },
+        {
+          "name": "Ear_Skin_R",
+          "tested": 22,
+          "inverted": 0,
+          "minimumAreaRatio": 0.9127886360953846
+        },
+        {
+          "name": "Ear_Skin_L",
+          "tested": 19,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7617923926752104
+        },
+        {
+          "name": "Ponytail",
+          "tested": 37,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8766282331237967
+        },
+        {
+          "name": "Back_Hair_Cap",
+          "tested": 181,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8763375603644027
+        }
+      ]
+    },
+    {
+      "name": "head-right20-up28-roll-plus22",
+      "input": {
+        "ParamAngleX": 20,
+        "ParamAngleY": 28,
+        "ParamAngleZ": 22
+      },
+      "renderedPose": {
+        "ParamAngleX": 19.861040515053723,
+        "ParamAngleY": 23.83916376490899,
+        "ParamAngleZ": 22,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "frontHeadOpacity": 1,
+      "frontBodyOpacity": 1,
+      "lowerFaceLengthRatio": 1.0567065518685104,
+      "invertedTriangles": 0,
+      "parts": [
+        {
+          "name": "Fringe_R",
+          "tested": 53,
+          "inverted": 0,
+          "minimumAreaRatio": 0.6441666842595671
+        },
+        {
+          "name": "Fringe_L",
+          "tested": 57,
+          "inverted": 0,
+          "minimumAreaRatio": 0.4673625769088325
+        },
+        {
+          "name": "Crown_and_Hairline",
+          "tested": 126,
+          "inverted": 0,
+          "minimumAreaRatio": 0.4796580622043115
+        },
+        {
+          "name": "Eyebrow_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.789486955434497
+        },
+        {
+          "name": "Eyebrow_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.496260473406159
+        },
+        {
+          "name": "Upper_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7931696286409546
+        },
+        {
+          "name": "Lower_Lid_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8480392503205572
+        },
+        {
+          "name": "Highlight_R",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8344378418367668
+        },
+        {
+          "name": "Pupil_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8300774805813097
+        },
+        {
+          "name": "Iris_R",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8259648529295351
+        },
+        {
+          "name": "Sclera_R",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.832414817617028
+        },
+        {
+          "name": "Upper_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5628851835882184
+        },
+        {
+          "name": "Lower_Lid_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.571548485914046
+        },
+        {
+          "name": "Highlight_L",
+          "tested": 9,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7737673212697884
+        },
+        {
+          "name": "Pupil_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7765096336789725
+        },
+        {
+          "name": "Iris_L",
+          "tested": 6,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7665751182029629
+        },
+        {
+          "name": "Sclera_L",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.5715377411203058
+        },
+        {
+          "name": "Neutral_Lips",
+          "tested": 14,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8817523872346553
+        },
+        {
+          "name": "Open_Lips_and_Liner",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0388785645115783
+        },
+        {
+          "name": "Upper_Teeth",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.010586786804574
+        },
+        {
+          "name": "Tongue",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.0191246452140057
+        },
+        {
+          "name": "Mouth_Interior",
+          "tested": 2,
+          "inverted": 0,
+          "minimumAreaRatio": 1.028407999948856
+        },
+        {
+          "name": "Face_Skin_and_Beard",
+          "tested": 82,
+          "inverted": 0,
+          "minimumAreaRatio": 0.3257933177333834
+        },
+        {
+          "name": "Ear_Skin_R",
+          "tested": 22,
+          "inverted": 0,
+          "minimumAreaRatio": 0.912362617886678
+        },
+        {
+          "name": "Ear_Skin_L",
+          "tested": 19,
+          "inverted": 0,
+          "minimumAreaRatio": 0.7619188305819654
+        },
+        {
+          "name": "Ponytail",
+          "tested": 37,
+          "inverted": 0,
+          "minimumAreaRatio": 0.8772617859039967
+        },
+        {
+          "name": "Back_Hair_Cap",
+          "tested": 181,
+          "inverted": 0,
+          "minimumAreaRatio": 0.876984508227078
+        }
+      ]
+    }
+  ]
+}

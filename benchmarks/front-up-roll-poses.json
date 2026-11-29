@@ -1,0 +1,17 @@
+[
+  { "name": "head-front-rest-roll-minus22", "pose": { "ParamAngleY": 0, "ParamAngleZ": -22 } },
+  { "name": "head-front-rest", "pose": { "ParamAngleY": 0, "ParamAngleZ": 0 } },
+  { "name": "head-front-rest-roll-plus22", "pose": { "ParamAngleY": 0, "ParamAngleZ": 22 } },
+  { "name": "head-front-up15-roll-minus22", "pose": { "ParamAngleY": 15, "ParamAngleZ": -22 } },
+  { "name": "head-front-up15", "pose": { "ParamAngleY": 15, "ParamAngleZ": 0 } },
+  { "name": "head-front-up15-roll-plus22", "pose": { "ParamAngleY": 15, "ParamAngleZ": 22 } },
+  { "name": "head-front-up28-roll-minus22", "pose": { "ParamAngleY": 28, "ParamAngleZ": -22 } },
+  { "name": "head-front-up28", "pose": { "ParamAngleY": 28, "ParamAngleZ": 0 } },
+  { "name": "head-front-up28-roll-plus22", "pose": { "ParamAngleY": 28, "ParamAngleZ": 22 } },
+  { "name": "head-left20-up28-roll-minus22", "pose": { "ParamAngleX": -20, "ParamAngleY": 28, "ParamAngleZ": -22 } },
+  { "name": "head-left20-up28", "pose": { "ParamAngleX": -20, "ParamAngleY": 28, "ParamAngleZ": 0 } },
+  { "name": "head-left20-up28-roll-plus22", "pose": { "ParamAngleX": -20, "ParamAngleY": 28, "ParamAngleZ": 22 } },
+  { "name": "head-right20-up28-roll-minus22", "pose": { "ParamAngleX": 20, "ParamAngleY": 28, "ParamAngleZ": -22 } },
+  { "name": "head-right20-up28", "pose": { "ParamAngleX": 20, "ParamAngleY": 28, "ParamAngleZ": 0 } },
+  { "name": "head-right20-up28-roll-plus22", "pose": { "ParamAngleX": 20, "ParamAngleY": 28, "ParamAngleZ": 22 } }
+]
