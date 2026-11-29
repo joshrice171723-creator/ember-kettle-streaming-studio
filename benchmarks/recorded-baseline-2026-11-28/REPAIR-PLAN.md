@@ -21,10 +21,18 @@ The image-change screen flagged 130 transitions. A large change can also occur d
 The 23 long holds account for 2.809 seconds of screen time.
 The [gallery](index.html) shows three distinct original pictures per started second, including both partial seconds.
 The [frame table](grades.csv) and [transition table](transitions.csv) retain the frame numbers.
+An [independent verification](gallery-and-pose-verification.md) checked every sampled pixel against the original videos.
 
 ## Defects and likely causes
 
 Frame numbers start at zero. Several defects can affect the same frame.
+
+| Confirmed feature | A frames | B frames |
+| --- | ---: | ---: |
+| Extra cuff | 13 | 40 |
+| Extra pocket square | 0 | 4 |
+| Split face | 6 | 2 |
+| Exposed skin strip | 73 | 95 |
 
 | What the recording shows | What the evidence establishes | Repair or measurement |
 | --- | --- | --- |

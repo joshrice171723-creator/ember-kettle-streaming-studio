@@ -10,15 +10,17 @@ import subprocess
 import sys
 from collections import Counter, defaultdict
 from html.parser import HTMLParser
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
+from tempfile import gettempdir
 from urllib.parse import unquote
 
 import cv2
 import numpy as np
+from PIL import Image
 
 ROOT=Path(__file__).resolve().parent/'recorded-baseline-2026-11-28'
 CHECK_PIXELS='--metadata-only' not in sys.argv
-OUTPUT=Path(os.environ['TEMP'])/('ember-gallery-independent-check.json' if CHECK_PIXELS else 'ember-gallery-metadata-check.json')
+OUTPUT=Path(gettempdir())/('ember-gallery-independent-check.json' if CHECK_PIXELS else 'ember-gallery-metadata-check.json')
 cv2.setNumThreads(1)
 
 
@@ -55,6 +57,15 @@ def main():
     links.feed((ROOT/'index.html').read_text(encoding='utf-8'))
     paths=[r['image'] for r in rows]
     if len(rows)!=123 or len(set(paths))!=123: errors.append('Expected 123 unique sample records.')
+    for rel in paths:
+        image_path=ROOT/rel
+        with image_path.open('rb') as stream:
+            header=stream.read(26)
+        if len(header)<26 or header[:8]!=b'\x89PNG\r\n\x1a\n' or header[24:26]!=b'\x08\x02':
+            errors.append(f'Unexpected PNG bit depth or color type: {rel}')
+        with Image.open(image_path) as image:
+            if image.mode!='RGB' or image.size!=(1920,1080) or 'transparency' in image.info:
+                errors.append(f'Unexpected PNG dimensions, channels, or transparency: {rel}')
     if Counter(h for h in links.hrefs if h.endswith('.png'))!=Counter(paths):
         errors.append('Gallery PNG links differ from sample records.')
     if Counter(links.backgrounds)!=Counter(paths):errors.append('Preview backgrounds differ from sample records.')
@@ -65,7 +76,9 @@ def main():
     results={}
     for tag in 'AB':
         meta=saved['clips'][tag]
-        source=Path(meta['source'])
+        source=ROOT/'sources'/PureWindowsPath(meta['source']).name
+        if not source.is_file():
+            source=Path(meta['source'])
         digest=sha(source)
         if digest!=meta['sha256']:errors.append(f'{tag} source hash does not match baseline.')
         probe=json.loads(subprocess.check_output(['ffprobe','-v','error','-select_streams','v:0',
@@ -107,7 +120,7 @@ def main():
                         break
                     for r in selected.get(i,[]):
                         path=ROOT/r['image']
-                        image=cv2.imread(str(path),cv2.IMREAD_COLOR)
+                        image=cv2.imread(str(path),cv2.IMREAD_UNCHANGED)
                         if image is None or image.shape!=(1080,1920,3) or not np.array_equal(image,frame):
                             errors.append(f'{tag} pixel mismatch: {r["image"]}')
                         else:matched+=1
@@ -116,4 +129,13 @@ def main():
                 cap.release()
         results[tag]=dict(source_sha256=digest,probed_video_frames=len(pts),started_seconds=expected_secs,
                           expected_samples=len(planned),pixel_identical_pngs=matched,duration_s=end)
-   
+        print(tag,results[tag],flush=True)
+    report=dict(status='PASS' if not errors else 'FAIL',pixel_check_run=CHECK_PIXELS,clips=results,total_samples=len(rows),
+                checked_png_links=len([h for h in links.hrefs if h.endswith('.png')]),
+                checked_backgrounds=len(links.backgrounds),errors=errors)
+    OUTPUT.write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8')
+    print(json.dumps(report,indent=2),flush=True)
+    if errors:raise SystemExit(1)
+
+
+if __name__=='__main__':main()

@@ -8,6 +8,7 @@ __pycache__/
 Thumbs.db
 .DS_Store
 *.log
+/.codex-attachments/
 /merch-art/.tools/
 
 # This site has its own Git history.

@@ -56,8 +56,8 @@ Run the following from the streaming workspace on this computer. Use a separate 
 
 ```powershell
 $trackerPython = Join-Path $env:LOCALAPPDATA 'WoW Broadcast/Tracking/.venv/Scripts/python.exe'
-$sourceA = Join-Path $env:USERPROFILE 'Videos/20261128_221322.mp4'
-$sourceB = Join-Path $env:USERPROFILE 'Videos/20261128_221512.mp4'
+$sourceA = 'benchmarks/recorded-baseline-2026-11-28/sources/20261128_221322.mp4'
+$sourceB = 'benchmarks/recorded-baseline-2026-11-28/sources/20261128_221512.mp4'
 & $trackerPython benchmarks/recorded-review.py --a $sourceA --b $sourceB --out benchmarks/recorded-review-repeat
 ```
 

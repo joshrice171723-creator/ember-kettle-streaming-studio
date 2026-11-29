@@ -26,6 +26,7 @@ Run `python live2d-work/tools/package-avatar.py` with Python 3.11 or later to re
 ## Recorded benchmark
 
 The [photo gallery](benchmarks/recorded-baseline-2026-11-28/index.html) contains 123 original frames.
+The [two original recordings](benchmarks/recorded-baseline-2026-11-28/sources/) provide the source for a fresh benchmark.
 Download the repository and open the HTML file locally to use the gallery.
 The [frame grades](benchmarks/recorded-baseline-2026-11-28/FRAME-GRADE.md) cover 619 frames and 617 transitions.
 The [protocol](benchmarks/recorded-baseline-2026-11-28/PROTOCOL.md) defines each measurement and its acceptance target.
