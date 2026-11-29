@@ -1,0 +1,1912 @@
+{
+  "scope": "Installed OBS browser source. Frame time ends at software submission. Camera polls contain timing values only.",
+  "scene": "camera-test",
+  "startedAt": "2026-11-29T05:58:17.318Z",
+  "summary": {
+    "viewerVersion": "96df9a245233",
+    "elapsedSeconds": 25.91,
+    "reportingWindows": 7,
+    "sourceCount": 1,
+    "frameRate": 13.37,
+    "bufferSizes": [
+      "800x920"
+    ],
+    "facePresentPolls": 10,
+    "totalCameraPolls": 16,
+    "fetchErrors": 0
+  },
+  "windows": [
+    {
+      "id": "550df03f-c3a5-46d6-aeba-a848be3fe690",
+      "viewerVersion": "96df9a245233",
+      "source": "OBS",
+      "width": 800,
+      "height": 920,
+      "bufferWidth": 800,
+      "bufferHeight": 920,
+      "elapsedMs": 3126,
+      "frameGapMs": {
+        "count": 45,
+        "p50": 47.5,
+        "p95": 220.2,
+        "p99": 249.7,
+        "max": 249.7
+      },
+      "submitMs": {
+        "count": 45,
+        "p50": 5.9,
+        "p95": 14.5,
+        "p99": 33.8,
+        "max": 33.8
+      },
+      "readToSubmitMs": {
+        "count": 17,
+        "p50": 115,
+        "p95": 649,
+        "p99": 649,
+        "max": 649
+      },
+      "sendToSubmitMs": {
+        "count": 17,
+        "p50": 58,
+        "p95": 108,
+        "p99": 108,
+        "max": 108
+      },
+      "at": 1795931899957
+    },
+    {
+      "id": "550df03f-c3a5-46d6-aeba-a848be3fe690",
+      "viewerVersion": "96df9a245233",
+      "source": "OBS",
+      "width": 800,
+      "height": 920,
+      "bufferWidth": 800,
+      "bufferHeight": 920,
+      "elapsedMs": 3209,
+      "frameGapMs": {
+        "count": 38,
+        "p50": 40,
+        "p95": 319,
+        "p99": 345.9,
+        "max": 345.9
+      },
+      "submitMs": {
+        "count": 38,
+        "p50": 4.4,
+        "p95": 10.3,
+        "p99": 43.3,
+        "max": 43.3
+      },
+      "readToSubmitMs": {
+        "count": 16,
+        "p50": 69,
+        "p95": 248,
+        "p99": 248,
+        "max": 248
+      },
+      "sendToSubmitMs": {
+        "count": 16,
+        "p50": 48,
+        "p95": 162,
+        "p99": 162,
+        "max": 162
+      },
+      "at": 1795931903167
+    },
+    {
+      "id": "550df03f-c3a5-46d6-aeba-a848be3fe690",
+      "viewerVersion": "96df9a245233",
+      "source": "OBS",
+      "width": 800,
+      "height": 920,
+      "bufferWidth": 800,
+      "bufferHeight": 920,
+      "elapsedMs": 3331,
+      "frameGapMs": {
+        "count": 39,
+        "p50": 49.7,
+        "p95": 319.8,
+        "p99": 368.7,
+        "max": 368.7
+      },
+      "submitMs": {
+        "count": 39,
+        "p50": 6.7,
+        "p95": 42.4,
+        "p99": 80.4,
+        "max": 80.4
+      },
+      "readToSubmitMs": {
+        "count": 15,
+        "p50": 106,
+        "p95": 353,
+        "p99": 353,
+        "max": 353
+      },
+      "sendToSubmitMs": {
+        "count": 15,
+        "p50": 54,
+        "p95": 178,
+        "p99": 178,
+        "max": 178
+      },
+      "at": 1795931906751
+    },
+    {
+      "id": "550df03f-c3a5-46d6-aeba-a848be3fe690",
+      "viewerVersion": "96df9a245233",
+      "source": "OBS",
+      "width": 800,
+      "height": 920,
+      "bufferWidth": 800,
+      "bufferHeight": 920,
+      "elapsedMs": 3082,
+      "frameGapMs": {
+        "count": 45,
+        "p50": 52.9,
+        "p95": 181.9,
+        "p99": 218,
+        "max": 218
+      },
+      "submitMs": {
+        "count": 45,
+        "p50": 6.5,
+        "p95": 19.3,
+        "p99": 60.6,
+        "max": 60.6
+      },
+      "readToSubmitMs": {
+        "count": 14,
+        "p50": 72,
+        "p95": 241,
+        "p99": 241,
+        "max": 241
+      },
+      "sendToSubmitMs": {
+        "count": 14,
+        "p50": 49,
+        "p95": 110,
+        "p99": 110,
+        "max": 110
+      },
+      "at": 1795931909579
+    },
+    {
+      "id": "550df03f-c3a5-46d6-aeba-a848be3fe690",
+      "viewerVersion": "96df9a245233",
+      "source": "OBS",
+      "width": 800,
+      "height": 920,
+      "bufferWidth": 800,
+      "bufferHeight": 920,
+      "elapsedMs": 3171,
+      "frameGapMs": {
+        "count": 45,
+        "p50": 57.2,
+        "p95": 223.7,
+        "p99": 249.7,
+        "max": 249.7
+      },
+      "submitMs": {
+        "count": 45,
+        "p50": 7,
+        "p95": 16.1,
+        "p99": 30.1,
+        "max": 30.1
+      },
+      "readToSubmitMs": {
+        "count": 17,
+        "p50": 148,
+        "p95": 314,
+        "p99": 314,
+        "max": 314
+      },
+      "sendToSubmitMs": {
+        "count": 17,
+        "p50": 61,
+        "p95": 124,
+        "p99": 124,
+        "max": 124
+      },
+      "at": 1795931912849
+    },
+    {
+      "id": "550df03f-c3a5-46d6-aeba-a848be3fe690",
+      "viewerVersion": "96df9a245233",
+      "source": "OBS",
+      "width": 800,
+      "height": 920,
+      "bufferWidth": 800,
+      "bufferHeight": 920,
+      "elapsedMs": 3010,
+      "frameGapMs": {
+        "count": 46,
+        "p50": 38.9,
+        "p95": 217.6,
+        "p99": 329.8,
+        "max": 329.8
+      },
+      "submitMs": {
+        "count": 46,
+        "p50": 9.6,
+        "p95": 35,
+        "p99": 311.6,
+        "max": 311.6
+      },
+      "readToSubmitMs": {
+        "count": 12,
+        "p50": 244,
+        "p95": 574,
+        "p99": 574,
+        "max": 574
+      },
+      "sendToSubmitMs": {
+        "count": 12,
+        "p50": 73,
+        "p95": 122,
+        "p99": 122,
+        "max": 122
+      },
+      "at": 1795931915758
+    },
+    {
+      "id": "550df03f-c3a5-46d6-aeba-a848be3fe690",
+      "viewerVersion": "96df9a245233",
+      "source": "OBS",
+      "width": 800,
+      "height": 920,
+      "bufferWidth": 800,
+      "bufferHeight": 920,
+      "elapsedMs": 3054,
+      "frameGapMs": {
+        "count": 36,
+        "p50": 60.6,
+        "p95": 198.7,
+        "p99": 507.7,
+        "max": 507.7
+      },
+      "submitMs": {
+        "count": 36,
+        "p50": 7.8,
+        "p95": 25.2,
+        "p99": 46.8,
+        "max": 46.8
+      },
+      "readToSubmitMs": {
+        "count": 7,
+        "p50": 88,
+        "p95": 392,
+        "p99": 392,
+        "max": 392
+      },
+      "sendToSubmitMs": {
+        "count": 7,
+        "p50": 51,
+        "p95": 72,
+        "p99": 72,
+        "max": 72
+      },
+      "at": 1795931918812
+    }
+  ],
+  "cameraPolls": [
+    {
+      "elapsedMs": 160,
+      "state": "ready",
+      "calibrated": true,
+      "face": false,
+      "shoulders": false,
+      "microphone": "ready",
+      "frames": {
+        "cameraFps": 5.4,
+        "trackingFps": 2.4,
+        "timing": {
+          "camera": {
+            "count": 2012,
+            "window_samples": 180,
+            "last_age_ms": 16.51,
+            "gap_ms": {
+              "p50": 65.16,
+              "p95": 154.71,
+              "p99": 284.02
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "face": {
+            "count": 1676,
+            "window_samples": 180,
+            "last_age_ms": 0.76,
+            "gap_ms": {
+              "p50": 80.58,
+              "p95": 236.29,
+              "p99": 571.25
+            },
+            "inference_ms": {
+              "p50": 79.01,
+              "p95": 204.37,
+              "p99": 336.6
+            },
+            "result_age_ms": {
+              "p50": 106.31,
+              "p95": 244.38,
+              "p99": 357.62
+            }
+          },
+          "face_found": {
+            "count": 414,
+            "window_samples": 180,
+            "last_age_ms": 0.76,
+            "gap_ms": {
+              "p50": 80,
+              "p95": 257.13,
+              "p99": 684.82
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "flow": {
+            "count": 510,
+            "window_samples": 180,
+            "last_age_ms": 1638.94,
+            "gap_ms": {
+              "p50": 66.27,
+              "p95": 253.49,
+              "p99": 431.85
+            },
+            "inference_ms": {
+              "p50": 7.38,
+              "p95": 29.35,
+              "p99": 78.14
+            },
+            "result_age_ms": {
+              "p50": 8.5,
+              "p95": 74.69,
+              "p99": 106.4
+            }
+          },
+          "shoulders": {
+            "count": 618,
+            "window_samples": 180,
+            "last_age_ms": 243.71,
+            "gap_ms": {
+              "p50": 283.88,
+              "p95": 401.73,
+              "p99": 633.9
+            },
+            "inference_ms": {
+              "p50": 113.47,
+              "p95": 250.06,
+              "p99": 439.66
+            },
+            "result_age_ms": {
+              "p50": 151.92,
+              "p95": 291.41,
+              "p99": 542.65
+            }
+          }
+        },
+        "dark": false,
+        "stalled": false
+      },
+      "processingMs": null
+    },
+    {
+      "elapsedMs": 1843,
+      "state": "ready",
+      "calibrated": true,
+      "face": true,
+      "shoulders": false,
+      "microphone": "ready",
+      "frames": {
+        "cameraFps": 18.6,
+        "trackingFps": 6.5,
+        "timing": {
+          "camera": {
+            "count": 2045,
+            "window_samples": 180,
+            "last_age_ms": 88.59,
+            "gap_ms": {
+              "p50": 64.82,
+              "p95": 159.91,
+              "p99": 284.02
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "face": {
+            "count": 1687,
+            "window_samples": 180,
+            "last_age_ms": 6.73,
+            "gap_ms": {
+              "p50": 88.74,
+              "p95": 269.93,
+              "p99": 571.25
+            },
+            "inference_ms": {
+              "p50": 84.61,
+              "p95": 252.59,
+              "p99": 541.21
+            },
+            "result_age_ms": {
+              "p50": 115.16,
+              "p95": 298.18,
+              "p99": 578.78
+            }
+          },
+          "face_found": {
+            "count": 425,
+            "window_samples": 180,
+            "last_age_ms": 6.73,
+            "gap_ms": {
+              "p50": 82.91,
+              "p95": 269.93,
+              "p99": 684.82
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "flow": {
+            "count": 520,
+            "window_samples": 180,
+            "last_age_ms": 76.89,
+            "gap_ms": {
+              "p50": 66.51,
+              "p95": 270.48,
+              "p99": 1383.34
+            },
+            "inference_ms": {
+              "p50": 7.54,
+              "p95": 34.59,
+              "p99": 88.47
+            },
+            "result_age_ms": {
+              "p50": 8.95,
+              "p95": 75.32,
+              "p99": 106.4
+            }
+          },
+          "shoulders": {
+            "count": 623,
+            "window_samples": 180,
+            "last_age_ms": 240.51,
+            "gap_ms": {
+              "p50": 283.88,
+              "p95": 407.87,
+              "p99": 714.66
+            },
+            "inference_ms": {
+              "p50": 113.47,
+              "p95": 271.93,
+              "p99": 673.59
+            },
+            "result_age_ms": {
+              "p50": 151.92,
+              "p95": 300.91,
+              "p99": 737.06
+            }
+          }
+        },
+        "dark": false,
+        "stalled": false
+      },
+      "processingMs": 110
+    },
+    {
+      "elapsedMs": 3536,
+      "state": "ready",
+      "calibrated": true,
+      "face": true,
+      "shoulders": false,
+      "microphone": "ready",
+      "frames": {
+        "cameraFps": 13.3,
+        "trackingFps": 7.8,
+        "timing": {
+          "camera": {
+            "count": 2064,
+            "window_samples": 180,
+            "last_age_ms": 0.28,
+            "gap_ms": {
+              "p50": 64.51,
+              "p95": 161.92,
+              "p99": 284.02
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "face": {
+            "count": 1697,
+            "window_samples": 180,
+            "last_age_ms": 5.4,
+            "gap_ms": {
+              "p50": 95.84,
+              "p95": 293.4,
+              "p99": 571.25
+            },
+            "inference_ms": {
+              "p50": 91.98,
+              "p95": 252.59,
+              "p99": 541.21
+            },
+            "result_age_ms": {
+              "p50": 119.7,
+              "p95": 298.18,
+              "p99": 578.78
+            }
+          },
+          "face_found": {
+            "count": 435,
+            "window_samples": 180,
+            "last_age_ms": 5.4,
+            "gap_ms": {
+              "p50": 89.27,
+              "p95": 293.4,
+              "p99": 684.82
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "flow": {
+            "count": 532,
+            "window_samples": 180,
+            "last_age_ms": 236.21,
+            "gap_ms": {
+              "p50": 67.76,
+              "p95": 270.48,
+              "p99": 1383.34
+            },
+            "inference_ms": {
+              "p50": 8.36,
+              "p95": 37.74,
+              "p99": 88.47
+            },
+            "result_age_ms": {
+              "p50": 10.21,
+              "p95": 75.32,
+              "p99": 106.4
+            }
+          },
+          "shoulders": {
+            "count": 626,
+            "window_samples": 180,
+            "last_age_ms": 645.31,
+            "gap_ms": {
+              "p50": 283.88,
+              "p95": 407.87,
+              "p99": 714.66
+            },
+            "inference_ms": {
+              "p50": 113.4,
+              "p95": 271.93,
+              "p99": 673.59
+            },
+            "result_age_ms": {
+              "p50": 151.52,
+              "p95": 294.42,
+              "p99": 737.06
+            }
+          }
+        },
+        "dark": false,
+        "stalled": false
+      },
+      "processingMs": 268
+    },
+    {
+      "elapsedMs": 5123,
+      "state": "ready",
+      "calibrated": true,
+      "face": true,
+      "shoulders": false,
+      "microphone": "ready",
+      "frames": {
+        "cameraFps": 13.6,
+        "trackingFps": 7.8,
+        "timing": {
+          "camera": {
+            "count": 2095,
+            "window_samples": 180,
+            "last_age_ms": 32.35,
+            "gap_ms": {
+              "p50": 63.94,
+              "p95": 168,
+              "p99": 284.02
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "face": {
+            "count": 1712,
+            "window_samples": 180,
+            "last_age_ms": 1.98,
+            "gap_ms": {
+              "p50": 105.82,
+              "p95": 293.4,
+              "p99": 571.25
+            },
+            "inference_ms": {
+              "p50": 97.66,
+              "p95": 252.59,
+              "p99": 541.21
+            },
+            "result_age_ms": {
+              "p50": 130.35,
+              "p95": 298.18,
+              "p99": 578.78
+            }
+          },
+          "face_found": {
+            "count": 450,
+            "window_samples": 180,
+            "last_age_ms": 1.98,
+            "gap_ms": {
+              "p50": 97.01,
+              "p95": 293.4,
+              "p99": 684.82
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "flow": {
+            "count": 550,
+            "window_samples": 180,
+            "last_age_ms": 98.13,
+            "gap_ms": {
+              "p50": 68.37,
+              "p95": 279.41,
+              "p99": 1383.34
+            },
+            "inference_ms": {
+              "p50": 8.78,
+              "p95": 37.74,
+              "p99": 88.47
+            },
+            "result_age_ms": {
+              "p50": 12.43,
+              "p95": 81.5,
+              "p99": 106.4
+            }
+          },
+          "shoulders": {
+            "count": 633,
+            "window_samples": 180,
+            "last_age_ms": 267.92,
+            "gap_ms": {
+              "p50": 286.3,
+              "p95": 408.18,
+              "p99": 714.66
+            },
+            "inference_ms": {
+              "p50": 113.4,
+              "p95": 277.24,
+              "p99": 673.59
+            },
+            "result_age_ms": {
+              "p50": 152.16,
+              "p95": 300.91,
+              "p99": 737.06
+            }
+          }
+        },
+        "dark": false,
+        "stalled": false
+      },
+      "processingMs": 88
+    },
+    {
+      "elapsedMs": 6885,
+      "state": "ready",
+      "calibrated": true,
+      "face": true,
+      "shoulders": false,
+      "microphone": "ready",
+      "frames": {
+        "cameraFps": 15.9,
+        "trackingFps": 7,
+        "timing": {
+          "camera": {
+            "count": 2110,
+            "window_samples": 180,
+            "last_age_ms": 59.02,
+            "gap_ms": {
+              "p50": 61.49,
+              "p95": 168,
+              "p99": 284.02
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "face": {
+            "count": 1719,
+            "window_samples": 180,
+            "last_age_ms": 0.72,
+            "gap_ms": {
+              "p50": 109.32,
+              "p95": 293.4,
+              "p99": 571.25
+            },
+            "inference_ms": {
+              "p50": 104.35,
+              "p95": 252.59,
+              "p99": 541.21
+            },
+            "result_age_ms": {
+              "p50": 133.4,
+              "p95": 298.18,
+              "p99": 578.78
+            }
+          },
+          "face_found": {
+            "count": 457,
+            "window_samples": 180,
+            "last_age_ms": 0.72,
+            "gap_ms": {
+              "p50": 101.68,
+              "p95": 293.4,
+              "p99": 684.82
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "flow": {
+            "count": 562,
+            "window_samples": 180,
+            "last_age_ms": 76.33,
+            "gap_ms": {
+              "p50": 69.15,
+              "p95": 279.41,
+              "p99": 1383.34
+            },
+            "inference_ms": {
+              "p50": 9.03,
+              "p95": 37.74,
+              "p99": 88.47
+            },
+            "result_age_ms": {
+              "p50": 13.22,
+              "p95": 81.5,
+              "p99": 106.4
+            }
+          },
+          "shoulders": {
+            "count": 637,
+            "window_samples": 180,
+            "last_age_ms": 26.26,
+            "gap_ms": {
+              "p50": 288.13,
+              "p95": 408.18,
+              "p99": 714.66
+            },
+            "inference_ms": {
+              "p50": 113.4,
+              "p95": 277.24,
+              "p99": 673.59
+            },
+            "result_age_ms": {
+              "p50": 152.71,
+              "p95": 300.91,
+              "p99": 737.06
+            }
+          }
+        },
+        "dark": false,
+        "stalled": false
+      },
+      "processingMs": 448
+    },
+    {
+      "elapsedMs": 8423,
+      "state": "ready",
+      "calibrated": true,
+      "face": true,
+      "shoulders": false,
+      "microphone": "ready",
+      "frames": {
+        "cameraFps": 13.8,
+        "trackingFps": 6,
+        "timing": {
+          "camera": {
+            "count": 2141,
+            "window_samples": 180,
+            "last_age_ms": 34.74,
+            "gap_ms": {
+              "p50": 61.62,
+              "p95": 166.14,
+              "p99": 259.87
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "face": {
+            "count": 1731,
+            "window_samples": 180,
+            "last_age_ms": 0.78,
+            "gap_ms": {
+              "p50": 112.04,
+              "p95": 302.8,
+              "p99": 571.25
+            },
+            "inference_ms": {
+              "p50": 109.54,
+              "p95": 257.55,
+              "p99": 541.21
+            },
+            "result_age_ms": {
+              "p50": 136.02,
+              "p95": 318.24,
+              "p99": 578.78
+            }
+          },
+          "face_found": {
+            "count": 469,
+            "window_samples": 180,
+            "last_age_ms": 0.78,
+            "gap_ms": {
+              "p50": 109.85,
+              "p95": 302.8,
+              "p99": 684.82
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "flow": {
+            "count": 578,
+            "window_samples": 180,
+            "last_age_ms": 197.66,
+            "gap_ms": {
+              "p50": 72.76,
+              "p95": 348.44,
+              "p99": 1383.34
+            },
+            "inference_ms": {
+              "p50": 9.89,
+              "p95": 50.39,
+              "p99": 88.47
+            },
+            "result_age_ms": {
+              "p50": 16.3,
+              "p95": 89.54,
+              "p99": 108.36
+            }
+          },
+          "shoulders": {
+            "count": 643,
+            "window_samples": 180,
+            "last_age_ms": 276.52,
+            "gap_ms": {
+              "p50": 288.26,
+              "p95": 438.72,
+              "p99": 714.66
+            },
+            "inference_ms": {
+              "p50": 114.25,
+              "p95": 283.5,
+              "p99": 673.59
+            },
+            "result_age_ms": {
+              "p50": 152.95,
+              "p95": 303.32,
+              "p99": 737.06
+            }
+          }
+        },
+        "dark": false,
+        "stalled": false
+      },
+      "processingMs": 220
+    },
+    {
+      "elapsedMs": 9943,
+      "state": "ready",
+      "calibrated": true,
+      "face": true,
+      "shoulders": false,
+      "microphone": "ready",
+      "frames": {
+        "cameraFps": 11.4,
+        "trackingFps": 4.9,
+        "timing": {
+          "camera": {
+            "count": 2157,
+            "window_samples": 180,
+            "last_age_ms": 4.21,
+            "gap_ms": {
+              "p50": 63.79,
+              "p95": 166.14,
+              "p99": 259.87
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "face": {
+            "count": 1737,
+            "window_samples": 180,
+            "last_age_ms": 4.94,
+            "gap_ms": {
+              "p50": 113.34,
+              "p95": 316.79,
+              "p99": 571.25
+            },
+            "inference_ms": {
+              "p50": 110.97,
+              "p95": 271.17,
+              "p99": 541.21
+            },
+            "result_age_ms": {
+              "p50": 141.24,
+              "p95": 323.35,
+              "p99": 578.78
+            }
+          },
+          "face_found": {
+            "count": 475,
+            "window_samples": 180,
+            "last_age_ms": 4.94,
+            "gap_ms": {
+              "p50": 112.04,
+              "p95": 328.51,
+              "p99": 684.82
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "flow": {
+            "count": 585,
+            "window_samples": 180,
+            "last_age_ms": 343.47,
+            "gap_ms": {
+              "p50": 76.5,
+              "p95": 348.44,
+              "p99": 1383.34
+            },
+            "inference_ms": {
+              "p50": 10.32,
+              "p95": 51.92,
+              "p99": 88.47
+            },
+            "result_age_ms": {
+              "p50": 17.29,
+              "p95": 93.84,
+              "p99": 134.21
+            }
+          },
+          "shoulders": {
+            "count": 647,
+            "window_samples": 180,
+            "last_age_ms": 19.85,
+            "gap_ms": {
+              "p50": 290.39,
+              "p95": 439.93,
+              "p99": 714.66
+            },
+            "inference_ms": {
+              "p50": 114.69,
+              "p95": 295.71,
+              "p99": 673.59
+            },
+            "result_age_ms": {
+              "p50": 154.26,
+              "p95": 380.59,
+              "p99": 737.06
+            }
+          }
+        },
+        "dark": false,
+        "stalled": false
+      },
+      "processingMs": 122
+    },
+    {
+      "elapsedMs": 11490,
+      "state": "ready",
+      "calibrated": true,
+      "face": true,
+      "shoulders": false,
+      "microphone": "ready",
+      "frames": {
+        "cameraFps": 18,
+        "trackingFps": 6.6,
+        "timing": {
+          "camera": {
+            "count": 2184,
+            "window_samples": 180,
+            "last_age_ms": 40.72,
+            "gap_ms": {
+              "p50": 64.21,
+              "p95": 164.69,
+              "p99": 259.87
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "face": {
+            "count": 1747,
+            "window_samples": 180,
+            "last_age_ms": 3.85,
+            "gap_ms": {
+              "p50": 120.49,
+              "p95": 323.34,
+              "p99": 680.08
+            },
+            "inference_ms": {
+              "p50": 116.26,
+              "p95": 316.71,
+              "p99": 571.15
+            },
+            "result_age_ms": {
+              "p50": 145.99,
+              "p95": 335.04,
+              "p99": 623.01
+            }
+          },
+          "face_found": {
+            "count": 485,
+            "window_samples": 180,
+            "last_age_ms": 3.85,
+            "gap_ms": {
+              "p50": 116.23,
+              "p95": 341.33,
+              "p99": 684.82
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "flow": {
+            "count": 601,
+            "window_samples": 180,
+            "last_age_ms": 119.36,
+            "gap_ms": {
+              "p50": 77.68,
+              "p95": 397.62,
+              "p99": 1383.34
+            },
+            "inference_ms": {
+              "p50": 10.8,
+              "p95": 51.92,
+              "p99": 88.47
+            },
+            "result_age_ms": {
+              "p50": 18.56,
+              "p95": 93.84,
+              "p99": 134.21
+            }
+          },
+          "shoulders": {
+            "count": 652,
+            "window_samples": 180,
+            "last_age_ms": 170.32,
+            "gap_ms": {
+              "p50": 288.41,
+              "p95": 451.07,
+              "p99": 860.68
+            },
+            "inference_ms": {
+              "p50": 115.8,
+              "p95": 340.97,
+              "p99": 727.68
+            },
+            "result_age_ms": {
+              "p50": 156.59,
+              "p95": 404.82,
+              "p99": 737.93
+            }
+          }
+        },
+        "dark": false,
+        "stalled": false
+      },
+      "processingMs": 136
+    },
+    {
+      "elapsedMs": 13153,
+      "state": "ready",
+      "calibrated": true,
+      "face": true,
+      "shoulders": false,
+      "microphone": "ready",
+      "frames": {
+        "cameraFps": 13.7,
+        "trackingFps": 7.3,
+        "timing": {
+          "camera": {
+            "count": 2198,
+            "window_samples": 180,
+            "last_age_ms": 127.15,
+            "gap_ms": {
+              "p50": 64.21,
+              "p95": 138.13,
+              "p99": 209.89
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "face": {
+            "count": 1755,
+            "window_samples": 180,
+            "last_age_ms": 2.02,
+            "gap_ms": {
+              "p50": 122.15,
+              "p95": 323.34,
+              "p99": 680.08
+            },
+            "inference_ms": {
+              "p50": 119.92,
+              "p95": 316.71,
+              "p99": 571.15
+            },
+            "result_age_ms": {
+              "p50": 151.89,
+              "p95": 335.04,
+              "p99": 623.01
+            }
+          },
+          "face_found": {
+            "count": 493,
+            "window_samples": 180,
+            "last_age_ms": 2.02,
+            "gap_ms": {
+              "p50": 121.41,
+              "p95": 341.33,
+              "p99": 684.82
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "flow": {
+            "count": 615,
+            "window_samples": 180,
+            "last_age_ms": 0.62,
+            "gap_ms": {
+              "p50": 77.91,
+              "p95": 397.62,
+              "p99": 1383.34
+            },
+            "inference_ms": {
+              "p50": 10.97,
+              "p95": 54.63,
+              "p99": 89.97
+            },
+            "result_age_ms": {
+              "p50": 18.62,
+              "p95": 97.95,
+              "p99": 134.21
+            }
+          },
+          "shoulders": {
+            "count": 655,
+            "window_samples": 180,
+            "last_age_ms": 327.56,
+            "gap_ms": {
+              "p50": 288.26,
+              "p95": 451.07,
+              "p99": 860.68
+            },
+            "inference_ms": {
+              "p50": 116.08,
+              "p95": 340.97,
+              "p99": 727.68
+            },
+            "result_age_ms": {
+              "p50": 156.59,
+              "p95": 404.82,
+              "p99": 737.93
+            }
+          }
+        },
+        "dark": false,
+        "stalled": false
+      },
+      "processingMs": 201
+    },
+    {
+      "elapsedMs": 14696,
+      "state": "ready",
+      "calibrated": true,
+      "face": true,
+      "shoulders": false,
+      "microphone": "ready",
+      "frames": {
+        "cameraFps": 15.3,
+        "trackingFps": 6.3,
+        "timing": {
+          "camera": {
+            "count": 2217,
+            "window_samples": 180,
+            "last_age_ms": 5.94,
+            "gap_ms": {
+              "p50": 63.79,
+              "p95": 144.6,
+              "p99": 209.89
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "face": {
+            "count": 1762,
+            "window_samples": 180,
+            "last_age_ms": 4.67,
+            "gap_ms": {
+              "p50": 124.35,
+              "p95": 323.34,
+              "p99": 680.08
+            },
+            "inference_ms": {
+              "p50": 120.86,
+              "p95": 316.71,
+              "p99": 571.15
+            },
+            "result_age_ms": {
+              "p50": 154.14,
+              "p95": 335.04,
+              "p99": 623.01
+            }
+          },
+          "face_found": {
+            "count": 500,
+            "window_samples": 180,
+            "last_age_ms": 4.67,
+            "gap_ms": {
+              "p50": 124.35,
+              "p95": 341.33,
+              "p99": 684.82
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "flow": {
+            "count": 625,
+            "window_samples": 180,
+            "last_age_ms": 84.66,
+            "gap_ms": {
+              "p50": 77.41,
+              "p95": 412.24,
+              "p99": 1383.34
+            },
+            "inference_ms": {
+              "p50": 11.16,
+              "p95": 58.13,
+              "p99": 89.97
+            },
+            "result_age_ms": {
+              "p50": 18.69,
+              "p95": 97.95,
+              "p99": 134.21
+            }
+          },
+          "shoulders": {
+            "count": 659,
+            "window_samples": 180,
+            "last_age_ms": 229.51,
+            "gap_ms": {
+              "p50": 288.14,
+              "p95": 451.07,
+              "p99": 860.68
+            },
+            "inference_ms": {
+              "p50": 118.92,
+              "p95": 340.97,
+              "p99": 727.68
+            },
+            "result_age_ms": {
+              "p50": 158.95,
+              "p95": 404.82,
+              "p99": 737.93
+            }
+          }
+        },
+        "dark": false,
+        "stalled": false
+      },
+      "processingMs": 212
+    },
+    {
+      "elapsedMs": 16220,
+      "state": "ready",
+      "calibrated": true,
+      "face": false,
+      "shoulders": false,
+      "microphone": "ready",
+      "frames": {
+        "cameraFps": 10,
+        "trackingFps": 6.4,
+        "timing": {
+          "camera": {
+            "count": 2243,
+            "window_samples": 180,
+            "last_age_ms": 480.27,
+            "gap_ms": {
+              "p50": 63.95,
+              "p95": 137.69,
+              "p99": 208.85
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "face": {
+            "count": 1777,
+            "window_samples": 180,
+            "last_age_ms": 0.84,
+            "gap_ms": {
+              "p50": 128.08,
+              "p95": 341.33,
+              "p99": 680.08
+            },
+            "inference_ms": {
+              "p50": 123.25,
+              "p95": 323.25,
+              "p99": 571.15
+            },
+            "result_age_ms": {
+              "p50": 156.06,
+              "p95": 340.15,
+              "p99": 623.01
+            }
+          },
+          "face_found": {
+            "count": 514,
+            "window_samples": 180,
+            "last_age_ms": 0.84,
+            "gap_ms": {
+              "p50": 127.91,
+              "p95": 367.84,
+              "p99": 684.82
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "flow": {
+            "count": 633,
+            "window_samples": 180,
+            "last_age_ms": 448.98,
+            "gap_ms": {
+              "p50": 78.7,
+              "p95": 412.34,
+              "p99": 1383.34
+            },
+            "inference_ms": {
+              "p50": 11.36,
+              "p95": 59.71,
+              "p99": 89.97
+            },
+            "result_age_ms": {
+              "p50": 18.98,
+              "p95": 97.95,
+              "p99": 134.21
+            }
+          },
+          "shoulders": {
+            "count": 665,
+            "window_samples": 180,
+            "last_age_ms": 580.06,
+            "gap_ms": {
+              "p50": 287.21,
+              "p95": 451.07,
+              "p99": 860.68
+            },
+            "inference_ms": {
+              "p50": 121.19,
+              "p95": 340.97,
+              "p99": 727.68
+            },
+            "result_age_ms": {
+              "p50": 162.47,
+              "p95": 404.82,
+              "p99": 737.93
+            }
+          }
+        },
+        "dark": false,
+        "stalled": false
+      },
+      "processingMs": null
+    },
+    {
+      "elapsedMs": 17984,
+      "state": "ready",
+      "calibrated": true,
+      "face": true,
+      "shoulders": true,
+      "microphone": "ready",
+      "frames": {
+        "cameraFps": 7.9,
+        "trackingFps": 4.4,
+        "timing": {
+          "camera": {
+            "count": 2255,
+            "window_samples": 180,
+            "last_age_ms": 16.91,
+            "gap_ms": {
+              "p50": 65.47,
+              "p95": 138.13,
+              "p99": 390.72
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "face": {
+            "count": 1782,
+            "window_samples": 180,
+            "last_age_ms": 3.24,
+            "gap_ms": {
+              "p50": 131.34,
+              "p95": 367.84,
+              "p99": 680.08
+            },
+            "inference_ms": {
+              "p50": 124.61,
+              "p95": 336.6,
+              "p99": 571.15
+            },
+            "result_age_ms": {
+              "p50": 158.63,
+              "p95": 357.62,
+              "p99": 623.01
+            }
+          },
+          "face_found": {
+            "count": 518,
+            "window_samples": 180,
+            "last_age_ms": 3.24,
+            "gap_ms": {
+              "p50": 131.34,
+              "p95": 399.23,
+              "p99": 684.82
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "flow": {
+            "count": 633,
+            "window_samples": 180,
+            "last_age_ms": 1586.43,
+            "gap_ms": {
+              "p50": 78.7,
+              "p95": 412.34,
+              "p99": 1383.34
+            },
+            "inference_ms": {
+              "p50": 11.36,
+              "p95": 59.71,
+              "p99": 89.97
+            },
+            "result_age_ms": {
+              "p50": 18.98,
+              "p95": 97.95,
+              "p99": 134.21
+            }
+          },
+          "shoulders": {
+            "count": 669,
+            "window_samples": 180,
+            "last_age_ms": 204.2,
+            "gap_ms": {
+              "p50": 287.21,
+              "p95": 481.02,
+              "p99": 860.68
+            },
+            "inference_ms": {
+              "p50": 122.74,
+              "p95": 372,
+              "p99": 727.68
+            },
+            "result_age_ms": {
+              "p50": 162.47,
+              "p95": 418.75,
+              "p99": 737.93
+            }
+          }
+        },
+        "dark": false,
+        "stalled": false
+      },
+      "processingMs": 396
+    },
+    {
+      "elapsedMs": 19573,
+      "state": "ready",
+      "calibrated": true,
+      "face": false,
+      "shoulders": false,
+      "microphone": "ready",
+      "frames": {
+        "cameraFps": 16.7,
+        "trackingFps": 7.9,
+        "timing": {
+          "camera": {
+            "count": 2285,
+            "window_samples": 180,
+            "last_age_ms": 96.08,
+            "gap_ms": {
+              "p50": 65.42,
+              "p95": 151.4,
+              "p99": 390.72
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "face": {
+            "count": 1795,
+            "window_samples": 180,
+            "last_age_ms": 41.07,
+            "gap_ms": {
+              "p50": 132.28,
+              "p95": 367.84,
+              "p99": 680.08
+            },
+            "inference_ms": {
+              "p50": 126.57,
+              "p95": 334.29,
+              "p99": 571.15
+            },
+            "result_age_ms": {
+              "p50": 161.31,
+              "p95": 395.33,
+              "p99": 623.01
+            }
+          },
+          "face_found": {
+            "count": 530,
+            "window_samples": 180,
+            "last_age_ms": 41.07,
+            "gap_ms": {
+              "p50": 135.51,
+              "p95": 399.23,
+              "p99": 684.82
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "flow": {
+            "count": 645,
+            "window_samples": 180,
+            "last_age_ms": 272.47,
+            "gap_ms": {
+              "p50": 82.59,
+              "p95": 505.65,
+              "p99": 1745.6
+            },
+            "inference_ms": {
+              "p50": 11.66,
+              "p95": 59.71,
+              "p99": 89.97
+            },
+            "result_age_ms": {
+              "p50": 19.64,
+              "p95": 93.84,
+              "p99": 134.21
+            }
+          },
+          "shoulders": {
+            "count": 675,
+            "window_samples": 180,
+            "last_age_ms": 205.87,
+            "gap_ms": {
+              "p50": 288.14,
+              "p95": 511.12,
+              "p99": 860.68
+            },
+            "inference_ms": {
+              "p50": 124.96,
+              "p95": 395.37,
+              "p99": 727.68
+            },
+            "result_age_ms": {
+              "p50": 163.92,
+              "p95": 420.82,
+              "p99": 737.93
+            }
+          }
+        },
+        "dark": false,
+        "stalled": false
+      },
+      "processingMs": null
+    },
+    {
+      "elapsedMs": 21265,
+      "state": "ready",
+      "calibrated": true,
+      "face": false,
+      "shoulders": false,
+      "microphone": "ready",
+      "frames": {
+        "cameraFps": 13.5,
+        "trackingFps": 13.5,
+        "timing": {
+          "camera": {
+            "count": 2316,
+            "window_samples": 180,
+            "last_age_ms": 58.59,
+            "gap_ms": {
+              "p50": 64.88,
+              "p95": 151.4,
+              "p99": 390.72
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "face": {
+            "count": 1822,
+            "window_samples": 180,
+            "last_age_ms": 0.04,
+            "gap_ms": {
+              "p50": 132.2,
+              "p95": 367.84,
+              "p99": 680.08
+            },
+            "inference_ms": {
+              "p50": 122.86,
+              "p95": 334.29,
+              "p99": 571.15
+            },
+            "result_age_ms": {
+              "p50": 154.12,
+              "p95": 395.33,
+              "p99": 623.01
+            }
+          },
+          "face_found": {
+            "count": 531,
+            "window_samples": 180,
+            "last_age_ms": 1861.26,
+            "gap_ms": {
+              "p50": 135.77,
+              "p95": 399.23,
+              "p99": 684.82
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "flow": {
+            "count": 645,
+            "window_samples": 180,
+            "last_age_ms": 2333.88,
+            "gap_ms": {
+              "p50": 82.59,
+              "p95": 505.65,
+              "p99": 1745.6
+            },
+            "inference_ms": {
+              "p50": 11.66,
+              "p95": 59.71,
+              "p99": 89.97
+            },
+            "result_age_ms": {
+              "p50": 19.64,
+              "p95": 93.84,
+              "p99": 134.21
+            }
+          },
+          "shoulders": {
+            "count": 683,
+            "window_samples": 180,
+            "last_age_ms": 123.15,
+            "gap_ms": {
+              "p50": 287.21,
+              "p95": 511.12,
+              "p99": 860.68
+            },
+            "inference_ms": {
+              "p50": 129.33,
+              "p95": 395.37,
+              "p99": 727.68
+            },
+            "result_age_ms": {
+              "p50": 166.44,
+              "p95": 420.82,
+              "p99": 737.93
+            }
+          }
+        },
+        "dark": false,
+        "stalled": false
+      },
+      "processingMs": null
+    },
+    {
+      "elapsedMs": 22819,
+      "state": "ready",
+      "calibrated": true,
+      "face": false,
+      "shoulders": false,
+      "microphone": "ready",
+      "frames": {
+        "cameraFps": 13.8,
+        "trackingFps": 12.1,
+        "timing": {
+          "camera": {
+            "count": 2334,
+            "window_samples": 180,
+            "last_age_ms": 43.64,
+            "gap_ms": {
+              "p50": 65.57,
+              "p95": 142.64,
+              "p99": 390.72
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "face": {
+            "count": 1836,
+            "window_samples": 180,
+            "last_age_ms": 0.02,
+            "gap_ms": {
+              "p50": 125.77,
+              "p95": 335.6,
+              "p99": 680.08
+            },
+            "inference_ms": {
+              "p50": 120,
+              "p95": 299.34,
+              "p99": 541.21
+            },
+            "result_age_ms": {
+              "p50": 143.43,
+              "p95": 355.37,
+              "p99": 578.78
+            }
+          },
+          "face_found": {
+            "count": 531,
+            "window_samples": 180,
+            "last_age_ms": 3022.29,
+            "gap_ms": {
+              "p50": 135.77,
+              "p95": 399.23,
+              "p99": 684.82
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "flow": {
+            "count": 645,
+            "window_samples": 180,
+            "last_age_ms": 3494.9,
+            "gap_ms": {
+              "p50": 82.59,
+              "p95": 505.65,
+              "p99": 1745.6
+            },
+            "inference_ms": {
+              "p50": 11.66,
+              "p95": 59.71,
+              "p99": 89.97
+            },
+            "result_age_ms": {
+              "p50": 19.64,
+              "p95": 93.84,
+              "p99": 134.21
+            }
+          },
+          "shoulders": {
+            "count": 688,
+            "window_samples": 180,
+            "last_age_ms": 142.37,
+            "gap_ms": {
+              "p50": 285.85,
+              "p95": 511.12,
+              "p99": 860.68
+            },
+            "inference_ms": {
+              "p50": 133.22,
+              "p95": 395.37,
+              "p99": 727.68
+            },
+            "result_age_ms": {
+              "p50": 168.31,
+              "p95": 420.82,
+              "p99": 737.93
+            }
+          }
+        },
+        "dark": false,
+        "stalled": false
+      },
+      "processingMs": null
+    },
+    {
+      "elapsedMs": 24395,
+      "state": "ready",
+      "calibrated": true,
+      "face": false,
+      "shoulders": false,
+      "microphone": "ready",
+      "frames": {
+        "cameraFps": 15.7,
+        "trackingFps": 15.7,
+        "timing": {
+          "camera": {
+            "count": 2365,
+            "window_samples": 180,
+            "last_age_ms": 26.16,
+            "gap_ms": {
+              "p50": 66.27,
+              "p95": 132.32,
+              "p99": 240.84
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "face": {
+            "count": 1868,
+            "window_samples": 180,
+            "last_age_ms": 0.03,
+            "gap_ms": {
+              "p50": 116.23,
+              "p95": 248.04,
+              "p99": 471.54
+            },
+            "inference_ms": {
+              "p50": 110.09,
+              "p95": 229.2,
+              "p99": 429.52
+            },
+            "result_age_ms": {
+              "p50": 123.3,
+              "p95": 284.23,
+              "p99": 448.18
+            }
+          },
+          "face_found": {
+            "count": 531,
+            "window_samples": 180,
+            "last_age_ms": 5073.05,
+            "gap_ms": {
+              "p50": 135.77,
+              "p95": 399.23,
+              "p99": 684.82
+            },
+            "inference_ms": null,
+            "result_age_ms": null
+          },
+          "flow": {
+            "count": 645,
+            "window_samples": 180,
+            "last_age_ms": 5545.67,
+            "gap_ms": {
+              "p50": 82.59,
+              "p95": 505.65,
+              "p99": 1745.6
+            },
+            "inference_ms": {
+              "p50": 11.66,
+              "p95": 59.71,
+              "p99": 89.97
+            },
+            "result_age_ms": {
+              "p50": 19.64,
+              "p95": 93.84,
+              "p99": 134.21
+            }
+          },
+          "shoulders": {
+            "count": 698,
+            "window_samples": 180,
+            "last_age_ms": 167.67,
+            "gap_ms": {
+              "p50": 275.92,
+              "p95": 481.02,
+              "p99": 860.68
+            },
+            "inference_ms": {
+              "p50": 134.38,
+              "p95": 372,
+              "p99": 727.68
+            },
+            "result_age_ms": {
+              "p50": 173.46,
+              "p95": 418.75,
+              "p99": 737.93
+            }
+          }
+        },
+        "dark": false,
+        "stalled": false
+      },
+      "processingMs": null
+    }
+  ],
+  "errors": []
+}

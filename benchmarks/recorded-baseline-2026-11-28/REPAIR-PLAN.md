@@ -84,8 +84,8 @@ Steps 25 onward apply the two original recordings to this repair.
 29. **Partial.** The pocket and cuff repairs passed. A split nose or lip outline remains visible during some intermediate turns.
 30. **Complete for tested poses.** The iris stays visible during upward gaze. The shirt repair removes the protruding neck strip.
 31. **Investigated.** Stale-input tests passed. The original videos do not supply the signals needed to explain the three reversals.
-32. Run the combined regression and rendering checks. Record revision-specific results and unresolved defects.
-33. Verify the installed OBS browser, camera, microphone, and package. Publish the source and evidence to private Git.
+32. **Verified for the first test build.** All 16 JavaScript tests passed. The Python capture test passed. Six JavaScript modules passed TypeScript checks.
+33. **Verified for the first test build.** OBS loaded viewer `96df9a245233`. Its camera and microphone reported ready.
 
 ## Calibration and acceptance
 
@@ -126,3 +126,15 @@ Measuring a new real-world defect rate requires a new recording with the repaire
    An artwork update can now trigger a revision change when the front texture changes by itself.
 8. Keep the repaired runtime atlas for OBS. The two editable Cubism projects still contain their prior PSD imports.
    Reimport the matching corrected PSD before a future native export. [Cubism reimport instructions](../../live2d-work/README.md)
+
+## Installed OBS test build
+
+The [first test release](https://github.com/joshrice171723-creator/ember-kettle-streaming-studio/releases/tag/obs-test-2026-11-28) includes the verified package and the frozen pre-repair package.
+The build verified all 64 extracted files. Its ZIP SHA-256 is `47806c63c63341bbc318fe12518c554262b7ebeac091c9bd225de8bc0e074f64`.
+
+Computer Use refreshed the browser source. The avatar appeared in the maximized Camera Test window.
+OBS reported one 800 × 920 avatar source. The first 20.9-second sample averaged 11.48 browser frames/s.
+The next 25.9-second sample averaged 13.37. Tracking detected a face in 10 of 16 polls during that sample.
+The camera and microphone reported ready. Calibration completed. The tracking settings matched the pre-update values.
+These browser measurements fall below the 30 FPS target. Camera input, browser output, OBS output, and game FPS use separate clocks.
+[Installation](installed-release.json) · [First sample](installed-camera-test.json) · [Second sample](installed-camera-warm.json)
