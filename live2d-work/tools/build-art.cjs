@@ -40,8 +40,9 @@ function channelDelta(a, b, i) {
   return Math.max(Math.abs(a[i] - b[i]), Math.abs(a[i + 1] - b[i + 1]), Math.abs(a[i + 2] - b[i + 2]));
 }
 
-async function layer(name, image, area, { modify, hidden = false, clipTo } = {}) {
+async function layer(name, image, area, { modify, hidden = false, clipTo, exclude } = {}) {
   const coverage = area ? await mask(area) : null;
+  const exclusion = exclude ? await mask(exclude) : null;
   const cropped = Buffer.from(image);
   let minX = size.width;
   let minY = size.height;
@@ -50,7 +51,8 @@ async function layer(name, image, area, { modify, hidden = false, clipTo } = {})
   for (let y = 0; y < size.height; y++) {
     for (let x = 0; x < size.width; x++) {
       const i = (y * size.width + x) * 4;
-      const opacity = coverage ? coverage[i + 3] / 255 : 1;
+      const opacity = (coverage ? coverage[i + 3] / 255 : 1) *
+        (exclusion ? 1 - exclusion[i + 3] / 255 : 1);
       const extra = modify && opacity && image[i + 3] ? modify(i, x, y) : 1;
       const visible = Math.round(image[i + 3] * opacity * extra);
       cropped[i + 3] = visible;
@@ -211,9 +213,9 @@ async function build() {
   const neckShading = 'M432 458 C477 470 518 480 550 483 C593 482 649 471 692 457 L708 563 C701 608 693 661 672 707 C655 783 616 842 568 920 C532 861 482 806 459 745 C445 702 429 631 423 591 C420 556 428 510 432 458Z';
   const neck = folder('Neck', [await layer('Neck_and_Chest_Underpaint', await paintBehindJaw(blank), shape(neckShading))]);
   const faceCover = 'M428 468 L679 468 L684 508 L705 552 C707 613 682 694 663 739 C644 794 608 866 567 915 C532 864 486 797 463 739 C448 704 428 631 419 588 L417 544 Z';
-  const clothes = 'M176 629 L352 584 L435 486 L691 486 L771 575 L929 631 L935 1050 L899 1216 L932 1402 H186 L217 1220 L192 1029 Z ' + faceCover;
+  const clothes = 'M176 629 L352 584 L435 486 L691 486 L771 575 L929 631 L935 1050 L899 1216 L932 1402 H186 L217 1220 L192 1029 Z';
   const dress = folder('Body', [
-    await layer('Shirt_and_Waistcoat', blank, shape(clothes, 'fill-rule="evenodd"')),
+    await layer('Shirt_and_Waistcoat', blank, shape(clothes), { exclude: shape(faceCover) }),
     await layer('Sleeve_R', blank, shape('M0 637 H245 L242 810 L203 1030 L244 1399 H0Z')),
     await layer('Sleeve_L', blank, shape('M886 631 H1122 V1402 H867 L887 1252 L916 1030 L894 831Z')),
   ]);

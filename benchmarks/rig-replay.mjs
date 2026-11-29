@@ -317,7 +317,7 @@ async function main() {
   }
   output.elapsedWallMs = round(performance.now() - started);
   output.acceptance = { deterministicSignalsPassed: true, physicalAndVisualAcceptance: "Unmeasured by this replay" };
-  const destination = join(root, "benchmarks", "rig-replay-results.json");
+  const destination = process.argv[2] ? resolve(process.argv[2]) : join(root, "benchmarks", "rig-replay-results.json");
   await writeFile(destination, JSON.stringify(output, null, 2) + "\n");
   console.log(JSON.stringify({ destination, baseline: output.baselineSignals.mouthClosuresWithVoiceAndLoweredJaw,
     current: s.mouthClosuresWithVoiceAndLoweredJaw, blinks: s.independentBlinks, silence: s.tenSecondSilence,

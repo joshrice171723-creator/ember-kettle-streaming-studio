@@ -1,0 +1,1005 @@
+{
+  "variant": "after",
+  "mode": "transitions",
+  "generatedAtUtc": "2026-11-29T05:42:58.532Z",
+  "origin": "http://127.0.0.1:17868",
+  "baseline": "C:\\Users\\joshr\\AppData\\Local\\WoW Broadcast\\Live2D\\Rig-before-recorded-baseline-20261128",
+  "fingerprints": {
+    "after/": "c7e78d109c9e89db2eb7b7d5008511a69ff65a503647d9ce50e255fbdb6aecd4",
+    "after/preview.css": "6e5cc9b9cf0fa73db75c6153546591d4e9dc54133a746662ab47ad55caa4d3d9",
+    "after/preview.mjs": "b9cea304cf579fa17aec07975d84313c501c4a2179db64a5547cea6448d31ada",
+    "after/deform.mjs": "f4cef763a85f403be2be870efca6821550cb096bbf32ffea04febe9ae05c1b90",
+    "after/tracking.mjs": "36472ecbf3e42e77d1666ef636d3f15fd2c23e98253d0ff7e5567dac49ac8904",
+    "after/profiles.mjs": "7fcbc4fb0a96fc306816895904e9c143cd8cd1d5c0660c79374864f86102d803",
+    "after/model-files.mjs": "cf0e2cf62a2e5698d6b46f22def9334b1c8056763e05f4024af745f73be29be6",
+    "after/settings.mjs": "e834df6e82e38cb0cf325b0caaa95569f23c295d1861c4ead36ba9635e0caa81",
+    "after/studio-ui.mjs": "62ee4b049607dcb3f56d99a7730d4c57632c48b6ff352f398c5885341f4b4811",
+    "after/frame-report.mjs": "b4d9bccd2820efeb586bcd8c054b4863df8215981a3787a0924f336f051df7cb",
+    "after/turn-surface.mjs": "0ff41a495bf877db39fc787a539ca975573f5720df51db98058a6e3302eac7f9",
+    "after/articulation.mjs": "086dd9584fb1670598d043062aa2e80c05a4a6b188dc9352512f8931c0bb1bdf",
+    "after/registration.mjs": "280b638034b4873488def8269a6e4cc70f1ee871762b1deac2b3ce262ec3437d",
+    "after/model/Ember Kettle.model3.json": "b957f99feced67cbb9db23a60a6d42d20ae548d9ce823a0ad7fd9d276060dd79",
+    "after/model/Ember Kettle.moc3": "357023e85a4c808ad3ce654affed34efbf679703e1264600a5da0e039934ca04",
+    "after/model/Ember Kettle.2048/texture_00.png": "57a9fb14140876ed05700e34ad9f594bdedef11bb523b3d16dd5535409da3570",
+    "after/turns/artwork.json": "e55478b56d957626ad86ba87aaf2f2e3f7aa72e649e71539a12e77e35c5f90d4",
+    "after/turns/speech-atlas.png": "79ba1e8d8fa491945d15f1e5a03f40b56d792ee1a5ab0b79ee2b674fec4ac47d",
+    "after/turns/left90-head.png": "dcf13710312faee62ad863f3fe1cf0eb6b784ecc7d721b506f64d3023e8ff1e8",
+    "after/turns/left45-head.png": "2e9c5755a9563de99e115d57d55082c6731eebc42b1c1e701b3ff79cd2aa17c8",
+    "after/turns/right45-head.png": "f06255bd2191625546cf032a3d477439b3d14f2ed6742246bdca7a8a25de9497",
+    "after/turns/right90-head.png": "4331b3dbbcd149e49d76cb77cdd61a95393607f9e5c2d2a2930331adae4b1421",
+    "after/turns/left90-body.png": "a925a643dbc19d1ddf0bbd41b3d0eb2bb012c51fbb3c125a963383837afbf219",
+    "after/turns/right90-body.png": "9a32ba15bb2390c43a39834bfab380d89e3aadb9704eca12afd2f7515445fc0d",
+    "after/turns/right45-body.png": "3194c6d0970819bf371357eb4d0edb3513b9f1b51c7c550f6fd7da73a0d22dee",
+    "after/turns/left45-body.png": "ed4d75aa84542072c820b016986a2b5f538aad08185b035df24037a29e5540c3"
+  },
+  "frames": [
+    {
+      "name": "head--35",
+      "input": {
+        "ParamAngleX": -35
+      },
+      "renderedPose": {
+        "ParamAngleX": -24,
+        "ParamAngleY": 0,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "projection": {
+        "head": 0.3766303920292595,
+        "body": 1,
+        "headShift": 0,
+        "headTurn": -0.5723540666644288,
+        "bodyTurn": 0,
+        "mountX": 0,
+        "mountY": 0,
+        "neckX": 25.190270440987092,
+        "neckY": 14.148480891297721,
+        "neckTilt": -0.0008053368281211574
+      },
+      "file": "000-head--35.png"
+    },
+    {
+      "name": "head--34",
+      "input": {
+        "ParamAngleX": -34
+      },
+      "renderedPose": {
+        "ParamAngleX": -24,
+        "ParamAngleY": 0,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "projection": {
+        "head": 0.5360217158761474,
+        "body": 1,
+        "headShift": 0,
+        "headTurn": -0.5241851565909167,
+        "bodyTurn": 0,
+        "mountX": 0,
+        "mountY": 0,
+        "neckX": 28.02763606758174,
+        "neckY": 15.742128464218709,
+        "neckTilt": -0.0008960478444751371
+      },
+      "file": "001-head--34.png"
+    },
+    {
+      "name": "head--33",
+      "input": {
+        "ParamAngleX": -33
+      },
+      "renderedPose": {
+        "ParamAngleX": -24,
+        "ParamAngleY": 0,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "projection": {
+        "head": 0.692733651413648,
+        "body": 1,
+        "headShift": 0,
+        "headTurn": -0.4758148434090833,
+        "bodyTurn": 0,
+        "mountX": 0,
+        "mountY": 0,
+        "neckX": 30.87686524383468,
+        "neckY": 17.342439371939246,
+        "neckTilt": -0.0009871381403405103
+      },
+      "file": "002-head--33.png"
+    },
+    {
+      "name": "head--32",
+      "input": {
+        "ParamAngleX": -32
+      },
+      "renderedPose": {
+        "ParamAngleX": -24,
+        "ParamAngleY": 0,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "projection": {
+        "head": 0.8306920046301662,
+        "body": 1,
+        "headShift": 0,
+        "headTurn": -0.4276459333355711,
+        "bodyTurn": 0,
+        "mountX": 0,
+        "mountY": 0,
+        "neckX": 33.71423087042944,
+        "neckY": 18.93608694486012,
+        "neckTilt": -0.00107784915669449
+      },
+      "file": "003-head--32.png"
+    },
+    {
+      "name": "head--31",
+      "input": {
+        "ParamAngleX": -31
+      },
+      "renderedPose": {
+        "ParamAngleX": -24,
+        "ParamAngleY": 0,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "projection": {
+        "head": 0.9347931867584234,
+        "body": 1,
+        "headShift": 0,
+        "headTurn": -0.380081232587023,
+        "bodyTurn": 0,
+        "mountX": 0,
+        "mountY": 0,
+        "neckX": 36.51600584804944,
+        "neckY": 20.509744513382,
+        "neckTilt": -0.0011674223345155815
+      },
+      "file": "004-head--31.png"
+    },
+    {
+      "name": "head-31",
+      "input": {
+        "ParamAngleX": 31
+      },
+      "renderedPose": {
+        "ParamAngleX": 24,
+        "ParamAngleY": 0,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "projection": {
+        "head": 0.9347931867584234,
+        "body": 1,
+        "headShift": 0,
+        "headTurn": 0.380081232587023,
+        "bodyTurn": 0,
+        "mountX": 0,
+        "mountY": 0,
+        "neckX": -30.399807679598233,
+        "neckY": 20.510360333825385,
+        "neckTilt": 0.0011534835265455913
+      },
+      "file": "005-head-31.png"
+    },
+    {
+      "name": "head-32",
+      "input": {
+        "ParamAngleX": 32
+      },
+      "renderedPose": {
+        "ParamAngleX": 24,
+        "ParamAngleY": 0,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "projection": {
+        "head": 0.8306920046301662,
+        "body": 1,
+        "headShift": 0,
+        "headTurn": 0.4276459333355711,
+        "bodyTurn": 0,
+        "mountX": 0,
+        "mountY": 0,
+        "neckX": -28.067312147759928,
+        "neckY": 18.936655515056042,
+        "neckTilt": 0.0010649798359930233
+      },
+      "file": "006-head-32.png"
+    },
+    {
+      "name": "head-33",
+      "input": {
+        "ParamAngleX": 33
+      },
+      "renderedPose": {
+        "ParamAngleX": 24,
+        "ParamAngleY": 0,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "projection": {
+        "head": 0.692733651413648,
+        "body": 1,
+        "headShift": 0,
+        "headTurn": 0.4758148434090833,
+        "bodyTurn": 0,
+        "mountX": 0,
+        "mountY": 0,
+        "neckX": -25.705187173738747,
+        "neckY": 17.342960091672932,
+        "neckTilt": 0.0009753518924911343
+      },
+      "file": "007-head-33.png"
+    },
+    {
+      "name": "head-34",
+      "input": {
+        "ParamAngleX": 34
+      },
+      "renderedPose": {
+        "ParamAngleX": 24,
+        "ParamAngleY": 0,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "projection": {
+        "head": 0.5360217158761474,
+        "body": 1,
+        "headShift": 0,
+        "headTurn": 0.5241851565909167,
+        "bodyTurn": 0,
+        "mountX": 0,
+        "mountY": 0,
+        "neckX": -23.333185718989853,
+        "neckY": 15.742601133418603,
+        "neckTilt": 0.0008853491980069996
+      },
+      "file": "008-head-34.png"
+    },
+    {
+      "name": "head-35",
+      "input": {
+        "ParamAngleX": 35
+      },
+      "renderedPose": {
+        "ParamAngleX": 24,
+        "ParamAngleY": 0,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "projection": {
+        "head": 0.3766303920292595,
+        "body": 1,
+        "headShift": 0,
+        "headTurn": 0.5723540666644288,
+        "bodyTurn": 0,
+        "mountX": 0,
+        "mountY": 0,
+        "neckX": -20.971060744968668,
+        "neckY": 14.148905710035494,
+        "neckTilt": 0.0007957212545051107
+      },
+      "file": "009-head-35.png"
+    },
+    {
+      "name": "body--71",
+      "input": {
+        "ParamBodyAngleX": -7.8888888889
+      },
+      "renderedPose": {
+        "ParamAngleX": 0,
+        "ParamAngleY": 0,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": -7.8888888889,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "projection": {
+        "head": 1,
+        "body": 0,
+        "headShift": 0,
+        "headTurn": 0,
+        "bodyTurn": -1,
+        "mountX": 43.88109244450626,
+        "mountY": 10.68541412403062,
+        "neckX": 0,
+        "neckY": 0,
+        "neckTilt": 0
+      },
+      "file": "010-body--71.png"
+    },
+    {
+      "name": "body--70",
+      "input": {
+        "ParamBodyAngleX": -7.7777777778
+      },
+      "renderedPose": {
+        "ParamAngleX": 0,
+        "ParamAngleY": 0,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": -7.7777777778,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "projection": {
+        "head": 1,
+        "body": 0,
+        "headShift": 0,
+        "headTurn": 0,
+        "bodyTurn": -1,
+        "mountX": 43.2630488890125,
+        "mountY": 10.687112795269375,
+        "neckX": 0,
+        "neckY": 0,
+        "neckTilt": 0
+      },
+      "file": "011-body--70.png"
+    },
+    {
+      "name": "body--69",
+      "input": {
+        "ParamBodyAngleX": -7.6666666667
+      },
+      "renderedPose": {
+        "ParamAngleX": 0,
+        "ParamAngleY": 0,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": -7.6666666667,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "projection": {
+        "head": 1,
+        "body": 0,
+        "headShift": 0,
+        "headTurn": 0,
+        "bodyTurn": -1,
+        "mountX": 42.64500533351875,
+        "mountY": 10.688832024075069,
+        "neckX": 0,
+        "neckY": 0,
+        "neckTilt": 0
+      },
+      "file": "012-body--69.png"
+    },
+    {
+      "name": "body-69",
+      "input": {
+        "ParamBodyAngleX": 7.6666666667
+      },
+      "renderedPose": {
+        "ParamAngleX": 0,
+        "ParamAngleY": 0,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": 7.6666666667,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "projection": {
+        "head": 1,
+        "body": 0,
+        "headShift": 0,
+        "headTurn": 0,
+        "bodyTurn": 1,
+        "mountX": -42.64500534373998,
+        "mountY": 10.688832033275604,
+        "neckX": 0,
+        "neckY": 0,
+        "neckTilt": 0
+      },
+      "file": "013-body-69.png"
+    },
+    {
+      "name": "body-70",
+      "input": {
+        "ParamBodyAngleX": 7.7777777778
+      },
+      "renderedPose": {
+        "ParamAngleX": 0,
+        "ParamAngleY": 0,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": 7.7777777778,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "projection": {
+        "head": 1,
+        "body": 0,
+        "headShift": 0,
+        "headTurn": 0,
+        "bodyTurn": 1,
+        "mountX": -43.26304890120575,
+        "mountY": 10.68711280624498,
+        "neckX": 0,
+        "neckY": 0,
+        "neckTilt": 0
+      },
+      "file": "014-body-70.png"
+    },
+    {
+      "name": "body-71",
+      "input": {
+        "ParamBodyAngleX": 7.8888888889
+      },
+      "renderedPose": {
+        "ParamAngleX": 0,
+        "ParamAngleY": 0,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": 7.8888888889,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "projection": {
+        "head": 1,
+        "body": 0,
+        "headShift": 0,
+        "headTurn": 0,
+        "bodyTurn": 1,
+        "mountX": -43.88109245821385,
+        "mountY": 10.68541413636936,
+        "neckX": 0,
+        "neckY": 0,
+        "neckTilt": 0
+      },
+      "file": "015-body-71.png"
+    },
+    {
+      "name": "opposing-left",
+      "input": {
+        "ParamAngleX": -33,
+        "ParamBodyAngleX": 7.7777777778,
+        "ParamBodyAngleZ": 5,
+        "ParamShoulderLeft": 0.75,
+        "ParamShoulderRight": -0.4
+      },
+      "renderedPose": {
+        "ParamAngleX": -23.52980822559966,
+        "ParamAngleY": 0,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": 6.264120538899665,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 5,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0.75,
+        "ParamShoulderRight": -0.4
+      },
+      "projection": {
+        "head": 1,
+        "body": 0,
+        "headShift": 0,
+        "headTurn": -0.1877650532197499,
+        "bodyTurn": 1,
+        "mountX": -44.753183680231494,
+        "mountY": 16.851713297878334,
+        "neckX": 0,
+        "neckY": 0,
+        "neckTilt": 0
+      },
+      "file": "016-opposing-left.png"
+    },
+    {
+      "name": "opposing-right",
+      "input": {
+        "ParamAngleX": 33,
+        "ParamBodyAngleX": -7.7777777778,
+        "ParamBodyAngleZ": -5,
+        "ParamShoulderLeft": -0.4,
+        "ParamShoulderRight": 0.75
+      },
+      "renderedPose": {
+        "ParamAngleX": 23.52980822559966,
+        "ParamAngleY": 0,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": -6.264120538899665,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": -5,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": -0.4,
+        "ParamShoulderRight": 0.75
+      },
+      "projection": {
+        "head": 1,
+        "body": 0,
+        "headShift": 0,
+        "headTurn": 0.1877650532197499,
+        "bodyTurn": -1,
+        "mountX": 44.753183680231494,
+        "mountY": 16.851713297878334,
+        "neckX": 0,
+        "neckY": 0,
+        "neckTilt": 0
+      },
+      "file": "017-opposing-right.png"
+    },
+    {
+      "name": "head-rolling-left",
+      "input": {
+        "ParamAngleX": -33,
+        "ParamAngleY": -15,
+        "ParamAngleZ": -15,
+        "ParamEyeLOpen": 0,
+        "ParamEyeROpen": 0
+      },
+      "renderedPose": {
+        "ParamAngleX": -24,
+        "ParamAngleY": -15,
+        "ParamAngleZ": -15,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 0,
+        "ParamEyeROpen": 0,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "projection": {
+        "head": 0.692733651413648,
+        "body": 1,
+        "headShift": 0,
+        "headTurn": -0.4758148434090833,
+        "bodyTurn": 0,
+        "mountX": 0,
+        "mountY": 0,
+        "neckX": 49.97259140863842,
+        "neckY": 31.043634721988845,
+        "neckTilt": -0.2140529146934204
+      },
+      "file": "018-head-rolling-left.png"
+    },
+    {
+      "name": "head-rolling-right",
+      "input": {
+        "ParamAngleX": 33,
+        "ParamAngleY": 15,
+        "ParamAngleZ": 15,
+        "ParamEyeLOpen": 0,
+        "ParamEyeROpen": 0
+      },
+      "renderedPose": {
+        "ParamAngleX": 24,
+        "ParamAngleY": 15,
+        "ParamAngleZ": 15,
+        "ParamBodyAngleX": 0,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 0,
+        "ParamEyeLOpen": 0,
+        "ParamEyeROpen": 0,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0,
+        "ParamShoulderRight": 0
+      },
+      "projection": {
+        "head": 0.692733651413648,
+        "body": 1,
+        "headShift": 0,
+        "headTurn": 0.4758148434090833,
+        "bodyTurn": 0,
+        "mountX": 0,
+        "mountY": 0,
+        "neckX": -33.989097990609814,
+        "neckY": 11.439040403609068,
+        "neckTilt": 0.1491701321849322
+      },
+      "file": "019-head-rolling-right.png"
+    },
+    {
+      "name": "body-cuffs-left",
+      "input": {
+        "ParamAngleX": 55,
+        "ParamBodyAngleX": -3.3333333333,
+        "ParamBodyAngleZ": 5,
+        "ParamShoulderLeft": 0.75,
+        "ParamShoulderRight": -0.4
+      },
+      "renderedPose": {
+        "ParamAngleX": 24,
+        "ParamAngleY": 0,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": -2.8921435611290764,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": 5,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": 0.75,
+        "ParamShoulderRight": -0.4
+      },
+      "projection": {
+        "head": 0,
+        "body": 0.954563729383825,
+        "headShift": 0,
+        "headTurn": 1,
+        "bodyTurn": -0.36792081483165057,
+        "mountX": 0.2649630704248729,
+        "mountY": 0.7645212102358698,
+        "neckX": 1.582054616160213,
+        "neckY": -0.5463363839625544,
+        "neckTilt": 0
+      },
+      "file": "020-body-cuffs-left.png"
+    },
+    {
+      "name": "body-cuffs-right",
+      "input": {
+        "ParamAngleX": -55,
+        "ParamBodyAngleX": 3.3333333333,
+        "ParamBodyAngleZ": -5,
+        "ParamShoulderLeft": -0.4,
+        "ParamShoulderRight": 0.75
+      },
+      "renderedPose": {
+        "ParamAngleX": -24,
+        "ParamAngleY": 0,
+        "ParamAngleZ": 0,
+        "ParamBodyAngleX": 2.8921435611290764,
+        "ParamBodyAngleY": 0,
+        "ParamBodyAngleZ": -5,
+        "ParamEyeLOpen": 1,
+        "ParamEyeROpen": 1,
+        "ParamEyeLSmile": 0,
+        "ParamEyeRSmile": 0,
+        "ParamEyeBallX": 0,
+        "ParamEyeBallY": 0,
+        "ParamBrowLY": 0,
+        "ParamBrowRY": 0,
+        "ParamMouthOpenY": 0,
+        "ParamMouthForm": 0,
+        "ParamShoulderLeft": -0.4,
+        "ParamShoulderRight": 0.75
+      },
+      "projection": {
+        "head": 0,
+        "body": 0.954563729383825,
+        "headShift": 0,
+        "headTurn": -1,
+        "bodyTurn": 0.36792081483165057,
+        "mountX": -0.2649630704248729,
+        "mountY": 0.7645212102358698,
+        "neckX": -1.582054616160213,
+        "neckY": -0.5463363839625544,
+        "neckTilt": 0
+      },
+      "file": "021-body-cuffs-right.png"
+    }
+  ],
+  "errors": [],
+  "webgl": {
+    "error": 0,
+    "shaders": [
+      {
+        "action": "link",
+        "status": true,
+        "log": ""
+      },
+      {
+        "action": "link",
+        "status": true,
+        "log": ""
+      },
+      {
+        "action": "link",
+        "status": true,
+        "log": ""
+      },
+      {
+        "action": "link",
+        "status": true,
+        "log": ""
+      },
+      {
+        "action": "compile",
+        "status": true,
+        "log": ""
+      },
+      {
+        "action": "compile",
+        "status": true,
+        "log": ""
+      },
+      {
+        "action": "link",
+        "status": true,
+        "log": ""
+      },
+      {
+        "action": "link",
+        "status": true,
+        "log": ""
+      },
+      {
+        "action": "compile",
+        "status": true,
+        "log": ""
+      },
+      {
+        "action": "compile",
+        "status": true,
+        "log": ""
+      },
+      {
+        "action": "link",
+        "status": true,
+        "log": ""
+      },
+      {
+        "action": "link",
+        "status": true,
+        "log": ""
+      },
+      {
+        "action": "compile",
+        "status": true,
+        "log": ""
+      },
+      {
+        "action": "compile",
+        "status": true,
+        "log": ""
+      },
+      {
+        "action": "link",
+        "status": true,
+        "log": ""
+      },
+      {
+        "action": "link",
+        "status": true,
+        "log": ""
+      }
+    ]
+  }
+}

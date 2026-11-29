@@ -40,6 +40,7 @@ const summary = { viewerVersion: health.viewerVersion, elapsedSeconds: (Date.now
   fetchErrors: errors.length };
 const result = { scope: "Installed OBS browser source. Frame time ends at software submission. Camera polls contain timing values only.", scene,
   startedAt: new Date(start).toISOString(), summary, windows: observations, cameraPolls, errors };
-await writeFile(new URL(reports[scene], import.meta.url), JSON.stringify(result, null, 2));
+const destination = process.argv[4] ?? new URL(reports[scene], import.meta.url);
+await writeFile(destination, JSON.stringify(result, null, 2));
 console.log(JSON.stringify(summary));
 if (!windows.size) process.exitCode = 1;

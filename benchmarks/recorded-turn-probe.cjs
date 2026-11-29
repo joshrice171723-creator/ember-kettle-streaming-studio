@@ -54,6 +54,11 @@ async function main() {
       }
       probes.push({ name: "opposing-left", pose: { ParamAngleX: -45, ParamBodyAngleX: 5, ParamBodyAngleZ: 5, ParamShoulderLeft: .75, ParamShoulderRight: -.4 } });
       probes.push({ name: "opposing-right", pose: { ParamAngleX: 45, ParamBodyAngleX: -5, ParamBodyAngleZ: -5, ParamShoulderLeft: -.4, ParamShoulderRight: .75 } });
+    } else if (mode === "head-sweep") {
+      for (const sign of [-1, 1]) for (let magnitude = 25; magnitude <= 44; magnitude++) {
+        const yaw = sign * magnitude;
+        probes.push({ name: "head-" + yaw, pose: { ParamAngleX: yaw } });
+      }
     } else {
       const config = JSON.parse(await fs.readFile(process.env.EMBER_PROBE_INPUT, "utf8"));
       probes.push(...config);

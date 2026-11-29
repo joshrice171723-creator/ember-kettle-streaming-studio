@@ -1,0 +1,4 @@
+[
+  {"name":"body-cuffs-left","pose":{"ParamAngleX":55,"ParamBodyAngleX":-3.3333333333,"ParamBodyAngleZ":5,"ParamShoulderLeft":0.75,"ParamShoulderRight":-0.4}},
+  {"name":"body-cuffs-right","pose":{"ParamAngleX":-55,"ParamBodyAngleX":3.3333333333,"ParamBodyAngleZ":-5,"ParamShoulderLeft":-0.4,"ParamShoulderRight":0.75}}
+]

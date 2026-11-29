@@ -1,0 +1,534 @@
+{
+  "generatedAtUtc": "2026-11-29T05:41:36.775Z",
+  "repeatCommand": "node benchmarks/rig-replay.mjs",
+  "scope": "Deterministic generated face controls through actual mapping, microphone mixing, 60 Hz response filtering and Cubism geometry.",
+  "limitations": [
+    "Timing starts when a synthetic face control reaches the application. It excludes webcam exposure, inference, transport and display.",
+    "The replay does not establish accuracy on a person's speech, visible artwork quality, physical latency or OBS and gameplay performance.",
+    "Geometry displacement shows parameter response at fixed physics and breathing time. Different artwork and mesh counts prevent interpreting pixel magnitudes as quality scores.",
+    "Cross-rig replay counts use Cubism's normalized parameter readback. They do not score the rendered eye or lip contours.",
+    "Ember uses its web runtime deformer. Hiyori uses native keyed parameters with each model's parameter ranges.",
+    "Common input minima and maxima map linearly to native minima and maxima. This covers Hiyori's mouth-form range of -2 to +1.",
+    "Head geometry probes use a shared front-view range of -30 to +30. Ember applies its configured 24-degree soft cap. Full-profile artwork has a separate test.",
+    "Native side profile transitions require the separate rendered continuity test."
+  ],
+  "protocol": {
+    "outputHz": 60,
+    "mouthThresholds": {
+      "open": 0.2,
+      "closed": 0.05
+    },
+    "mouthCycle": "100 ms open, then 100 ms lips closed with a lowered jaw and voice level 0.55. Repeat 20 times.",
+    "eyeCycle": "100 ms open, then 100 ms closed. Repeat 20 times on each eye independently.",
+    "silence": "10 seconds with closed lips, resting jaw and zero voice.",
+    "referenceSource": "https://github.com/Live2D/CubismWebSamples/tree/develop/Samples/Resources/Hiyori"
+  },
+  "revisions": {
+    "baselineTrackingSha256": "36472ecbf3e42e77d1666ef636d3f15fd2c23e98253d0ff7e5567dac49ac8904",
+    "currentTrackingSha256": "36472ecbf3e42e77d1666ef636d3f15fd2c23e98253d0ff7e5567dac49ac8904",
+    "currentDeformSha256": "f4cef763a85f403be2be870efca6821550cb096bbf32ffea04febe9ae05c1b90"
+  },
+  "baselineSignals": {
+    "frames": 1530,
+    "mouthOpenings": {
+      "intended": 20,
+      "reachedThreshold": 20,
+      "medianMs": 16.667,
+      "p95Ms": 16.667
+    },
+    "mouthClosuresWithVoiceAndLoweredJaw": {
+      "intended": 20,
+      "reachedThreshold": 20,
+      "medianMs": 33.333,
+      "p95Ms": 33.333
+    },
+    "independentBlinks": {
+      "intendedPerEye": 20,
+      "totalIntended": 40,
+      "detected": 40,
+      "unwantedOtherEyeClosures": 0
+    },
+    "tenSecondSilence": {
+      "frames": 600,
+      "falseMouthOpenFrames": 0
+    },
+    "smallLipOpening": 0.005,
+    "vowelForm": {
+      "rounded": -1,
+      "wide": 1
+    },
+    "gaze": [
+      {
+        "direction": "left",
+        "output": -1,
+        "correct": true
+      },
+      {
+        "direction": "right",
+        "output": 1,
+        "correct": true
+      },
+      {
+        "direction": "up",
+        "output": 1,
+        "correct": true
+      },
+      {
+        "direction": "down",
+        "output": -1,
+        "correct": true
+      }
+    ],
+    "turns": [
+      {
+        "yaw": -20,
+        "pitch": 0,
+        "roll": 0,
+        "mapped": [
+          23,
+          0,
+          0
+        ]
+      },
+      {
+        "yaw": 20,
+        "pitch": 0,
+        "roll": 0,
+        "mapped": [
+          -23,
+          0,
+          0
+        ]
+      },
+      {
+        "yaw": 0,
+        "pitch": -20,
+        "roll": 0,
+        "mapped": [
+          0,
+          23,
+          0
+        ]
+      },
+      {
+        "yaw": 0,
+        "pitch": 20,
+        "roll": 0,
+        "mapped": [
+          0,
+          -23,
+          0
+        ]
+      },
+      {
+        "yaw": 0,
+        "pitch": 0,
+        "roll": -20,
+        "mapped": [
+          0,
+          0,
+          -20
+        ]
+      },
+      {
+        "yaw": 0,
+        "pitch": 0,
+        "roll": 20,
+        "mapped": [
+          0,
+          0,
+          20
+        ]
+      }
+    ],
+    "microphoneFallback": {
+      "closedCameraWithVoice": 0,
+      "missingCameraWithVoice": 0.396
+    }
+  },
+  "currentSignals": {
+    "frames": 1530,
+    "mouthOpenings": {
+      "intended": 20,
+      "reachedThreshold": 20,
+      "medianMs": 16.667,
+      "p95Ms": 16.667
+    },
+    "mouthClosuresWithVoiceAndLoweredJaw": {
+      "intended": 20,
+      "reachedThreshold": 20,
+      "medianMs": 33.333,
+      "p95Ms": 33.333
+    },
+    "independentBlinks": {
+      "intendedPerEye": 20,
+      "totalIntended": 40,
+      "detected": 40,
+      "unwantedOtherEyeClosures": 0
+    },
+    "tenSecondSilence": {
+      "frames": 600,
+      "falseMouthOpenFrames": 0
+    },
+    "smallLipOpening": 0.005,
+    "vowelForm": {
+      "rounded": -1,
+      "wide": 1
+    },
+    "gaze": [
+      {
+        "direction": "left",
+        "output": -1,
+        "correct": true
+      },
+      {
+        "direction": "right",
+        "output": 1,
+        "correct": true
+      },
+      {
+        "direction": "up",
+        "output": 1,
+        "correct": true
+      },
+      {
+        "direction": "down",
+        "output": -1,
+        "correct": true
+      }
+    ],
+    "turns": [
+      {
+        "yaw": -20,
+        "pitch": 0,
+        "roll": 0,
+        "mapped": [
+          23,
+          0,
+          0
+        ]
+      },
+      {
+        "yaw": 20,
+        "pitch": 0,
+        "roll": 0,
+        "mapped": [
+          -23,
+          0,
+          0
+        ]
+      },
+      {
+        "yaw": 0,
+        "pitch": -20,
+        "roll": 0,
+        "mapped": [
+          0,
+          23,
+          0
+        ]
+      },
+      {
+        "yaw": 0,
+        "pitch": 20,
+        "roll": 0,
+        "mapped": [
+          0,
+          -23,
+          0
+        ]
+      },
+      {
+        "yaw": 0,
+        "pitch": 0,
+        "roll": -20,
+        "mapped": [
+          0,
+          0,
+          -20
+        ]
+      },
+      {
+        "yaw": 0,
+        "pitch": 0,
+        "roll": 20,
+        "mapped": [
+          0,
+          0,
+          20
+        ]
+      }
+    ],
+    "microphoneFallback": {
+      "closedCameraWithVoice": 0,
+      "missingCameraWithVoice": 0.396
+    }
+  },
+  "rigs": {
+    "ember": {
+      "manifest": "Ember Kettle.model3.json",
+      "mocSha256": "357023e85a4c808ad3ce654affed34efbf679703e1264600a5da0e039934ca04",
+      "drawables": 33,
+      "nativeMouthParameters": [
+        {
+          "id": "ParamMouthForm",
+          "keys": 0,
+          "min": -1,
+          "max": 1,
+          "default": 0
+        },
+        {
+          "id": "ParamMouthOpenY",
+          "keys": 2,
+          "min": 0,
+          "max": 1,
+          "default": 0
+        }
+      ],
+      "usesEmberRuntimeDeformer": true,
+      "normalizedParameterPlayback": {
+        "mouthClosures": 20,
+        "mouthOpenings": 20,
+        "independentBlinks": 40,
+        "modelUpdates": 1320,
+        "silenceFinalMouth": 0
+      },
+      "roundedVersusWide": {
+        "comparedVertices": 841,
+        "rmsPx": 4.099,
+        "maxPx": 36.712,
+        "changedOpacities": 1
+      },
+      "geometry": [
+        {
+          "name": "mouth open",
+          "comparedVertices": 854,
+          "rmsPx": 2.267,
+          "maxPx": 27.979,
+          "changedOpacities": 5
+        },
+        {
+          "name": "left blink",
+          "comparedVertices": 838,
+          "rmsPx": 6.533,
+          "maxPx": 58.548,
+          "changedOpacities": 0
+        },
+        {
+          "name": "right blink",
+          "comparedVertices": 838,
+          "rmsPx": 2.704,
+          "maxPx": 27.28,
+          "changedOpacities": 0
+        },
+        {
+          "name": "gaze left",
+          "comparedVertices": 838,
+          "rmsPx": 4.207,
+          "maxPx": 15.467,
+          "changedOpacities": 0
+        },
+        {
+          "name": "gaze right",
+          "comparedVertices": 838,
+          "rmsPx": 4.207,
+          "maxPx": 15.467,
+          "changedOpacities": 0
+        },
+        {
+          "name": "gaze down",
+          "comparedVertices": 838,
+          "rmsPx": 0.769,
+          "maxPx": 2.826,
+          "changedOpacities": 0
+        },
+        {
+          "name": "gaze up",
+          "comparedVertices": 838,
+          "rmsPx": 0.769,
+          "maxPx": 2.826,
+          "changedOpacities": 0
+        },
+        {
+          "name": "yaw left",
+          "comparedVertices": 838,
+          "rmsPx": 37.118,
+          "maxPx": 77.23,
+          "changedOpacities": 0
+        },
+        {
+          "name": "yaw right",
+          "comparedVertices": 838,
+          "rmsPx": 37.326,
+          "maxPx": 77.291,
+          "changedOpacities": 0
+        },
+        {
+          "name": "pitch down",
+          "comparedVertices": 838,
+          "rmsPx": 37.268,
+          "maxPx": 74.15,
+          "changedOpacities": 0
+        },
+        {
+          "name": "pitch up",
+          "comparedVertices": 838,
+          "rmsPx": 25.946,
+          "maxPx": 53.729,
+          "changedOpacities": 0
+        },
+        {
+          "name": "roll left",
+          "comparedVertices": 838,
+          "rmsPx": 77.995,
+          "maxPx": 182.565,
+          "changedOpacities": 0
+        },
+        {
+          "name": "roll right",
+          "comparedVertices": 838,
+          "rmsPx": 78.19,
+          "maxPx": 183.334,
+          "changedOpacities": 0
+        }
+      ],
+      "responsiveScenarios": 13,
+      "scenarioCount": 13
+    },
+    "hiyori": {
+      "manifest": "Hiyori.model3.json",
+      "mocSha256": "0323f5f377b9afef54318be09e9b4eea2a8cb266190ff9d2f843f95ecb77716c",
+      "drawables": 134,
+      "nativeMouthParameters": [
+        {
+          "id": "ParamMouthForm",
+          "keys": 4,
+          "min": -2,
+          "max": 1,
+          "default": 1
+        },
+        {
+          "id": "ParamMouthOpenY",
+          "keys": 2,
+          "min": 0,
+          "max": 1,
+          "default": 0
+        }
+      ],
+      "usesEmberRuntimeDeformer": false,
+      "normalizedParameterPlayback": {
+        "mouthClosures": 20,
+        "mouthOpenings": 20,
+        "independentBlinks": 40,
+        "modelUpdates": 1320,
+        "silenceFinalMouth": 0
+      },
+      "roundedVersusWide": {
+        "comparedVertices": 2780,
+        "rmsPx": 1.369,
+        "maxPx": 13.64,
+        "changedOpacities": 1
+      },
+      "geometry": [
+        {
+          "name": "mouth open",
+          "comparedVertices": 2765,
+          "rmsPx": 1.662,
+          "maxPx": 17.782,
+          "changedOpacities": 0
+        },
+        {
+          "name": "left blink",
+          "comparedVertices": 2765,
+          "rmsPx": 20.427,
+          "maxPx": 110.856,
+          "changedOpacities": 0
+        },
+        {
+          "name": "right blink",
+          "comparedVertices": 2765,
+          "rmsPx": 21.272,
+          "maxPx": 121.219,
+          "changedOpacities": 0
+        },
+        {
+          "name": "gaze left",
+          "comparedVertices": 2765,
+          "rmsPx": 1.46,
+          "maxPx": 12.667,
+          "changedOpacities": 0
+        },
+        {
+          "name": "gaze right",
+          "comparedVertices": 2765,
+          "rmsPx": 1.907,
+          "maxPx": 15.334,
+          "changedOpacities": 0
+        },
+        {
+          "name": "gaze down",
+          "comparedVertices": 2765,
+          "rmsPx": 1.178,
+          "maxPx": 8,
+          "changedOpacities": 0
+        },
+        {
+          "name": "gaze up",
+          "comparedVertices": 2765,
+          "rmsPx": 1.375,
+          "maxPx": 9.333,
+          "changedOpacities": 0
+        },
+        {
+          "name": "yaw left",
+          "comparedVertices": 2765,
+          "rmsPx": 16.334,
+          "maxPx": 61.403,
+          "changedOpacities": 0
+        },
+        {
+          "name": "yaw right",
+          "comparedVertices": 2765,
+          "rmsPx": 16.65,
+          "maxPx": 51.525,
+          "changedOpacities": 0
+        },
+        {
+          "name": "pitch down",
+          "comparedVertices": 2765,
+          "rmsPx": 10.399,
+          "maxPx": 24.222,
+          "changedOpacities": 0
+        },
+        {
+          "name": "pitch up",
+          "comparedVertices": 2765,
+          "rmsPx": 10.907,
+          "maxPx": 23.778,
+          "changedOpacities": 0
+        },
+        {
+          "name": "roll left",
+          "comparedVertices": 2765,
+          "rmsPx": 31.166,
+          "maxPx": 87.387,
+          "changedOpacities": 0
+        },
+        {
+          "name": "roll right",
+          "comparedVertices": 2765,
+          "rmsPx": 31.313,
+          "maxPx": 87.387,
+          "changedOpacities": 0
+        }
+      ],
+      "responsiveScenarios": 13,
+      "scenarioCount": 13
+    }
+  },
+  "elapsedWallMs": 10570.365,
+  "acceptance": {
+    "deterministicSignalsPassed": true,
+    "physicalAndVisualAcceptance": "Unmeasured by this replay"
+  }
+}

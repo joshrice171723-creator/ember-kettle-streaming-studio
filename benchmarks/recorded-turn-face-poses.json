@@ -1,0 +1,6 @@
+[
+  {"name":"head--33","pose":{"ParamAngleX":-33}},
+  {"name":"head-33","pose":{"ParamAngleX":33}},
+  {"name":"head-rolling-left","pose":{"ParamAngleX":-33,"ParamAngleY":-15,"ParamAngleZ":-15,"ParamEyeLOpen":0,"ParamEyeROpen":0}},
+  {"name":"head-rolling-right","pose":{"ParamAngleX":33,"ParamAngleY":15,"ParamAngleZ":15,"ParamEyeLOpen":0,"ParamEyeROpen":0}}
+]

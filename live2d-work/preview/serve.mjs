@@ -60,8 +60,9 @@ const cameraOperations = new Map([
 ]);
 
 const viewerHash = createHash("sha256");
+const modelAssets = [...assets.keys()].filter(name => name.startsWith("/turns/") || name.startsWith("/model/"));
 for (const name of ["/preview.mjs", "/profiles.mjs", "/deform.mjs", "/registration.mjs", "/turn-surface.mjs", "/articulation.mjs",
-  "/frame-report.mjs", "/tracking.mjs", ...Array.from(assets.keys()).filter(name => name.startsWith("/turns/"))]) {
+  "/frame-report.mjs", "/tracking.mjs", ...modelAssets]) {
   viewerHash.update(await readFile(assets.get(name)[0]));
 }
 for (const file of ["camera.mjs", "capture.py", "speech.py", "output-size.mjs"]) viewerHash.update(await readFile(join(preview, file)));

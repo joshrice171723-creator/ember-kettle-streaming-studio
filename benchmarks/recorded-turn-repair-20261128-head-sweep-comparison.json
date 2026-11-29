@@ -1,0 +1,513 @@
+{
+  "area": {
+    "left": 450,
+    "top": 45,
+    "width": 380,
+    "height": 280
+  },
+  "stepDegrees": 1,
+  "minimumMagnitude": 25,
+  "maximumMagnitude": 44,
+  "variants": {
+    "before": {
+      "negative": {
+        "samples": [
+          {
+            "from": -25,
+            "to": -26,
+            "meanAbsoluteRgb": 2.1412,
+            "changedPixels16": 5436
+          },
+          {
+            "from": -26,
+            "to": -27,
+            "meanAbsoluteRgb": 2.1227,
+            "changedPixels16": 5429
+          },
+          {
+            "from": -27,
+            "to": -28,
+            "meanAbsoluteRgb": 2.1048,
+            "changedPixels16": 5392
+          },
+          {
+            "from": -28,
+            "to": -29,
+            "meanAbsoluteRgb": 2.0744,
+            "changedPixels16": 5325
+          },
+          {
+            "from": -29,
+            "to": -30,
+            "meanAbsoluteRgb": 1.9445,
+            "changedPixels16": 4920
+          },
+          {
+            "from": -30,
+            "to": -31,
+            "meanAbsoluteRgb": 2.1309,
+            "changedPixels16": 5401
+          },
+          {
+            "from": -31,
+            "to": -32,
+            "meanAbsoluteRgb": 2.5217,
+            "changedPixels16": 6516
+          },
+          {
+            "from": -32,
+            "to": -33,
+            "meanAbsoluteRgb": 4.8417,
+            "changedPixels16": 12493
+          },
+          {
+            "from": -33,
+            "to": -34,
+            "meanAbsoluteRgb": 6.6351,
+            "changedPixels16": 14748
+          },
+          {
+            "from": -34,
+            "to": -35,
+            "meanAbsoluteRgb": 6.207,
+            "changedPixels16": 15636
+          },
+          {
+            "from": -35,
+            "to": -36,
+            "meanAbsoluteRgb": 4.8834,
+            "changedPixels16": 14377
+          },
+          {
+            "from": -36,
+            "to": -37,
+            "meanAbsoluteRgb": 3.6109,
+            "changedPixels16": 9719
+          },
+          {
+            "from": -37,
+            "to": -38,
+            "meanAbsoluteRgb": 3.1257,
+            "changedPixels16": 8023
+          },
+          {
+            "from": -38,
+            "to": -39,
+            "meanAbsoluteRgb": 2.774,
+            "changedPixels16": 6999
+          },
+          {
+            "from": -39,
+            "to": -40,
+            "meanAbsoluteRgb": 2.5976,
+            "changedPixels16": 6532
+          },
+          {
+            "from": -40,
+            "to": -41,
+            "meanAbsoluteRgb": 2.4692,
+            "changedPixels16": 6093
+          },
+          {
+            "from": -41,
+            "to": -42,
+            "meanAbsoluteRgb": 2.3247,
+            "changedPixels16": 5750
+          },
+          {
+            "from": -42,
+            "to": -43,
+            "meanAbsoluteRgb": 2.144,
+            "changedPixels16": 5151
+          },
+          {
+            "from": -43,
+            "to": -44,
+            "meanAbsoluteRgb": 1.946,
+            "changedPixels16": 4679
+          }
+        ],
+        "peak": {
+          "from": -33,
+          "to": -34,
+          "meanAbsoluteRgb": 6.6351,
+          "changedPixels16": 14748
+        }
+      },
+      "positive": {
+        "samples": [
+          {
+            "from": 25,
+            "to": 26,
+            "meanAbsoluteRgb": 2.0889,
+            "changedPixels16": 5255
+          },
+          {
+            "from": 26,
+            "to": 27,
+            "meanAbsoluteRgb": 2.0291,
+            "changedPixels16": 5083
+          },
+          {
+            "from": 27,
+            "to": 28,
+            "meanAbsoluteRgb": 2.0011,
+            "changedPixels16": 5033
+          },
+          {
+            "from": 28,
+            "to": 29,
+            "meanAbsoluteRgb": 1.9242,
+            "changedPixels16": 4784
+          },
+          {
+            "from": 29,
+            "to": 30,
+            "meanAbsoluteRgb": 2.1741,
+            "changedPixels16": 5194
+          },
+          {
+            "from": 30,
+            "to": 31,
+            "meanAbsoluteRgb": 1.9336,
+            "changedPixels16": 4744
+          },
+          {
+            "from": 31,
+            "to": 32,
+            "meanAbsoluteRgb": 2.1859,
+            "changedPixels16": 5534
+          },
+          {
+            "from": 32,
+            "to": 33,
+            "meanAbsoluteRgb": 3.604,
+            "changedPixels16": 10530
+          },
+          {
+            "from": 33,
+            "to": 34,
+            "meanAbsoluteRgb": 6.5156,
+            "changedPixels16": 14032
+          },
+          {
+            "from": 34,
+            "to": 35,
+            "meanAbsoluteRgb": 6.1249,
+            "changedPixels16": 14489
+          },
+          {
+            "from": 35,
+            "to": 36,
+            "meanAbsoluteRgb": 4.6094,
+            "changedPixels16": 13404
+          },
+          {
+            "from": 36,
+            "to": 37,
+            "meanAbsoluteRgb": 3.385,
+            "changedPixels16": 8888
+          },
+          {
+            "from": 37,
+            "to": 38,
+            "meanAbsoluteRgb": 3.0798,
+            "changedPixels16": 7721
+          },
+          {
+            "from": 38,
+            "to": 39,
+            "meanAbsoluteRgb": 2.6871,
+            "changedPixels16": 6592
+          },
+          {
+            "from": 39,
+            "to": 40,
+            "meanAbsoluteRgb": 2.4906,
+            "changedPixels16": 5991
+          },
+          {
+            "from": 40,
+            "to": 41,
+            "meanAbsoluteRgb": 2.3664,
+            "changedPixels16": 5747
+          },
+          {
+            "from": 41,
+            "to": 42,
+            "meanAbsoluteRgb": 2.2337,
+            "changedPixels16": 5304
+          },
+          {
+            "from": 42,
+            "to": 43,
+            "meanAbsoluteRgb": 2.0486,
+            "changedPixels16": 4820
+          },
+          {
+            "from": 43,
+            "to": 44,
+            "meanAbsoluteRgb": 1.878,
+            "changedPixels16": 4304
+          }
+        ],
+        "peak": {
+          "from": 33,
+          "to": 34,
+          "meanAbsoluteRgb": 6.5156,
+          "changedPixels16": 14032
+        }
+      }
+    },
+    "after": {
+      "negative": {
+        "samples": [
+          {
+            "from": -25,
+            "to": -26,
+            "meanAbsoluteRgb": 3.4107,
+            "changedPixels16": 8607
+          },
+          {
+            "from": -26,
+            "to": -27,
+            "meanAbsoluteRgb": 3.4776,
+            "changedPixels16": 8765
+          },
+          {
+            "from": -27,
+            "to": -28,
+            "meanAbsoluteRgb": 3.3871,
+            "changedPixels16": 8596
+          },
+          {
+            "from": -28,
+            "to": -29,
+            "meanAbsoluteRgb": 3.2899,
+            "changedPixels16": 8312
+          },
+          {
+            "from": -29,
+            "to": -30,
+            "meanAbsoluteRgb": 3.4369,
+            "changedPixels16": 8717
+          },
+          {
+            "from": -30,
+            "to": -31,
+            "meanAbsoluteRgb": 3.6933,
+            "changedPixels16": 9506
+          },
+          {
+            "from": -31,
+            "to": -32,
+            "meanAbsoluteRgb": 4.53,
+            "changedPixels16": 12279
+          },
+          {
+            "from": -32,
+            "to": -33,
+            "meanAbsoluteRgb": 7.0736,
+            "changedPixels16": 14485
+          },
+          {
+            "from": -33,
+            "to": -34,
+            "meanAbsoluteRgb": 5.6208,
+            "changedPixels16": 13802
+          },
+          {
+            "from": -34,
+            "to": -35,
+            "meanAbsoluteRgb": 6.0125,
+            "changedPixels16": 14773
+          },
+          {
+            "from": -35,
+            "to": -36,
+            "meanAbsoluteRgb": 5.6272,
+            "changedPixels16": 14109
+          },
+          {
+            "from": -36,
+            "to": -37,
+            "meanAbsoluteRgb": 5.024,
+            "changedPixels16": 13657
+          },
+          {
+            "from": -37,
+            "to": -38,
+            "meanAbsoluteRgb": 4.507,
+            "changedPixels16": 11499
+          },
+          {
+            "from": -38,
+            "to": -39,
+            "meanAbsoluteRgb": 4.2411,
+            "changedPixels16": 10403
+          },
+          {
+            "from": -39,
+            "to": -40,
+            "meanAbsoluteRgb": 3.9769,
+            "changedPixels16": 9831
+          },
+          {
+            "from": -40,
+            "to": -41,
+            "meanAbsoluteRgb": 3.7025,
+            "changedPixels16": 9055
+          },
+          {
+            "from": -41,
+            "to": -42,
+            "meanAbsoluteRgb": 3.4959,
+            "changedPixels16": 8645
+          },
+          {
+            "from": -42,
+            "to": -43,
+            "meanAbsoluteRgb": 3.3051,
+            "changedPixels16": 8136
+          },
+          {
+            "from": -43,
+            "to": -44,
+            "meanAbsoluteRgb": 3.0127,
+            "changedPixels16": 7388
+          }
+        ],
+        "peak": {
+          "from": -32,
+          "to": -33,
+          "meanAbsoluteRgb": 7.0736,
+          "changedPixels16": 14485
+        }
+      },
+      "positive": {
+        "samples": [
+          {
+            "from": 25,
+            "to": 26,
+            "meanAbsoluteRgb": 3.2766,
+            "changedPixels16": 8275
+          },
+          {
+            "from": 26,
+            "to": 27,
+            "meanAbsoluteRgb": 3.5331,
+            "changedPixels16": 8803
+          },
+          {
+            "from": 27,
+            "to": 28,
+            "meanAbsoluteRgb": 3.2532,
+            "changedPixels16": 8201
+          },
+          {
+            "from": 28,
+            "to": 29,
+            "meanAbsoluteRgb": 3.1246,
+            "changedPixels16": 7900
+          },
+          {
+            "from": 29,
+            "to": 30,
+            "meanAbsoluteRgb": 3.1877,
+            "changedPixels16": 7936
+          },
+          {
+            "from": 30,
+            "to": 31,
+            "meanAbsoluteRgb": 3.3247,
+            "changedPixels16": 8385
+          },
+          {
+            "from": 31,
+            "to": 32,
+            "meanAbsoluteRgb": 3.9559,
+            "changedPixels16": 10903
+          },
+          {
+            "from": 32,
+            "to": 33,
+            "meanAbsoluteRgb": 7.0168,
+            "changedPixels16": 13817
+          },
+          {
+            "from": 33,
+            "to": 34,
+            "meanAbsoluteRgb": 5.4822,
+            "changedPixels16": 12874
+          },
+          {
+            "from": 34,
+            "to": 35,
+            "meanAbsoluteRgb": 5.2716,
+            "changedPixels16": 13280
+          },
+          {
+            "from": 35,
+            "to": 36,
+            "meanAbsoluteRgb": 5.1408,
+            "changedPixels16": 12882
+          },
+          {
+            "from": 36,
+            "to": 37,
+            "meanAbsoluteRgb": 4.6309,
+            "changedPixels16": 12968
+          },
+          {
+            "from": 37,
+            "to": 38,
+            "meanAbsoluteRgb": 4.0558,
+            "changedPixels16": 10275
+          },
+          {
+            "from": 38,
+            "to": 39,
+            "meanAbsoluteRgb": 3.8723,
+            "changedPixels16": 9756
+          },
+          {
+            "from": 39,
+            "to": 40,
+            "meanAbsoluteRgb": 3.6392,
+            "changedPixels16": 9019
+          },
+          {
+            "from": 40,
+            "to": 41,
+            "meanAbsoluteRgb": 3.3188,
+            "changedPixels16": 8203
+          },
+          {
+            "from": 41,
+            "to": 42,
+            "meanAbsoluteRgb": 3.1058,
+            "changedPixels16": 7571
+          },
+          {
+            "from": 42,
+            "to": 43,
+            "meanAbsoluteRgb": 2.908,
+            "changedPixels16": 7147
+          },
+          {
+            "from": 43,
+            "to": 44,
+            "meanAbsoluteRgb": 2.6804,
+            "changedPixels16": 6462
+          }
+        ],
+        "peak": {
+          "from": 32,
+          "to": 33,
+          "meanAbsoluteRgb": 7.0168,
+          "changedPixels16": 13817
+        }
+      }
+    }
+  }
+}

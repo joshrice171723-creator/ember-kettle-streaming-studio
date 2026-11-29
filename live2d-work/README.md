@@ -43,6 +43,8 @@ Use **Export settings** to back up framing, calibration settings, and shortcuts.
 | `art` | View the front artwork and four side and three-quarter views. |
 | `tools/build-turns.cjs` | Register the profile layers and build their textures and PSD. |
 | `tools/build-mouth.cjs` | Build the profile speech texture from the painted expressions. |
+| `tools/build-art.cjs` | Build the front artwork PSD files. |
+| `tools/repair-shirt-atlas.cjs` | Remove the shirt skin band from the recorded rig atlas. |
 
 The OBS Browser Source uses `http://127.0.0.1:17838/?output`.
 The alternate URL `http://127.0.0.1:17838/?stream=1&chroma` uses a green background.
@@ -54,6 +56,25 @@ The current profile textures and editable profile PSD include the painted neck r
 Use the Parts palette in the Cubism copy to isolate the meshes for each view.
 The WoW Forge profile requests 60 FPS at 1280 × 720. Camera updates and rendered frames have separate rates.
 The viewer adjusts its drawing resolution to the avatar size in the selected OBS scene.
+
+## Update the shirt in Cubism
+
+The runtime atlas and both Cubism PSD files have the shirt skin band removed.
+The `.cmo3` projects were not updated and can still contain the earlier shirt artwork.
+Before a new export, reimport the corrected PSD into each project you edit.
+
+1. Open a copy of `build/Ember Kettle.cmo3` in Cubism.
+2. Find the source PSD linked to `Shirt_and_Waistcoat` in the Project palette.
+3. Drag `build/Ember Kettle - Cubism import.psd` into the model view.
+4. Select the open model in **Model Settings**.
+5. In **Re-import Settings**, select the existing front PSD that contains the shirt.
+6. Check that `Shirt_and_Waistcoat` uses the corrected layer in the Project palette.
+7. Inspect the texture atlas and both profile turns before exporting the model.
+8. Repeat the process for a copy of `build/Ember Kettle - Side Profiles.cmo3`.
+
+The side-profile project has separate profile artwork. Do not replace that source with the front PSD.
+See [Live2D's PSD reimport instructions](https://docs.live2d.com/en/cubism-editor-manual/psd-re-import/).
+This reimport has not been tested in Cubism for these projects.
 
 ## Verification and remaining work
 

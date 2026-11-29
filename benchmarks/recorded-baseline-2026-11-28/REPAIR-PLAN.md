@@ -81,9 +81,9 @@ Steps 25 onward apply the two original recordings to this repair.
 26. **Complete.** Verify all 123 PNGs against independently decoded original pixels. Check every gallery link.
 27. **Complete.** Grade frames and transitions separately. Record uncertain cases, display time, and defect episodes.
 28. **Complete.** Reproduce intermediate body and face defects with the camera off. Record the controls.
-29. Repair the pocket, cuff, and face transitions. Check both directions and interior angles.
-30. Repair the extreme gaze and isolate the strip behind the neck. Check neutral and closed-eye controls.
-31. Investigate the three abrupt reversals. Require reproducible input evidence before changing tracking filters.
+29. **Partial.** The pocket and cuff repairs passed. A split nose or lip outline remains visible during some intermediate turns.
+30. **Complete for tested poses.** The iris stays visible during upward gaze. The shirt repair removes the protruding neck strip.
+31. **Investigated.** Stale-input tests passed. The original videos do not supply the signals needed to explain the three reversals.
 32. Run the combined regression and rendering checks. Record revision-specific results and unresolved defects.
 33. Verify the installed OBS browser, camera, microphone, and package. Publish the source and evidence to private Git.
 
@@ -97,3 +97,32 @@ The default turn center compensation is 0 px. These values describe the baseline
 Use the [acceptance table](PROTOCOL.md) for structural, timing, and audio gates.
 Any improvement from a controlled pose applies only to that test.
 Measuring a new real-world defect rate requires a new recording with the repaired avatar.
+
+## Release decisions
+
+1. Register the quarter and side pocket landmarks separately for each turn direction.
+   At −70° body yaw, the matched test went from two pocket squares to one.
+2. Start the incoming quarter body at the current front shoulder tilt.
+   Blend into its painted roll as the quarter view gains weight.
+   The two opposing poses went from 290 and 177 detached cuff pixels to zero.
+   Peak body image change per degree fell from 5.962 to 5.040 left and 6.053 to 5.914 right.
+   The sampled chest gained zero transparent pixels. [Body measurements](../recorded-turn-repair-20261128-final-comparison.json)
+3. Limit vertical iris, pupil, and highlight movement together.
+   At +25° pitch and full upward gaze, the two fixed eye regions went from 31/29 to 47/44 amber pixels.
+   The fully closed-eye images matched. [Eye and shirt evidence](../face-neck-repair-20261128/REPORT.md)
+4. Remove the exposed skin strip from the shirt atlas and both editable PSDs.
+   The patch changes 4,623 atlas alpha pixels and 4,401 target pixels in each PSD.
+   At +28° pitch, the profile test regions went from 100 to 18 and 85 to 14 skin-colored pixels.
+   Both matched images lose the protrusion. Data outside the target artwork and the original PSD layer order were preserved.
+5. Keep the existing head transition for this release.
+   A widened face transition increased peak one-degree image change from 6.635 to 7.074 left and 6.516 to 7.017 right.
+   The tested alternatives did not reliably clear the split outline across the sweep.
+   [Head sweep](../recorded-turn-repair-20261128-head-sweep-comparison.json) · [Fine angle measurements](../recorded-turn-repair-20261128-fine-comparison.json)
+6. Keep the measured camera, microphone, and anchoring settings.
+   Both versions closed the mouth 20/20 times in the controlled speech test.
+   The repaired version detected 40/40 independent blinks and made zero false openings in 600 silent frames.
+   [Mouth and blink replay](repaired-rig-replay.json)
+7. Include the front atlas and native model files in the viewer revision.
+   An artwork update can now trigger a revision change when the front texture changes by itself.
+8. Keep the repaired runtime atlas for OBS. The two editable Cubism projects still contain their prior PSD imports.
+   Reimport the matching corrected PSD before a future native export. [Cubism reimport instructions](../../live2d-work/README.md)

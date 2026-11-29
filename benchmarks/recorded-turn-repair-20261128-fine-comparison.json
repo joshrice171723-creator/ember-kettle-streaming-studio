@@ -1,0 +1,62 @@
+{
+  "before": {
+    "head-positive": {
+      "first": "head-32.60",
+      "second": "head-32.62",
+      "stepDegrees": 0.02,
+      "meanAbsoluteRgb": 0.1114,
+      "changedPixels16": 83
+    },
+    "head-negative": {
+      "first": "head--32.60",
+      "second": "head--32.62",
+      "stepDegrees": 0.02,
+      "meanAbsoluteRgb": 0.1134,
+      "changedPixels16": 149
+    },
+    "cuff-left": {
+      "first": "body-cuff-left-30",
+      "second": "body-cuff-left-31",
+      "stepDegrees": 1,
+      "meanAbsoluteRgb": 2.6136,
+      "changedPixels16": 12872
+    },
+    "cuff-right": {
+      "first": "body-cuff-right-30",
+      "second": "body-cuff-right-31",
+      "stepDegrees": 1,
+      "meanAbsoluteRgb": 2.5476,
+      "changedPixels16": 12294
+    }
+  },
+  "final": {
+    "head-positive": {
+      "first": "head-32.60",
+      "second": "head-32.62",
+      "stepDegrees": 0.02,
+      "meanAbsoluteRgb": 0.1562,
+      "changedPixels16": 134
+    },
+    "head-negative": {
+      "first": "head--32.60",
+      "second": "head--32.62",
+      "stepDegrees": 0.02,
+      "meanAbsoluteRgb": 0.1757,
+      "changedPixels16": 171
+    },
+    "cuff-left": {
+      "first": "body-cuff-left-30",
+      "second": "body-cuff-left-31",
+      "stepDegrees": 1,
+      "meanAbsoluteRgb": 2.3918,
+      "changedPixels16": 11373
+    },
+    "cuff-right": {
+      "first": "body-cuff-right-30",
+      "second": "body-cuff-right-31",
+      "stepDegrees": 1,
+      "meanAbsoluteRgb": 2.3366,
+      "changedPixels16": 10997
+    }
+  }
+}

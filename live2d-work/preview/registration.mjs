@@ -121,4 +121,5 @@ export function turnOffset(head, from, to, x, y) {
     offsetX += weight * (tx - px - sign * (mx - (668 + sign * (px - 668))));
     offsetY += weight * (ty - py - (my - py));
   }
-  if (head && (!from || !to)) {
+  return [offsetX, offsetY];
+}

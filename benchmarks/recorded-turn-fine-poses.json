@@ -1,0 +1,10 @@
+[
+  {"name":"head-32.60","pose":{"ParamAngleX":32.60}},
+  {"name":"head-32.62","pose":{"ParamAngleX":32.62}},
+  {"name":"head--32.60","pose":{"ParamAngleX":-32.60}},
+  {"name":"head--32.62","pose":{"ParamAngleX":-32.62}},
+  {"name":"body-cuff-left-30","pose":{"ParamAngleX":55,"ParamBodyAngleX":-3.3333333333,"ParamBodyAngleZ":5,"ParamShoulderLeft":0.75,"ParamShoulderRight":-0.4}},
+  {"name":"body-cuff-left-31","pose":{"ParamAngleX":55,"ParamBodyAngleX":-3.4444444444,"ParamBodyAngleZ":5,"ParamShoulderLeft":0.75,"ParamShoulderRight":-0.4}},
+  {"name":"body-cuff-right-30","pose":{"ParamAngleX":-55,"ParamBodyAngleX":3.3333333333,"ParamBodyAngleZ":-5,"ParamShoulderLeft":-0.4,"ParamShoulderRight":0.75}},
+  {"name":"body-cuff-right-31","pose":{"ParamAngleX":-55,"ParamBodyAngleX":3.4444444444,"ParamBodyAngleZ":-5,"ParamShoulderLeft":-0.4,"ParamShoulderRight":0.75}}
+]

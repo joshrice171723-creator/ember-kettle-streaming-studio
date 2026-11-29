@@ -1,0 +1,905 @@
+{
+  "regions": {
+    "head": {
+      "left": 450,
+      "top": 45,
+      "width": 380,
+      "height": 280
+    },
+    "body": {
+      "left": 360,
+      "top": 275,
+      "width": 560,
+      "height": 420
+    },
+    "coreChest": {
+      "left": 545,
+      "top": 450,
+      "width": 100,
+      "height": 120
+    },
+    "coreFaceNegative": {
+      "left": 580,
+      "top": 185,
+      "width": 60,
+      "height": 75
+    },
+    "coreFacePositive": {
+      "left": 640,
+      "top": 185,
+      "width": 60,
+      "height": 75
+    }
+  },
+  "differences": {
+    "before": {
+      "headNegative": {
+        "samples": [
+          {
+            "from": -35,
+            "to": -34,
+            "meanAbsoluteRgb": 6.207,
+            "changedPixels16": 15636
+          },
+          {
+            "from": -34,
+            "to": -33,
+            "meanAbsoluteRgb": 6.6351,
+            "changedPixels16": 14748
+          },
+          {
+            "from": -33,
+            "to": -32,
+            "meanAbsoluteRgb": 4.8417,
+            "changedPixels16": 12493
+          },
+          {
+            "from": -32,
+            "to": -31,
+            "meanAbsoluteRgb": 2.5217,
+            "changedPixels16": 6516
+          }
+        ],
+        "peak": {
+          "from": -34,
+          "to": -33,
+          "meanAbsoluteRgb": 6.6351,
+          "changedPixels16": 14748
+        }
+      },
+      "headPositive": {
+        "samples": [
+          {
+            "from": 31,
+            "to": 32,
+            "meanAbsoluteRgb": 2.1859,
+            "changedPixels16": 5534
+          },
+          {
+            "from": 32,
+            "to": 33,
+            "meanAbsoluteRgb": 3.604,
+            "changedPixels16": 10530
+          },
+          {
+            "from": 33,
+            "to": 34,
+            "meanAbsoluteRgb": 6.5156,
+            "changedPixels16": 14032
+          },
+          {
+            "from": 34,
+            "to": 35,
+            "meanAbsoluteRgb": 6.1249,
+            "changedPixels16": 14489
+          }
+        ],
+        "peak": {
+          "from": 33,
+          "to": 34,
+          "meanAbsoluteRgb": 6.5156,
+          "changedPixels16": 14032
+        }
+      },
+      "bodyNegative": {
+        "samples": [
+          {
+            "from": -71,
+            "to": -70,
+            "meanAbsoluteRgb": 4.3067,
+            "changedPixels16": 28637
+          },
+          {
+            "from": -70,
+            "to": -69,
+            "meanAbsoluteRgb": 5.9624,
+            "changedPixels16": 28080
+          }
+        ],
+        "peak": {
+          "from": -70,
+          "to": -69,
+          "meanAbsoluteRgb": 5.9624,
+          "changedPixels16": 28080
+        }
+      },
+      "bodyPositive": {
+        "samples": [
+          {
+            "from": 69,
+            "to": 70,
+            "meanAbsoluteRgb": 6.0527,
+            "changedPixels16": 29013
+          },
+          {
+            "from": 70,
+            "to": 71,
+            "meanAbsoluteRgb": 4.6604,
+            "changedPixels16": 32128
+          }
+        ],
+        "peak": {
+          "from": 69,
+          "to": 70,
+          "meanAbsoluteRgb": 6.0527,
+          "changedPixels16": 29013
+        }
+      }
+    },
+    "after": {
+      "headNegative": {
+        "samples": [
+          {
+            "from": -35,
+            "to": -34,
+            "meanAbsoluteRgb": 6.5974,
+            "changedPixels16": 17940
+          },
+          {
+            "from": -34,
+            "to": -33,
+            "meanAbsoluteRgb": 6.0565,
+            "changedPixels16": 16007
+          },
+          {
+            "from": -33,
+            "to": -32,
+            "meanAbsoluteRgb": 6.9687,
+            "changedPixels16": 16952
+          },
+          {
+            "from": -32,
+            "to": -31,
+            "meanAbsoluteRgb": 3.6602,
+            "changedPixels16": 9935
+          }
+        ],
+        "peak": {
+          "from": -33,
+          "to": -32,
+          "meanAbsoluteRgb": 6.9687,
+          "changedPixels16": 16952
+        }
+      },
+      "headPositive": {
+        "samples": [
+          {
+            "from": 31,
+            "to": 32,
+            "meanAbsoluteRgb": 3.4235,
+            "changedPixels16": 9216
+          },
+          {
+            "from": 32,
+            "to": 33,
+            "meanAbsoluteRgb": 7.2291,
+            "changedPixels16": 16930
+          },
+          {
+            "from": 33,
+            "to": 34,
+            "meanAbsoluteRgb": 5.9368,
+            "changedPixels16": 15155
+          },
+          {
+            "from": 34,
+            "to": 35,
+            "meanAbsoluteRgb": 6.7539,
+            "changedPixels16": 17288
+          }
+        ],
+        "peak": {
+          "from": 32,
+          "to": 33,
+          "meanAbsoluteRgb": 7.2291,
+          "changedPixels16": 16930
+        }
+      },
+      "bodyNegative": {
+        "samples": [
+          {
+            "from": -71,
+            "to": -70,
+            "meanAbsoluteRgb": 4.0762,
+            "changedPixels16": 25186
+          },
+          {
+            "from": -70,
+            "to": -69,
+            "meanAbsoluteRgb": 5.04,
+            "changedPixels16": 22622
+          }
+        ],
+        "peak": {
+          "from": -70,
+          "to": -69,
+          "meanAbsoluteRgb": 5.04,
+          "changedPixels16": 22622
+        }
+      },
+      "bodyPositive": {
+        "samples": [
+          {
+            "from": 69,
+            "to": 70,
+            "meanAbsoluteRgb": 5.9139,
+            "changedPixels16": 27925
+          },
+          {
+            "from": 70,
+            "to": 71,
+            "meanAbsoluteRgb": 5.0811,
+            "changedPixels16": 33616
+          }
+        ],
+        "peak": {
+          "from": 69,
+          "to": 70,
+          "meanAbsoluteRgb": 5.9139,
+          "changedPixels16": 27925
+        }
+      }
+    }
+  },
+  "features": {
+    "before": {
+      "body--70": {
+        "pocketArea": {
+          "left": 475,
+          "top": 440,
+          "width": 350,
+          "height": 110
+        },
+        "pocketComponents": [
+          {
+            "pixels": 234,
+            "box": [
+              27,
+              0,
+              76,
+              61
+            ]
+          },
+          {
+            "pixels": 566,
+            "box": [
+              97,
+              24,
+              153,
+              45
+            ]
+          },
+          {
+            "pixels": 267,
+            "box": [
+              173,
+              36,
+              199,
+              63
+            ]
+          }
+        ],
+        "cuffArea": {
+          "left": 345,
+          "top": 615,
+          "width": 590,
+          "height": 105
+        },
+        "cuffComponents": [
+          {
+            "pixels": 2777,
+            "box": [
+              365,
+              33,
+              453,
+              78
+            ]
+          }
+        ]
+      },
+      "body-70": {
+        "pocketArea": {
+          "left": 475,
+          "top": 440,
+          "width": 350,
+          "height": 110
+        },
+        "pocketComponents": [
+          {
+            "pixels": 204,
+            "box": [
+              235,
+              0,
+              285,
+              43
+            ]
+          },
+          {
+            "pixels": 238,
+            "box": [
+              296,
+              0,
+              325,
+              15
+            ]
+          }
+        ],
+        "cuffArea": {
+          "left": 345,
+          "top": 615,
+          "width": 590,
+          "height": 105
+        },
+        "cuffComponents": [
+          {
+            "pixels": 171,
+            "box": [
+              232,
+              0,
+              254,
+              37
+            ]
+          },
+          {
+            "pixels": 2446,
+            "box": [
+              123,
+              31,
+              204,
+              72
+            ]
+          }
+        ]
+      },
+      "body-cuffs-left": {
+        "pocketArea": {
+          "left": 475,
+          "top": 440,
+          "width": 350,
+          "height": 110
+        },
+        "pocketComponents": [
+          {
+            "pixels": 37,
+            "box": [
+              188,
+              0,
+              200,
+              14
+            ]
+          },
+          {
+            "pixels": 291,
+            "box": [
+              114,
+              28,
+              195,
+              88
+            ]
+          },
+          {
+            "pixels": 83,
+            "box": [
+              101,
+              37,
+              127,
+              84
+            ]
+          },
+          {
+            "pixels": 823,
+            "box": [
+              235,
+              54,
+              302,
+              79
+            ]
+          },
+          {
+            "pixels": 32,
+            "box": [
+              179,
+              70,
+              192,
+              90
+            ]
+          }
+        ],
+        "cuffArea": {
+          "left": 345,
+          "top": 615,
+          "width": 590,
+          "height": 105
+        },
+        "cuffComponents": [
+          {
+            "pixels": 133,
+            "box": [
+              158,
+              0,
+              172,
+              41
+            ]
+          },
+          {
+            "pixels": 290,
+            "box": [
+              3,
+              15,
+              19,
+              54
+            ]
+          },
+          {
+            "pixels": 47,
+            "box": [
+              430,
+              15,
+              443,
+              37
+            ]
+          },
+          {
+            "pixels": 2463,
+            "box": [
+              63,
+              31,
+              154,
+              71
+            ]
+          },
+          {
+            "pixels": 2942,
+            "box": [
+              426,
+              37,
+              531,
+              77
+            ]
+          }
+        ]
+      },
+      "body-cuffs-right": {
+        "pocketArea": {
+          "left": 475,
+          "top": 440,
+          "width": 350,
+          "height": 110
+        },
+        "pocketComponents": [
+          {
+            "pixels": 47,
+            "box": [
+              135,
+              0,
+              154,
+              25
+            ]
+          },
+          {
+            "pixels": 49,
+            "box": [
+              157,
+              31,
+              185,
+              70
+            ]
+          },
+          {
+            "pixels": 201,
+            "box": [
+              181,
+              33,
+              230,
+              88
+            ]
+          },
+          {
+            "pixels": 121,
+            "box": [
+              136,
+              35,
+              170,
+              85
+            ]
+          },
+          {
+            "pixels": 614,
+            "box": [
+              260,
+              51,
+              311,
+              76
+            ]
+          },
+          {
+            "pixels": 36,
+            "box": [
+              140,
+              69,
+              154,
+              88
+            ]
+          }
+        ],
+        "cuffArea": {
+          "left": 345,
+          "top": 615,
+          "width": 590,
+          "height": 105
+        },
+        "cuffComponents": [
+          {
+            "pixels": 199,
+            "box": [
+              165,
+              0,
+              184,
+              45
+            ]
+          },
+          {
+            "pixels": 177,
+            "box": [
+              570,
+              7,
+              581,
+              48
+            ]
+          },
+          {
+            "pixels": 2626,
+            "box": [
+              433,
+              30,
+              526,
+              72
+            ]
+          },
+          {
+            "pixels": 2758,
+            "box": [
+              58,
+              37,
+              160,
+              76
+            ]
+          }
+        ]
+      }
+    },
+    "after": {
+      "body--70": {
+        "pocketArea": {
+          "left": 475,
+          "top": 440,
+          "width": 350,
+          "height": 110
+        },
+        "pocketComponents": [
+          {
+            "pixels": 271,
+            "box": [
+              50,
+              0,
+              100,
+              66
+            ]
+          },
+          {
+            "pixels": 559,
+            "box": [
+              119,
+              30,
+              177,
+              53
+            ]
+          }
+        ],
+        "cuffArea": {
+          "left": 345,
+          "top": 615,
+          "width": 590,
+          "height": 105
+        },
+        "cuffComponents": [
+          {
+            "pixels": 2777,
+            "box": [
+              365,
+              33,
+              453,
+              78
+            ]
+          }
+        ]
+      },
+      "body-70": {
+        "pocketArea": {
+          "left": 475,
+          "top": 440,
+          "width": 350,
+          "height": 110
+        },
+        "pocketComponents": [
+          {
+            "pixels": 225,
+            "box": [
+              212,
+              0,
+              264,
+              61
+            ]
+          },
+          {
+            "pixels": 242,
+            "box": [
+              275,
+              14,
+              304,
+              34
+            ]
+          },
+          {
+            "pixels": 30,
+            "box": [
+              271,
+              89,
+              288,
+              109
+            ]
+          }
+        ],
+        "cuffArea": {
+          "left": 345,
+          "top": 615,
+          "width": 590,
+          "height": 105
+        },
+        "cuffComponents": [
+          {
+            "pixels": 171,
+            "box": [
+              232,
+              0,
+              254,
+              37
+            ]
+          },
+          {
+            "pixels": 2446,
+            "box": [
+              123,
+              31,
+              204,
+              72
+            ]
+          }
+        ]
+      },
+      "body-cuffs-left": {
+        "pocketArea": {
+          "left": 475,
+          "top": 440,
+          "width": 350,
+          "height": 110
+        },
+        "pocketComponents": [
+          {
+            "pixels": 37,
+            "box": [
+              188,
+              0,
+              200,
+              14
+            ]
+          },
+          {
+            "pixels": 291,
+            "box": [
+              114,
+              28,
+              195,
+              88
+            ]
+          },
+          {
+            "pixels": 83,
+            "box": [
+              101,
+              37,
+              127,
+              84
+            ]
+          },
+          {
+            "pixels": 823,
+            "box": [
+              235,
+              54,
+              302,
+              79
+            ]
+          },
+          {
+            "pixels": 32,
+            "box": [
+              179,
+              70,
+              192,
+              90
+            ]
+          }
+        ],
+        "cuffArea": {
+          "left": 345,
+          "top": 615,
+          "width": 590,
+          "height": 105
+        },
+        "cuffComponents": [
+          {
+            "pixels": 133,
+            "box": [
+              158,
+              0,
+              172,
+              41
+            ]
+          },
+          {
+            "pixels": 47,
+            "box": [
+              430,
+              15,
+              443,
+              37
+            ]
+          },
+          {
+            "pixels": 2463,
+            "box": [
+              63,
+              31,
+              154,
+              71
+            ]
+          },
+          {
+            "pixels": 2942,
+            "box": [
+              426,
+              37,
+              531,
+              77
+            ]
+          }
+        ]
+      },
+      "body-cuffs-right": {
+        "pocketArea": {
+          "left": 475,
+          "top": 440,
+          "width": 350,
+          "height": 110
+        },
+        "pocketComponents": [
+          {
+            "pixels": 47,
+            "box": [
+              135,
+              0,
+              154,
+              25
+            ]
+          },
+          {
+            "pixels": 49,
+            "box": [
+              157,
+              31,
+              185,
+              70
+            ]
+          },
+          {
+            "pixels": 201,
+            "box": [
+              181,
+              33,
+              230,
+              88
+            ]
+          },
+          {
+            "pixels": 121,
+            "box": [
+              136,
+              35,
+              170,
+              85
+            ]
+          },
+          {
+            "pixels": 614,
+            "box": [
+              260,
+              51,
+              311,
+              76
+            ]
+          },
+          {
+            "pixels": 36,
+            "box": [
+              140,
+              69,
+              154,
+              88
+            ]
+          }
+        ],
+        "cuffArea": {
+          "left": 345,
+          "top": 615,
+          "width": 590,
+          "height": 105
+        },
+        "cuffComponents": [
+          {
+            "pixels": 199,
+            "box": [
+              165,
+              0,
+              184,
+              45
+            ]
+          },
+          {
+            "pixels": 2626,
+            "box": [
+              433,
+              30,
+              526,
+              72
+            ]
+          },
+          {
+            "pixels": 2758,
+            "box": [
+              58,
+              37,
+              160,
+              76
+            ]
+          }
+        ]
+      }
+    },
+    "body--70CoreChestNewTransparentPixels": 0,
+    "body-70CoreChestNewTransparentPixels": 0,
+    "head--33CoreFaceNewTransparentPixels": 1270,
+    "head-33CoreFaceNewTransparentPixels": 1286
+  },
+  "caveat": "Color components are a screening aid, not semantic recognition. Inspect the matching lossless frames."
+}

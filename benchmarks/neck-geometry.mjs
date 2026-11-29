@@ -118,7 +118,7 @@ async function inspect(file) {
     pass: samples.every(s => s.triangles > 0 && s.inverted === 0 && s.lowerFaceLengthRatio >= .55) };
 }
 
-const report = new URL('neck-geometry-results.json', import.meta.url);
+const report = process.argv[3] ? pathToFileURL(path.resolve(process.argv[3])) : new URL('neck-geometry-results.json', import.meta.url);
 const before = process.argv[2];
 let prior = null;
 if (before) prior = await inspect(path.resolve(before));

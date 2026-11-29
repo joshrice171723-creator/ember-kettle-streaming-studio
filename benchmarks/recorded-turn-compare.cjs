@@ -3,11 +3,13 @@ const path = require("node:path");
 const sharp = require("../live2d-work/tools/node_modules/sharp");
 
 const base = path.join(__dirname, "recorded-turn-repair-20261128-");
-const folders = { before: base + "before-transitions", after: base + "after-transitions" };
+const folders = { before: base + "before-transitions", after: process.env.EMBER_COMPARE_AFTER || base + "after-transitions" };
 const areas = {
   head: { left: 450, top: 45, width: 380, height: 280 },
   body: { left: 360, top: 275, width: 560, height: 420 },
   coreChest: { left: 545, top: 450, width: 100, height: 120 },
+  coreFaceNegative: { left: 580, top: 185, width: 60, height: 75 },
+  coreFacePositive: { left: 640, top: 185, width: 60, height: 75 },
 };
 const pairs = {
   headNegative: [[-35, -34], [-34, -33], [-33, -32], [-32, -31]],
@@ -96,6 +98,23 @@ function clusters({ data, info }, predicate, minimum) {
         cuffComponents: clusters(await pixels(image, cuffArea), (r, g, b, a) => a > 220 && b > 45 && b > r * 1.25 && b > g * 1.08, 40),
       };
     }
+    const pocketArea = { left: 555, top: 460, width: 145, height: 70 };
+    const pocket = await imageFor(folders[variant], reports[variant].frames, "body--70");
+    result.features[variant].negativePocketSquares = clusters(await pixels(pocket, pocketArea),
+      (r, g, b, a) => a > 220 && r > 150 && g > 150 && b > 150 && Math.max(r, g, b) - Math.min(r, g, b) < 45, 70);
+    for (const [name, area] of [
+      ["body-cuffs-left", { left: 345, top: 615, width: 35, height: 70 }],
+      ["body-cuffs-right", { left: 910, top: 615, width: 25, height: 70 }],
+    ]) {
+      const image = await imageFor(folders[variant], reports[variant].frames, name);
+      const sample = await pixels(image, area);
+      let bluePixels = 0;
+      for (let i = 0; i < sample.data.length; i += 4) {
+        const [r, g, b, a] = sample.data.subarray(i, i + 4);
+        if (a > 220 && b > 45 && b > r * 1.25 && b > g * 1.08) bluePixels++;
+      }
+      result.features[variant][name + "DetachedBluePixels"] = { area, bluePixels };
+    }
   }
   for (const name of ["body--70", "body-70"]) {
     const a = await pixels(await imageFor(folders.before, reports.before.frames, name), areas.coreChest);
@@ -104,7 +123,14 @@ function clusters({ data, info }, predicate, minimum) {
     for (let i = 3; i < a.data.length; i += 4) if (a.data[i] >= 250 && b.data[i] < 240) newlyTransparent++;
     result.features[name + "CoreChestNewTransparentPixels"] = newlyTransparent;
   }
-  const file = path.join(base + "comparison.json");
+  for (const [name, area] of [["head--33", areas.coreFaceNegative], ["head-33", areas.coreFacePositive]]) {
+    const a = await pixels(await imageFor(folders.before, reports.before.frames, name), area);
+    const b = await pixels(await imageFor(folders.after, reports.after.frames, name), area);
+    let newlyTransparent = 0;
+    for (let i = 3; i < a.data.length; i += 4) if (a.data[i] >= 250 && b.data[i] < 240) newlyTransparent++;
+    result.features[name + "CoreFaceNewTransparentPixels"] = newlyTransparent;
+  }
+  const file = process.env.EMBER_COMPARE_OUTPUT || base + "comparison.json";
   await fs.writeFile(file, JSON.stringify(result, null, 2) + "\n");
   console.log(JSON.stringify(result, null, 2));
 })().catch(error => { console.error(error.stack); process.exitCode = 1; });

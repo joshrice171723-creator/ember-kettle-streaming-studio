@@ -146,7 +146,11 @@ function poseLayer(part, frame, heading, opacity) {
   const projectedTilt = Math.atan2(facing * Math.sin(rollAngle) * Math.cos(pitchAngle) -
     side * Math.sin(pitchAngle), Math.cos(rollAngle) * Math.cos(pitchAngle));
   const limit = (30 - 6 * Math.abs(side)) * radians;
-  const angle = head ? limit * Math.tanh(projectedTilt / limit) : frame.bodyRoll * radians;
+  const shape = head ? frame.headShape : frame.bodyShape;
+  // The quarter body starts at the front body's shoulder tilt. It reaches the
+  // painted profile's full roll as the body turns toward that view.
+  const bodyAngle = frame.frontBodyTilt + frame.bodyTurnWeight * (frame.bodyRoll * radians - frame.frontBodyTilt);
+  const angle = head ? limit * Math.tanh(projectedTilt / limit) : bodyAngle;
   const sin = Math.sin(angle), cos = Math.cos(angle);
   // Pitch rotates the skull around the upper neck. The collar stays at the lower neck joint.
   const skullX = -side * 37, skullY = -80;
@@ -155,12 +159,10 @@ function poseLayer(part, frame, heading, opacity) {
   const orbitX = skullX * (1 - cos) + skullY * sin - side * tuck * 38;
   const orbitY = skullY * (1 - cos) - skullX * sin + tuck * (42 + 30 * Math.abs(side));
   const facePitch = frame.pitch * (.14 + .86 * facing);
-  const shape = head ? frame.headShape : frame.bodyShape;
   const quarter = Math.abs(view.angle) === 45;
   const near = 1 - (quarter ? shape.quarter : shape.side);
   const far = quarter ? shape.side : 0;
-  const bodyAngle = frame.bodyRoll * radians;
-  const socketSin = Math.sin(bodyAngle), socketCos = Math.cos(bodyAngle);
+  const socketSin = Math.sin(frame.bodyRoll * radians), socketCos = Math.cos(frame.bodyRoll * radians);
   const viewSide = Math.sign(view.angle);
   const upward = Math.max(0, frame.pitch);
   function project(x, y, weight = part.weightsAt(x, y), result = []) {
@@ -267,6 +269,7 @@ export async function loadProfiles(PIXI, screen) {
         gazeX: pose.ParamEyeBallX, gazeY: pose.ParamEyeBallY,
         brows: [pose.ParamBrowRY, pose.ParamBrowLY],
         bodyLift: -pose.ParamBodyAngleY * 3.5, bodyRoll: pose.ParamBodyAngleZ * 1.35,
+        frontBodyTilt: -frontBody.tilt, bodyTurnWeight: 1 - bodyBlend.front,
         headShape, bodyShape,
         headRoll: pose.ParamAngleZ, breath: frontBody.breath, headShift: -compensation * head / 90,
         mountX: frontX * bodyBlend.front, mountY: frontY * bodyBlend.front,
