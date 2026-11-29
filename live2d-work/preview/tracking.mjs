@@ -66,10 +66,10 @@ export function trackingWeight(age, hold, fade) {
   return 1 - progress * progress * (3 - 2 * progress);
 }
 
-export function adaptiveFilter() {
+export function adaptiveFilter(speedGain = .08, restCutoff = smoothing => 12 - 10 * smoothing) {
   let time, raw, value;
   let speed = 0;
-  return (next, capturedAt, smoothing, speedGain = .08) => {
+  return (next, capturedAt, smoothing) => {
     const seconds = (capturedAt - time) / 1000;
     if (time === undefined || seconds > .45 || smoothing === 0) {
       time = capturedAt;
@@ -78,12 +78,17 @@ export function adaptiveFilter() {
     } else if (seconds > 0) {
       const alpha = hz => 1 - Math.exp(-2 * Math.PI * hz * seconds);
       speed += ((next - raw) / seconds - speed) * alpha(1.5);
-      value += (next - value) * alpha(12 - 10 * smoothing + speedGain * Math.abs(speed));
+      value += (next - value) * alpha(restCutoff(smoothing) + speedGain * Math.abs(speed));
       time = capturedAt;
       raw = next;
     }
     return value;
   };
+}
+
+export function headAngleFilter() {
+  // Reduce rest jitter and raise the cutoff as the measured head speed rises.
+  return adaptiveFilter(.40, smoothing => .8 + 11.2 / (1 + 96 * smoothing ** 2));
 }
 
 export function medianFace(samples) {

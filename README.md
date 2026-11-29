@@ -31,6 +31,7 @@ Download the repository and open the HTML file locally to use the gallery.
 The [frame grades](benchmarks/recorded-baseline-2026-11-28/FRAME-GRADE.md) cover 619 frames and 617 transitions.
 The [protocol](benchmarks/recorded-baseline-2026-11-28/PROTOCOL.md) defines each measurement and its acceptance target.
 The [repair plan](benchmarks/recorded-baseline-2026-11-28/REPAIR-PLAN.md) tracks each defect, its evidence, and the planned fix.
+The [head tracking benchmark](benchmarks/tracking-tuning.md) compares the updated filter and the CPU cost of shoulder tracking.
 
 The [architecture comparison](benchmarks/recorded-baseline-2026-11-28/BOROMAR-OPTIONS.md) covers the Burnt Peanut approach, host limitations, and PC requirements.
 Live2D remains the active implementation.

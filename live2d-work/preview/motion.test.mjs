@@ -9,7 +9,7 @@ import { join } from "node:path";
 import { test } from "node:test";
 import { setTimeout as wait } from "node:timers/promises";
 import vm from "node:vm";
-import { adaptiveFilter, bodyFollow, coupleOpposingTurns, faceToPose, headMotion, medianFace, neutralPose, profileAngle,
+import { adaptiveFilter, bodyFollow, coupleOpposingTurns, faceToPose, headAngleFilter, headMotion, medianFace, neutralPose, profileAngle,
   shouldersToPose, softClampHeadAngle, speechMouth, trackingDefaults } from "./tracking.mjs";
 import { createDeformer } from "./deform.mjs";
 import { turnBlend } from "./profiles.mjs";
@@ -282,13 +282,16 @@ test("anchoring settings survive a legacy config, JSON import, and a studio rest
 });
 
 test("movement smoothing ignores late samples and responds to a deliberate turn", () => {
-  const filter = adaptiveFilter();
-  assert.equal(filter(0, 1000, .8), 0);
-  const small = filter(1, 1033, .8);
-  assert.ok(small > 0 && small < .8);
-  assert.equal(filter(12, 1016, .8), small);
-  assert.ok(filter(44, 1070, .8) > 24);
-  assert.equal(filter(0, 1900, .8), 0);
+  for (const createFilter of [adaptiveFilter, headAngleFilter]) {
+    const filter = createFilter();
+    assert.equal(filter(0, 1000, .8), 0);
+    const small = filter(.75, 1033, .8);
+    assert.ok(small > 0 && small < .75);
+    assert.equal(filter(12, 1016, .8), small);
+    assert.ok(filter(44, 1070, .8) > 24);
+    assert.equal(filter(0, 1900, .8), 0);
+    assert.equal(filter(.75, 1933, 0), .75);
+  }
 });
 
 test("expression presets preserve a tracked mouth opening and hotkeys remain distinct", () => {

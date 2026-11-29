@@ -1,6 +1,6 @@
 import { spawn } from "node:child_process";
 import { createInterface } from "node:readline";
-import { adaptiveFilter, bodyFollow, faceToPose, headMotion, medianFace, neutralPose, shouldersToPose,
+import { adaptiveFilter, bodyFollow, faceToPose, headAngleFilter, headMotion, medianFace, neutralPose, shouldersToPose,
   speechMouth, trackingDefaults, trackingWeight } from "./tracking.mjs";
 
 const channels = ["blinkLeft", "blinkRight", "gazeX", "gazeY", "jaw",
@@ -39,8 +39,8 @@ export function cameraController(python, script, onMotion, settings = trackingDe
   let voiceShape = 0;
   let head = headMotion();
   const torsoFollow = bodyFollow();
-  let headFilters = headChannels.map(adaptiveFilter);
-  let shoulderFilter = adaptiveFilter();
+  let headFilters = headChannels.map(headAngleFilter);
+  let shoulderFilter = adaptiveFilter(.12);
 
   function calibrate() {
     if (!worker || state === "stopping") return;
@@ -54,8 +54,8 @@ export function cameraController(python, script, onMotion, settings = trackingDe
     pose = rawFace = neutralPose;
     head = headMotion();
     torsoFollow.reset();
-    headFilters = headChannels.map(adaptiveFilter);
-    shoulderFilter = adaptiveFilter();
+    headFilters = headChannels.map(headAngleFilter);
+    shoulderFilter = adaptiveFilter(.12);
     filteredShoulders = lastShoulders = undefined;
     onMotion();
   }
@@ -84,7 +84,7 @@ export function cameraController(python, script, onMotion, settings = trackingDe
     enableMicrophone(next.microphone);
     if (worker && state !== "stopping" && gateChanged) worker.stdin.write(`gate ${next.noiseGate}\n`);
     if (directionChanged) {
-      headFilters = headChannels.map(adaptiveFilter);
+      headFilters = headChannels.map(headAngleFilter);
       head = headMotion();
       torsoFollow.reset();
     }
@@ -139,7 +139,7 @@ export function cameraController(python, script, onMotion, settings = trackingDe
           shoulderSamples.push(lastShoulders);
           if (shoulderSamples.length >= 4) shoulderCenter = medianFace(shoulderSamples);
         }
-        filteredShoulders = { ...lastShoulders, turn: shoulderFilter(sample.turn, now - shoulderMs, settings.smoothing, .12) };
+        filteredShoulders = { ...lastShoulders, turn: shoulderFilter(sample.turn, now - shoulderMs, settings.smoothing) };
         break;
       case "face_flow": {
         const measured = sample.face;

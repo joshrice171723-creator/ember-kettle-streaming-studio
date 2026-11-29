@@ -1,0 +1,233 @@
+{
+  "source_sha256": "b6c4879cbe14f85412d33be9c0854d3920aacc26f90115868c94e40f836a316c",
+  "fps": 15,
+  "duration_s": 11,
+  "warmup_s": 2,
+  "runs": [
+    {
+      "mode": "baseline",
+      "sha256_lf": "b548f76513316e3842b9de05711bec2eed9f602737586c0f7a8c39e6afb43e9b",
+      "camera_read": 165,
+      "camera_dropped_before_read": 0,
+      "face": {
+        "per_second": 7.33,
+        "age_ms": {
+          "count": 66,
+          "p50": 164,
+          "p95": 238
+        },
+        "gap_ms": {
+          "count": 65,
+          "p50": 135.53,
+          "p95": 198.08
+        }
+      },
+      "flow": {
+        "per_second": 11.67,
+        "age_ms": {
+          "count": 105,
+          "p50": 32,
+          "p95": 87
+        },
+        "gap_ms": {
+          "count": 104,
+          "p50": 74.89,
+          "p95": 185.99
+        }
+      },
+      "shoulders": {
+        "per_second": 3.22,
+        "age_ms": {
+          "count": 29,
+          "p50": 206,
+          "p95": 319
+        },
+        "gap_ms": {
+          "count": 28,
+          "p50": 312.43,
+          "p95": 449.13
+        }
+      }
+    },
+    {
+      "mode": "face-only",
+      "sha256_lf": "049fbeb4eabb8640e4841ff88bee51faf2fce7d239ec59fdee60e4e28e40703b",
+      "camera_read": 165,
+      "camera_dropped_before_read": 0,
+      "face": {
+        "per_second": 9.11,
+        "age_ms": {
+          "count": 82,
+          "p50": 149,
+          "p95": 198
+        },
+        "gap_ms": {
+          "count": 81,
+          "p50": 104.71,
+          "p95": 150.46
+        }
+      },
+      "flow": {
+        "per_second": 14.33,
+        "age_ms": {
+          "count": 129,
+          "p50": 15,
+          "p95": 59
+        },
+        "gap_ms": {
+          "count": 128,
+          "p50": 67.5,
+          "p95": 116.87
+        }
+      },
+      "shoulders": {
+        "per_second": 0.0,
+        "age_ms": {
+          "count": 0,
+          "p50": null,
+          "p95": null
+        },
+        "gap_ms": {
+          "count": 0,
+          "p50": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "mode": "paced",
+      "sha256_lf": "341bc2c1ce473e7c7a622955d87bf333a53bd64a0e44121046effc64d679ae85",
+      "camera_read": 163,
+      "camera_dropped_before_read": 2,
+      "face": {
+        "per_second": 6.67,
+        "age_ms": {
+          "count": 60,
+          "p50": 157,
+          "p95": 304
+        },
+        "gap_ms": {
+          "count": 59,
+          "p50": 131.26,
+          "p95": 281.54
+        }
+      },
+      "flow": {
+        "per_second": 9.78,
+        "age_ms": {
+          "count": 88,
+          "p50": 22,
+          "p95": 90
+        },
+        "gap_ms": {
+          "count": 87,
+          "p50": 72.65,
+          "p95": 204.0
+        }
+      },
+      "shoulders": {
+        "per_second": 2.78,
+        "age_ms": {
+          "count": 25,
+          "p50": 194,
+          "p95": 271
+        },
+        "gap_ms": {
+          "count": 24,
+          "p50": 371.9,
+          "p95": 465.04
+        }
+      }
+    },
+    {
+      "mode": "smaller-face",
+      "sha256_lf": "56103c026b6c5fe7c4075db27b13c80edca0d21054fef2c98e6903dc590cd97f",
+      "camera_read": 150,
+      "camera_dropped_before_read": 15,
+      "face": {
+        "per_second": 7.33,
+        "age_ms": {
+          "count": 66,
+          "p50": 161,
+          "p95": 245
+        },
+        "gap_ms": {
+          "count": 65,
+          "p50": 130.98,
+          "p95": 205.27
+        }
+      },
+      "flow": {
+        "per_second": 10.56,
+        "age_ms": {
+          "count": 95,
+          "p50": 12,
+          "p95": 74
+        },
+        "gap_ms": {
+          "count": 94,
+          "p50": 68.64,
+          "p95": 308.14
+        }
+      },
+      "shoulders": {
+        "per_second": 3.22,
+        "age_ms": {
+          "count": 29,
+          "p50": 196,
+          "p95": 268
+        },
+        "gap_ms": {
+          "count": 28,
+          "p50": 309.83,
+          "p95": 419.06
+        }
+      }
+    },
+    {
+      "mode": "baseline",
+      "sha256_lf": "b548f76513316e3842b9de05711bec2eed9f602737586c0f7a8c39e6afb43e9b",
+      "camera_read": 149,
+      "camera_dropped_before_read": 16,
+      "face": {
+        "per_second": 5.78,
+        "age_ms": {
+          "count": 52,
+          "p50": 186,
+          "p95": 286
+        },
+        "gap_ms": {
+          "count": 51,
+          "p50": 146.59,
+          "p95": 422.27
+        }
+      },
+      "flow": {
+        "per_second": 7.89,
+        "age_ms": {
+          "count": 71,
+          "p50": 11,
+          "p95": 72
+        },
+        "gap_ms": {
+          "count": 70,
+          "p50": 72.2,
+          "p95": 370.44
+        }
+      },
+      "shoulders": {
+        "per_second": 2.78,
+        "age_ms": {
+          "count": 25,
+          "p50": 228,
+          "p95": 353
+        },
+        "gap_ms": {
+          "count": 24,
+          "p50": 361.17,
+          "p95": 462.1
+        }
+      }
+    }
+  ]
+}

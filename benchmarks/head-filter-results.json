@@ -1,0 +1,104 @@
+{
+  "scope": "Generated yaw with bounded 0.63-degree input noise and a 650 ms tracking gap. 60 Hz render simulation.",
+  "metrics": "Each result averages four input noise phases. This measures response to labelled software inputs.",
+  "baselineRevision": "5e235dc4f9dbfe16c9ffec6745934a3f21c825bb",
+  "baselineTrackingSha256": "36472ecbf3e42e77d1666ef636d3f15fd2c23e98253d0ff7e5567dac49ac8904",
+  "currentTrackingSha256": "dbb80d1e4aaaf6dcafb22d4660603381d61621914ad21b3711c593efe0be5bb2",
+  "results": [
+    {
+      "cadence": "5 Hz",
+      "baseline": {
+        "idleRmsDegrees": 0.343,
+        "subtleRmsDegrees": 0.56,
+        "slowTurnRmsDegrees": 3.04,
+        "reversalRmsDegrees": 19.631,
+        "reversalSettlingMs": 204.167,
+        "reacquisitionMs": 175
+      },
+      "current": {
+        "idleRmsDegrees": 0.325,
+        "subtleRmsDegrees": 0.56,
+        "slowTurnRmsDegrees": 3.042,
+        "reversalRmsDegrees": 19.627,
+        "reversalSettlingMs": 204.167,
+        "reacquisitionMs": 175
+      }
+    },
+    {
+      "cadence": "10 Hz",
+      "baseline": {
+        "idleRmsDegrees": 0.374,
+        "subtleRmsDegrees": 0.424,
+        "slowTurnRmsDegrees": 1.524,
+        "reversalRmsDegrees": 10.519,
+        "reversalSettlingMs": 158.333,
+        "reacquisitionMs": 79.167
+      },
+      "current": {
+        "idleRmsDegrees": 0.296,
+        "subtleRmsDegrees": 0.395,
+        "slowTurnRmsDegrees": 1.526,
+        "reversalRmsDegrees": 10.516,
+        "reversalSettlingMs": 158.333,
+        "reacquisitionMs": 79.167
+      }
+    },
+    {
+      "cadence": "15 Hz",
+      "baseline": {
+        "idleRmsDegrees": 0.386,
+        "subtleRmsDegrees": 0.411,
+        "slowTurnRmsDegrees": 1.043,
+        "reversalRmsDegrees": 6.636,
+        "reversalSettlingMs": 116.667,
+        "reacquisitionMs": 116.667
+      },
+      "current": {
+        "idleRmsDegrees": 0.244,
+        "subtleRmsDegrees": 0.333,
+        "slowTurnRmsDegrees": 1.045,
+        "reversalRmsDegrees": 6.6,
+        "reversalSettlingMs": 120.833,
+        "reacquisitionMs": 116.667
+      }
+    },
+    {
+      "cadence": "30 Hz",
+      "baseline": {
+        "idleRmsDegrees": 0.331,
+        "subtleRmsDegrees": 0.344,
+        "slowTurnRmsDegrees": 0.889,
+        "reversalRmsDegrees": 3.406,
+        "reversalSettlingMs": 91.667,
+        "reacquisitionMs": 112.5
+      },
+      "current": {
+        "idleRmsDegrees": 0.107,
+        "subtleRmsDegrees": 0.23,
+        "slowTurnRmsDegrees": 0.889,
+        "reversalRmsDegrees": 3.224,
+        "reversalSettlingMs": 91.667,
+        "reacquisitionMs": 112.5
+      }
+    },
+    {
+      "cadence": "Irregular",
+      "baseline": {
+        "idleRmsDegrees": 0.362,
+        "subtleRmsDegrees": 0.524,
+        "slowTurnRmsDegrees": 2.468,
+        "reversalRmsDegrees": 12.907,
+        "reversalSettlingMs": 166.667,
+        "reacquisitionMs": 112.5
+      },
+      "current": {
+        "idleRmsDegrees": 0.29,
+        "subtleRmsDegrees": 0.497,
+        "slowTurnRmsDegrees": 2.469,
+        "reversalRmsDegrees": 12.889,
+        "reversalSettlingMs": 166.667,
+        "reacquisitionMs": 112.5
+      }
+    }
+  ]
+}

@@ -5,7 +5,7 @@ import { pathToFileURL } from "node:url";
 import * as current from "../live2d-work/preview/tracking.mjs";
 
 function measure(module, hz) {
-  const angularFilter = module.adaptiveFilter(), head = module.headMotion();
+  const angularFilter = (module.headAngleFilter ?? module.adaptiveFilter)(), head = module.headMotion();
   const shown = { ...module.neutralPose };
   const frames = [];
   const tick = 1000 / 60, captureEvery = Math.round(60 / hz);
@@ -57,5 +57,6 @@ for (const row of results.after) {
   assert.ok(row.largestStepDuringLossDegrees < 2);
   assert.ok(row.stopSettleMs !== null && row.reverseSettleMs !== null && row.reacquireWithinOneDegreeMs !== null);
 }
-await writeFile(new URL("./motion-stability-results.json", import.meta.url), JSON.stringify(results, null, 2) + "\n");
+const output = process.argv[3] ?? new URL("./motion-stability-results.json", import.meta.url);
+await writeFile(output, JSON.stringify(results, null, 2) + "\n");
 console.log(JSON.stringify(results));
