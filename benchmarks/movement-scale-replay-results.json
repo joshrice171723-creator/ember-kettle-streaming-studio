@@ -1,0 +1,60 @@
+{
+  "generatedAtUtc": "2026-11-29T22:17:19.173Z",
+  "method": "300 fixed poses passed through the production turn-coupling, movement-scale, and soft-clamp functions.",
+  "sourceSha256": "60f03aff8c80eca3283b08a4d9c078014fa3b1a66d868e978e54ae4153baaa99",
+  "settings": {
+    "before": {
+      "headMovementScale": 0.3,
+      "bodyMovementScale": 0.3,
+      "headTurnMaxX": 15,
+      "headTurnMaxY": 15
+    },
+    "after": {
+      "headMovementScale": 0.45,
+      "bodyMovementScale": 0.45,
+      "headTurnMaxX": 18,
+      "headTurnMaxY": 18
+    },
+    "smoothing": 0.85,
+    "bodyFollowRatio": [
+      0,
+      0,
+      0
+    ]
+  },
+  "baseline": {
+    "heldPoses": 300,
+    "meanAbsProfileYawDeg": 7.389,
+    "p95AbsProfileYawDeg": 13.5,
+    "maxAbsProfileYawDeg": 13.5,
+    "maxAbsFrontYawDeg": 12.042,
+    "maxAbsFrontPitchDeg": 4.5,
+    "meanAbsHeadPitchDeg": 1.35,
+    "maxAbsHeadRollDeg": 4.5,
+    "meanAbsBodyYaw": 1.308,
+    "maxAbsBodyYaw": 3,
+    "maxAbsBodyPitch": 0.45,
+    "maxAbsBodyRoll": 0.45,
+    "maxAbsShoulderLift": 0.105
+  },
+  "candidate": {
+    "heldPoses": 300,
+    "meanAbsProfileYawDeg": 11.084,
+    "p95AbsProfileYawDeg": 20.25,
+    "maxAbsProfileYawDeg": 20.25,
+    "maxAbsFrontYawDeg": 17.046,
+    "maxAbsFrontPitchDeg": 6.75,
+    "meanAbsHeadPitchDeg": 2.025,
+    "maxAbsHeadRollDeg": 6.75,
+    "meanAbsBodyYaw": 1.962,
+    "maxAbsBodyYaw": 4.5,
+    "maxAbsBodyPitch": 0.675,
+    "maxAbsBodyRoll": 0.675,
+    "maxAbsShoulderLift": 0.158
+  },
+  "limits": [
+    "This replay measures parameter range, not rendered image quality or anatomical accuracy.",
+    "The 300 inputs are held synthetic poses. They are not webcam recordings.",
+    "Smoothing is unchanged. This replay does not measure latency or rest jitter."
+  ]
+}
