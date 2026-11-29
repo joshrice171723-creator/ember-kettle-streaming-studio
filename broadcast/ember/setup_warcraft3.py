@@ -70,7 +70,10 @@ def main():
         text = source.read_text(encoding="utf-8")
         if "WORLD OF WARCRAFT" not in text:
             raise ValueError(f"Expected game label missing from {source}")
+        if "<h1>Ember Kettle</h1>" not in text:
+            raise ValueError(f"Expected streamer label missing from {source}")
         text = text.replace("WORLD OF WARCRAFT", "WARCRAFT 3: HERO WARS")
+        text = text.replace("<h1>Ember Kettle</h1>", "<h1>joshriceplays171723</h1>")
         text = text.replace("Raid chat", "Twitch chat").replace("Raid desk", "Hero Wars desk")
         new_art.append((destination, text))
 
