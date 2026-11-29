@@ -15,6 +15,7 @@ const modules = join(preview, "node_modules");
 const models = join(preview, "../runtime/Ember Kettle");
 const broadcast = join(process.env.LOCALAPPDATA, "WoW Broadcast");
 const port = Number(process.env.EMBER_PREVIEW_PORT ?? 17838);
+const meshMode = process.env.EMBER_PROFILE_MESH === "dense" ? "dense" : "standard";
 const host = `127.0.0.1:${port}`;
 const origin = `http://${host}`;
 const python = join(broadcast, "Tracking/.venv/Scripts/python.exe");
@@ -66,6 +67,7 @@ for (const name of ["/preview.mjs", "/profiles.mjs", "/deform.mjs", "/registrati
   viewerHash.update(await readFile(assets.get(name)[0]));
 }
 for (const file of ["camera.mjs", "capture.py", "speech.py", "output-size.mjs"]) viewerHash.update(await readFile(join(preview, file)));
+viewerHash.update(meshMode);
 const viewerVersion = viewerHash.digest("hex").slice(0, 12);
 
 let lastMotion = null;
@@ -244,7 +246,7 @@ const server = createServer(async (request, response) => {
       return;
     }
     if (pathname === "/studio") {
-      send(response, 200, { ...studio.snapshot(), viewerVersion });
+      send(response, 200, { ...studio.snapshot(), viewerVersion, meshMode });
       return;
     }
     if (pathname === "/studio/live") {
@@ -254,11 +256,11 @@ const server = createServer(async (request, response) => {
       });
       studio.viewers.add(response);
       response.on("close", () => studio.viewers.delete(response));
-      response.write(`retry: 150\ndata: ${JSON.stringify({ ...studio.snapshot(), viewerVersion })}\n\n`);
+      response.write(`retry: 150\ndata: ${JSON.stringify({ ...studio.snapshot(), viewerVersion, meshMode })}\n\n`);
       return;
     }
     if (pathname === "/health") {
-      send(response, 200, { service: "Ember Kettle Live2D", liveMotion: true, studio: true, viewerVersion });
+      send(response, 200, { service: "Ember Kettle Live2D", liveMotion: true, studio: true, viewerVersion, meshMode });
       return;
     }
     if (pathname.startsWith("/import/")) {

@@ -237,6 +237,7 @@ async function load() {
   const avatar = new PIXI.Container();
   app.stage.addChild(avatar);
   let model, profiles, projection, nativeSurfaces;
+  let profileMeshMode = "standard";
   let renderTime = performance.now();
   let renderedPose = values;
   let frame = framingPresets.half;
@@ -262,7 +263,7 @@ async function load() {
     const selected = await newModel(url, revision);
     let sideViews;
     try {
-      if (url === originalModel) sideViews = await loadProfiles(PIXI, app.screen);
+      if (url === originalModel) sideViews = await loadProfiles(PIXI, app.screen, profileMeshMode === "dense" ? 2 : 1);
       const internal = selected.internalModel;
       const core = internal.coreModel;
       const parameters = core.getModel().parameters;
@@ -338,6 +339,7 @@ async function load() {
   }
   function readStudio(event) {
     const next = JSON.parse(event.data);
+    if (next.meshMode) profileMeshMode = output && next.meshMode === "dense" ? "dense" : "standard";
     if (next.viewerVersion) {
       if (viewerVersion && viewerVersion !== next.viewerVersion) { location.reload(); return; }
       viewerVersion = next.viewerVersion;
@@ -383,7 +385,9 @@ async function load() {
     model?.update(elapsed);
     relay(now);
   });
-  connectMotion(output ? observeOutput(app, viewerVersion) : undefined);
+  connectMotion(output ? observeOutput(app, viewerVersion, () => ({
+    meshMode: profileMeshMode, profileVertices: profiles?.vertexCount ?? 0,
+  })) : undefined);
   camera.addEventListener("click", () => changeCamera(cameraState === "ready" ? "stop" : "start"));
   calibrate.addEventListener("click", () => changeCamera("calibrate"));
   microphone.addEventListener("change", () => changeCamera(microphone.checked ? "mic/on" : "mic/off"));

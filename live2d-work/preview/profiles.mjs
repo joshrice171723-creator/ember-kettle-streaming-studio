@@ -72,10 +72,12 @@ function loadTexture(PIXI, url) {
   });
 }
 
-async function makeLayer(PIXI, view, part, atlas, index) {
+async function makeLayer(PIXI, view, part, atlas, index, meshDensity) {
   const head = part === "head";
   const texture = await loadTexture(PIXI, `${root}${view.id}-${part}.png`);
-  const { points, uvs, indices } = makeGrid(view[part], head ? 30 : 24, head ? 30 : 28, head ? view.eyes : []);
+  const { points, uvs, indices } = meshDensity === 2
+    ? makeGrid(view[part], head ? 60 : 48, head ? 60 : 56, head ? view.eyes : [])
+    : makeGrid(view[part], head ? 30 : 24, head ? 30 : 28, head ? view.eyes : []);
   const mesh = new PIXI.SimpleMesh(texture, points.slice(), uvs, indices);
   const layer = new PIXI.Container();
   layer.addChild(mesh);
@@ -223,7 +225,7 @@ function poseLayer(part, frame, heading, opacity) {
   return [x, y, (right - left) / 88];
 }
 
-export async function loadProfiles(PIXI, screen) {
+export async function loadProfiles(PIXI, screen, meshDensity = 1) {
   const response = await fetch(`${root}artwork.json`);
   if (!response.ok) throw new Error("Could not load the side profile artwork.");
   const { width, height, views } = await response.json();
@@ -232,8 +234,8 @@ export async function loadProfiles(PIXI, screen) {
   const bodyLayer = new PIXI.Container();
   const parts = await Promise.all(views.map(async (view, index) => ({
     view,
-    head: await makeLayer(PIXI, view, "head", atlas, index),
-    body: await makeLayer(PIXI, view, "body"),
+    head: await makeLayer(PIXI, view, "head", atlas, index, meshDensity),
+    body: await makeLayer(PIXI, view, "body", undefined, undefined, meshDensity),
   })));
   // Always composite the incoming, wider-angle view over its neighbour.
   for (const { head, body } of [...parts].sort((a, b) => Math.abs(a.view.angle) - Math.abs(b.view.angle))) {
@@ -249,6 +251,7 @@ export async function loadProfiles(PIXI, screen) {
 
   return {
     headLayer, bodyLayer, width, height,
+    vertexCount: parts.reduce((count, part) => count + (part.head.mesh.vertices.length + part.body.mesh.vertices.length) / 2, 0),
     render(pose, now, compensation = 0, transform) {
       const dt = lastTime === undefined ? 0 : clamp(now - lastTime, 0, 70);
       lastTime = now;

@@ -6,7 +6,7 @@ function summarize(values) {
 }
 
 // postrender means the renderer submitted the frame. Monitor scanout is measured separately.
-export function observeOutput(app, viewerVersion) {
+export function observeOutput(app, viewerVersion, profileDetails = () => ({})) {
   const id = crypto.randomUUID();
   let last = performance.now(), started = last, submittedAt = last, pending;
   let intervals = [], draw = [], delivery = [], capture = [];
@@ -23,7 +23,7 @@ export function observeOutput(app, viewerVersion) {
       pending = undefined;
     }
     if (now - started < 3000) return;
-    const data = { id, viewerVersion, source: window.obsstudio ? "OBS" : "Browser", width: app.screen.width, height: app.screen.height,
+    const data = { id, viewerVersion, ...profileDetails(), source: window.obsstudio ? "OBS" : "Browser", width: app.screen.width, height: app.screen.height,
       bufferWidth: app.view.width, bufferHeight: app.view.height,
       elapsedMs: Math.round(now - started), frameGapMs: summarize(intervals), submitMs: summarize(draw),
       readToSubmitMs: summarize(capture), sendToSubmitMs: summarize(delivery) };

@@ -1,0 +1,37 @@
+{
+  "measuredAtUtc": "2026-11-29T09:44:55.713Z",
+  "health": {
+    "service": "Ember Kettle Live2D",
+    "liveMotion": true,
+    "studio": true,
+    "viewerVersion": "46cc34c6e544",
+    "meshMode": "dense"
+  },
+  "obs": {
+    "viewerVersion": "46cc34c6e544",
+    "meshMode": "dense",
+    "profileVertices": 27620,
+    "width": 800,
+    "height": 920,
+    "frameGapMs": {
+      "count": 174,
+      "p50": 16.6,
+      "p95": 32.2,
+      "p99": 63.2,
+      "max": 77.5
+    },
+    "submitMs": {
+      "count": 174,
+      "p50": 8.4,
+      "p95": 20.5,
+      "p99": 51.8,
+      "max": 53.2
+    }
+  },
+  "camera": {
+    "state": "starting",
+    "face": false,
+    "calibrated": false,
+    "shoulders": false
+  }
+}
