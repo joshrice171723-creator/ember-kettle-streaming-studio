@@ -86,6 +86,11 @@ async function makeLayer(PIXI, view, part, atlas, index) {
   const [pendantX, pendantY] = view.pendant;
   const direction = Math.sign(view.angle);
   const quarter = Math.abs(view.angle) === 45;
+  const noseTip = head && quarter ? [direction < 0 ? 463 : 873, 495] : null;
+  // The quarter-to-front grid moves the tip outward while the lip moves inward.
+  // Measure that extra projection so the overlap does not extend the painted nose.
+  const noseOvershoot = noseTip ? Math.max(0, direction * (
+    turnOffset(true, view.angle, 0, ...noseTip)[0] - turnOffset(true, view.angle, 0, mouthX, mouthY)[0])) : 0;
   function weightsAt(x, y) {
     const near = turnOffset(head, view.angle, quarter ? 0 : direction * 45, x, y);
     const far = quarter ? turnOffset(head, view.angle, direction * 90, x, y) : [0, 0];
@@ -93,6 +98,7 @@ async function makeLayer(PIXI, view, part, atlas, index) {
       shoulder: smooth(570, 690, y) * (1 - smooth(800, 1320, y)) };
     return {
       near, far,
+      noseTip: noseTip ? feature(x, y, noseTip[0], noseTip[1], 65, 22) : 0,
       upper: clamp((pivotY + 28 - y) / 260, 0, 1),
       depth: feature(x, y, mouthX - direction * 44, mouthY - 57, 154, 174),
       hairBase: feature(x, y, tailRootX, tailRootY, 100, 101),
@@ -112,7 +118,7 @@ async function makeLayer(PIXI, view, part, atlas, index) {
   const weights = Array.from({ length: points.length / 2 }, (_, i) => weightsAt(points[i * 2], points[i * 2 + 1]));
   const animateMouth = head ? profileMouth(PIXI, atlas, view, index, layer, weightsAt) : undefined;
   const ink = head ? layer.addChild(new PIXI.Graphics()) : undefined;
-  return { head, view, layer, mesh, points, weights, weightsAt, ink, animateMouth };
+  return { head, view, layer, mesh, points, weights, weightsAt, ink, animateMouth, noseOvershoot };
 }
 
 function paintFeatures(part, frame, project) {
@@ -165,8 +171,10 @@ function poseLayer(part, frame, heading, opacity) {
   const socketSin = Math.sin(frame.bodyRoll * radians), socketCos = Math.cos(frame.bodyRoll * radians);
   const viewSide = Math.sign(view.angle);
   const upward = Math.max(0, frame.pitch);
+  const noseRetraction = head && quarter ? near * part.noseOvershoot * smooth(.01, .12, frame.headQuarter)
+    * (1 - smooth(.8, .95, shape.quarter)) : 0;
   function project(x, y, weight = part.weightsAt(x, y), result = []) {
-    x += near * weight.near[0] + far * weight.far[0];
+    x += near * weight.near[0] + far * weight.far[0] - viewSide * noseRetraction * (weight.noseTip ?? 0);
     y += near * weight.near[1] + far * weight.far[1];
     const restX = x - pivotX, restY = y - pivotY;
     if (head) {
@@ -270,7 +278,7 @@ export async function loadProfiles(PIXI, screen) {
         brows: [pose.ParamBrowRY, pose.ParamBrowLY],
         bodyLift: -pose.ParamBodyAngleY * 3.5, bodyRoll: pose.ParamBodyAngleZ * 1.35,
         frontBodyTilt: -frontBody.tilt, bodyTurnWeight: 1 - bodyBlend.front,
-        headShape, bodyShape,
+        headShape, bodyShape, headQuarter: headBlend.quarter,
         headRoll: pose.ParamAngleZ, breath: frontBody.breath, headShift: -compensation * head / 90,
         mountX: frontX * bodyBlend.front, mountY: frontY * bodyBlend.front,
         shoulders: [pose.ParamShoulderRight, pose.ParamShoulderLeft],

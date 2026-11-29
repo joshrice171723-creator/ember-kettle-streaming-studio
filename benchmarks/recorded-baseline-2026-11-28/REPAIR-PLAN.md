@@ -138,3 +138,24 @@ The next 25.9-second sample averaged 13.37. Tracking detected a face in 10 of 16
 The camera and microphone reported ready. Calibration completed. The tracking settings matched the pre-update values.
 These browser measurements fall below the 30 FPS target. Camera input, browser output, OBS output, and game FPS use separate clocks.
 [Installation](installed-release.json) · [First sample](installed-camera-test.json) · [Second sample](installed-camera-warm.json)
+
+## Follow-up for the long nose
+
+At intermediate turns, the quarter-view warp pulled the nose tip outward while moving the upper lip inward.
+The repair measures this extra horizontal distance separately on each side.
+It retracts a small area around the tip during the transition. It releases before the painted quarter view.
+
+| Control | Before | Repaired | Painted quarter view |
+| --- | ---: | ---: | ---: |
+| −33° yaw, tip ahead of upper lip | 50.59 px | 32.03 px | 33.34 px at −45° |
+| +33° yaw, tip ahead of upper lip | 51.35 px | 32.51 px | 33.83 px at +45° |
+
+Neutral, ±45°, and ±90° pictures matched their original pixels. The body crops also matched.
+Lip landmarks moved at most 0.36 px at ±33°. Bridge landmarks moved about 0.07 px.
+The sampled solid face regions gained zero translucent pixels.
+Peak one-degree image change rose from 6.630 to 6.705 left and from 6.497 to 6.744 right.
+The nose repair addresses length. A seam or small notch under the tip can still appear near 34°.
+[Matched images](../nose-repair-20261129-comparison.png) · [Measurements](../nose-repair-20261129-report.json)
+
+The 16 motion tests and TypeScript checks passed on this build.
+All 64 extracted package files matched their sources. The ZIP SHA-256 is `6a6920c0c504de138ed2d71c87d51d5e7e064ffe63152a40f7f39eedabaf54f9`.
