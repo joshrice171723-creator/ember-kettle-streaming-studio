@@ -9,14 +9,14 @@ from pathlib import Path
 def make_collection(original, artwork):
     data = copy.deepcopy(original)
     names = {
-        "World of Warcraft": "Warcraft III: Reforged",
-        "Raid desk and Twitch chat": "Warcraft III desk and Twitch chat",
-        "Forge desk and Twitch chat": "Warcraft III forge and Twitch chat",
-        "Raid desk": "Warcraft III + Chat",
-        "Raid desk + camera": "Warcraft III + Chat + Camera",
-        "Forge live": "Warcraft III + Chat + Ember",
-        "Full gameplay": "Warcraft III Gameplay",
-        "WoW + Ember Kettle": "Warcraft III + Ember Kettle",
+        "World of Warcraft": "Warcraft 3 Hero Wars",
+        "Raid desk and Twitch chat": "Hero Wars desk and Twitch chat",
+        "Forge desk and Twitch chat": "Hero Wars forge and Twitch chat",
+        "Raid desk": "Hero Wars Raid Desk",
+        "Raid desk + camera": "Hero Wars Raid Desk + Camera",
+        "Forge live": "Hero Wars Raid Desk + Ember",
+        "Full gameplay": "Hero Wars Gameplay",
+        "WoW + Ember Kettle": "Hero Wars + Ember Kettle",
     }
     found = {source["name"] for source in data["sources"]}
     missing = set(names) - found
@@ -39,8 +39,8 @@ def make_collection(original, artwork):
 
     for item in data["scene_order"]:
         item["name"] = names.get(item["name"], item["name"])
-    data["name"] = "Warcraft III Reforged"
-    data["current_scene"] = data["current_program_scene"] = "Warcraft III + Ember Kettle"
+    data["name"] = "Warcraft 3 Hero Wars"
+    data["current_scene"] = data["current_program_scene"] = "Hero Wars Raid Desk + Ember"
 
     sources = {source["uuid"]: source["name"] for source in data["sources"]}
     if len(sources) != len(data["sources"]):
@@ -70,15 +70,15 @@ def main():
         text = source.read_text(encoding="utf-8")
         if "WORLD OF WARCRAFT" not in text:
             raise ValueError(f"Expected game label missing from {source}")
-        text = text.replace("WORLD OF WARCRAFT", "WARCRAFT III: REFORGED")
-        text = text.replace("Raid chat", "Twitch chat").replace("Raid desk", "Warcraft III desk")
+        text = text.replace("WORLD OF WARCRAFT", "WARCRAFT 3: HERO WARS")
+        text = text.replace("Raid chat", "Twitch chat").replace("Raid desk", "Hero Wars desk")
         new_art.append((destination, text))
 
     for destination, text in new_art:
         destination.write_text(text, encoding="utf-8")
     target.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
     print(f"Created {target}")
-    print("Select Scene Collection > Warcraft III Reforged in OBS.")
+    print("Select Scene Collection > Warcraft 3 Hero Wars in OBS.")
     print("Use a full-screen game for automatic game capture.")
 
 
