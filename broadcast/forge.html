@@ -53,22 +53,34 @@ header{position:absolute;inset:0 0 auto;height:65px;pointer-events:none}
 .brand{
   position:absolute;
   left:22px;
-  top:8px;
+  top:4px;
+  isolation:isolate;
   color:#fff1d7;
-  font:35px/1.1 Georgia,serif;
-  text-shadow:0 2px 8px #000,0 0 14px rgba(228,179,105,.2);
+  font:40px/1.1 Georgia,serif;
+  text-shadow:0 2px 8px #000,0 0 16px rgba(228,179,105,.28);
+}
+.brand::before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  left:-16px;
+  top:-7px;
+  width:264px;
+  height:61px;
+  background:radial-gradient(ellipse at 28% 72%,rgba(13,157,153,.22),transparent 65%),linear-gradient(90deg,rgba(1,11,15,.42),transparent);
+  filter:blur(5px);
 }
 .brand::after{
   content:"";
   position:absolute;
-  left:-8px;
-  top:44px;
-  width:219px;
-  height:8px;
-  border-top:1px solid #cfac72;
-  background:linear-gradient(90deg,rgba(17,175,166,.65),transparent);
-  clip-path:polygon(0 0,72% 0,76% 100%,80% 0,100% 0,100% 1px,81% 1px,76% 100%,71% 1px,0 1px);
-  filter:drop-shadow(0 0 4px #22bdb0);
+  left:-10px;
+  top:49px;
+  width:245px;
+  height:9px;
+  border-top:2px solid #dfbd7c;
+  background:linear-gradient(90deg,rgba(17,175,166,.72),rgba(17,175,166,.28) 66%,transparent);
+  clip-path:polygon(0 0,72% 0,76% 100%,80% 0,100% 0,100% 2px,81% 2px,76% 100%,71% 2px,0 2px);
+  filter:drop-shadow(0 0 3px #e0b96d) drop-shadow(0 0 7px #12c9c0);
 }
 .game-title{
   position:absolute;
