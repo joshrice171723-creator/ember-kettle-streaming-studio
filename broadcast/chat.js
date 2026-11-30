@@ -46,7 +46,10 @@ function showAlert(text) {
   document.getElementById('alert-text').textContent = text;
   alert.classList.add('show');
   clearTimeout(alertTimer);
-  alertTimer = setTimeout(() => alert.classList.remove('show'), 6500);
+  alertTimer = setTimeout(() => {
+    alert.classList.remove('show');
+    document.getElementById('alert-text').textContent = 'STREAM ALERTS';
+  }, 6500);
 }
 
 function appendEmotes(row, content, encodedEmotes = '') {
@@ -89,7 +92,13 @@ function receive(line, socket) {
     const i = tag.indexOf('=');
     return [tag.slice(0,i),decodeTag(tag.slice(i+1))];
   }));
-  if (command === '366') { retry = 1000; statusLine.textContent = 'Connected to Twitch'; return; }
+  if (command === '366') {
+    retry = 1000;
+    statusLine.textContent = 'Connected to Twitch';
+    statusLine.classList.add('connected');
+    statusLine.classList.remove('reconnecting');
+    return;
+  }
   if (command === 'RECONNECT') { socket.close(); return; }
   const body = args.includes(' :') ? args.slice(args.indexOf(' :') + 2) : '';
   if (command === 'CLEARMSG' || command === 'CLEARCHAT') {
@@ -138,6 +147,8 @@ function connect() {
   socket.onmessage = event => event.data.trimEnd().split('\r\n').forEach(line => receive(line,socket));
   socket.onclose = () => {
     statusLine.textContent = 'Reconnecting to Twitch…';
+    statusLine.classList.remove('connected');
+    statusLine.classList.add('reconnecting');
     messages.replaceChildren();
     setTimeout(connect,retry);
     retry = Math.min(retry*2,30000);

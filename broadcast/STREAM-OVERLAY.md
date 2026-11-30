@@ -1,27 +1,38 @@
 # Warcraft 3 stream overlay
 
-The active OBS scene uses `Hero Wars forge and Twitch chat` as its background layer.
-The source template is `forge.html`.
-The template includes the game frame, Twitch chat, follower goal, recent event labels, alert banner, tip link, and music card.
+The OBS scene is `Hero Wars Raid Desk + Ember` in the `Warcraft 3 Hero Wars` collection.
+The scene uses a 1280×720 canvas.
+The browser source loads `%LOCALAPPDATA%\WoW Broadcast\Artwork\warcraft3-forge.html`.
 
-The chat connects to `joshriceplays171723` and renders Twitch emotes.
-The chat can update the latest subscription and cheer labels.
-The alert banner can show subscription, cheer, and raid events received through Twitch chat.
+The overlay uses the moon and clouds from `hero-wars-night.png`.
+The right panel uses the layered city scene in `hero-wars-city.svg`.
+The game capture uses Fit bounds at x24, y96, inside a 978×487 aperture.
+This preserves the source aspect ratio and shows the complete game capture.
+The overlay uses shared gold edges, dark panel faces, cream text, and restrained teal light.
+The Twitch goal widget uses OBS custom CSS for the clipped gold frame and live count.
+The chat status dot turns green after Twitch IRC connects and amber while it reconnects.
 
-Follower counts, goals, tips, and music need connected data sources.
-Do not show sample names, amounts, or payment links to viewers.
+Twitch chat connects to `joshriceplays171723` through anonymous IRC.
+IRC does not replay old messages after a browser source starts.
+It displays new public chat messages and Twitch emotes when the WebSocket connects.
+The OBS Twitch chat dock remains available for moderation and message history.
 
-The installed settings file is `%LOCALAPPDATA%\WoW Broadcast\Artwork\overlay-config.js`.
-Set `followerCount` and `followerGoal` to display a configured goal.
-Set `tipUrl` to a public HTTPS payment page to show the tip button.
-Set `track` and `artist` to show current music details.
-Set `lastFollower`, `lastSubscription`, `lastCheer`, and `lastTip` to show recent activity.
-These values stay static until an event service updates them.
+Twitch's native goal source provides the live follower count and target.
+The installed source CSS restyles the native widget and keeps its real count.
+The native alert source handles Twitch follow, subscription, cheer, and raid alerts.
+The overlay also shows new subscription and cheer events from IRC.
+The top alert plaque shows `STREAM ALERTS` until a real event replaces it.
+The plaque returns to its idle label after each event.
 
-Connect a Twitch alert service to get live follower events and goals.
-Connect a payment provider to accept external tips.
-These services require account authorization and payment setup.
-Twitch Bits and subscriptions use Twitch monetization settings.
+The Stripe tip link is stored in `overlay-config.js`.
+The Twitch video overlay cannot open a viewer's browser when they click its pixels.
+Viewers must use the Twitch About panel to open the tip link.
+The scene does not receive Stripe payment events.
 
-OBS can keep the old browser page in memory while it stays open.
-Refresh the browser source after the stream ends to load file changes.
+Follower, subscription, cheer, and tip labels in the footer show `Waiting for event` until their sources provide real values.
+The now-playing card shows `Music source not connected` until a music source supplies track data.
+Do not add sample names, counts, tracks, or payment events.
+
+Refresh the OBS browser source after changing installed HTML or config files.
+Run `python broadcast/ember/setup_warcraft3.py --refresh-artwork` to back up and copy the tracked artwork.
+The script stores the styled goal source CSS when it creates or updates an OBS collection.

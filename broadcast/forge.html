@@ -3,52 +3,430 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=1280,initial-scale=1">
-<title>Warcraft 3 Hero Wars stream desk</title>
+<title>Boromar | Warcraft 3: Hero Wars</title>
 <style>
-:root{color-scheme:dark;--gold:#e3b66e;--teal:#1bbab0;--panel:#07151deF;--line:#806344;--text:#f6eddb;--muted:#b8b7b1}
-*{box-sizing:border-box}body{margin:0;width:1280px;height:720px;overflow:hidden;background:#000 url("hero-wars-night.png") center/cover no-repeat;color:var(--text);font:16px "Segoe UI",sans-serif}
-header{position:absolute;left:18px;right:18px;top:0;height:64px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
-h1{font:32px Georgia;margin:0}.game-title{font-size:14px;font-weight:700;letter-spacing:2px;color:var(--gold)}
-main,.portrait,aside{position:absolute;border:1px solid var(--line)}main{left:13px;top:69px;width:1010px;height:569px;background:#071319}
-.portrait{left:1035px;top:69px;width:232px;height:259px;border:0;background:transparent}
-aside{left:1035px;top:340px;width:232px;bottom:78px;padding:12px;background:var(--panel);display:flex;flex-direction:column;border-radius:4px}
-h2{font:20px Georgia;margin:0}.status{font-size:12px;color:var(--muted);margin-top:3px;min-height:16px}
-.goal{display:none;margin:10px 0 4px;padding:9px 10px 10px;background:linear-gradient(120deg,#102b31,#0a1a22);border:1px solid #41605a;border-radius:5px}.goal.enabled{display:block}
-.goal-head{display:flex;justify-content:space-between;align-items:center;font-size:11px;font-weight:700;letter-spacing:1.3px;color:#e7d2a5}.goal-count{font-size:12px;letter-spacing:0;color:#fff}
-.goal-track{height:7px;margin-top:7px;border-radius:7px;background:#1b2d34;overflow:hidden}.goal-fill{height:100%;width:0;background:linear-gradient(90deg,#14a89f,#47e0c7);border-radius:7px;transition:width .45s ease}
-.goal-note{margin-top:5px;font-size:10px;color:#9fb1b1}
-#messages{overflow:hidden;margin-top:8px;display:flex;flex-direction:column;justify-content:flex-end;flex:1;gap:7px;min-height:0}
-.msg{flex:none;overflow-wrap:anywhere;font:14px/1.28 "Segoe UI";padding:6px 7px;background:#0d2028d9;border-left:2px solid #765c3b;border-radius:2px}.msg.notice{color:#ffd991;background:#302515b8;border-left-color:var(--gold)}
-.name{font-weight:700;color:#f1c17b}.emote{width:auto;height:26px;max-width:52px;vertical-align:middle;object-fit:contain;margin:0 2px}
-.tips{display:none;margin-top:8px;min-height:34px;padding:7px 10px;text-align:center;border:1px solid #b28a46;border-radius:5px;background:linear-gradient(120deg,#2e2513,#151c1b);color:#f8dc9c;text-decoration:none;font-size:13px;font-weight:700}
-.tips.enabled{display:block}.tip-icon{margin-right:7px;color:#f4c344}
-.alert{position:absolute;left:50%;top:12px;transform:translate(-50%,-18px);opacity:0;pointer-events:none;max-width:540px;padding:10px 22px;border:1px solid #c5a064;border-radius:30px;background:#080f17ed;box-shadow:0 0 28px #12bdb055;color:#ffedca;font:600 18px Georgia;text-align:center;transition:opacity .2s ease,transform .2s ease;white-space:nowrap}
-.alert.show{opacity:1;transform:translate(-50%,0)}.alert-icon{color:#51e1d2;margin-right:10px}
-footer{position:absolute;left:14px;right:14px;bottom:8px;height:58px;display:flex;align-items:stretch;padding:5px 8px;border:1px solid #765a38;border-radius:8px;background:linear-gradient(100deg,#081820f5,#081219f2);box-shadow:0 0 20px #0009}
-.now-playing{display:none;width:252px;flex:none;align-items:center;gap:10px;padding:4px 10px;border-right:1px solid #53615c}.now-playing.enabled{display:flex}.music-mark{width:35px;height:35px;display:grid;place-items:center;border-radius:5px;background:#12343a;color:#5de0d2;font-size:19px}.track-label{color:var(--gold);font-size:9px;font-weight:700;letter-spacing:1.4px}.track-title{margin-top:3px;font:14px Georgia;color:#fff}.track-artist{margin-top:1px;font-size:10px;color:#bfc7c3}
-.recent{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:9px;padding:2px 8px;border-right:1px solid #40514f}.recent:last-child{border:0}.recent-icon{color:var(--gold);font-size:18px}.recent-copy{min-width:0}.recent-label{color:var(--gold);font-size:9px;font-weight:700;letter-spacing:1.1px}.recent-value{margin-top:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:13px Georgia;color:#f6eddb}
+:root{
+  color-scheme:dark;
+  --gold:#c69b58;
+  --gold-light:#ffe2aa;
+  --teal:#1bc7b7;
+  --text:#fff1da;
+  --night:#02080d;
+  --panel:#04151b;
+}
+*{box-sizing:border-box}
+body{
+  position:relative;
+  width:1280px;
+  height:720px;
+  margin:0;
+  overflow:hidden;
+  background:transparent;
+  color:var(--text);
+  font:15px "Segoe UI",sans-serif;
+}
+.night{
+  position:absolute;
+  background-color:#000;
+  background-image:url("hero-wars-night.png"),url("ember/hero-wars-night.png");
+  background-repeat:no-repeat;
+  background-size:1280px 720px;
+  pointer-events:none;
+}
+.night-top{left:0;top:0;width:1280px;height:65px;background-position:0 0}
+.night-left{left:0;top:65px;width:14px;height:570px;background-position:0 -65px}
+.night-right{left:1009px;top:65px;width:271px;height:570px;background-position:-909px -65px}
+.night-bottom{left:0;top:635px;width:1280px;height:85px;background-position:0 -635px}
+.city{
+  position:absolute;
+  left:1022px;
+  top:63px;
+  width:248px;
+  height:585px;
+  background-image:url("hero-wars-city.svg"),url("ember/hero-wars-city.svg");
+  background-position:center;
+  background-repeat:no-repeat;
+  background-size:100% 100%;
+  pointer-events:none;
+}
+header{position:absolute;inset:0 0 auto;height:65px;pointer-events:none}
+.brand{
+  position:absolute;
+  left:22px;
+  top:8px;
+  color:#fff1d7;
+  font:35px/1.1 Georgia,serif;
+  text-shadow:0 2px 8px #000,0 0 14px rgba(228,179,105,.2);
+}
+.brand::after{
+  content:"";
+  position:absolute;
+  left:-8px;
+  top:44px;
+  width:219px;
+  height:8px;
+  border-top:1px solid #cfac72;
+  background:linear-gradient(90deg,rgba(17,175,166,.65),transparent);
+  clip-path:polygon(0 0,72% 0,76% 100%,80% 0,100% 0,100% 1px,81% 1px,76% 100%,71% 1px,0 1px);
+  filter:drop-shadow(0 0 4px #22bdb0);
+}
+.game-title{
+  position:absolute;
+  top:20px;
+  right:20px;
+  color:var(--gold);
+  font-size:14px;
+  font-weight:800;
+  letter-spacing:2px;
+  text-shadow:0 2px 8px #000;
+}
+.game-title::after{
+  content:"";
+  display:block;
+  height:1px;
+  margin-top:10px;
+  background:linear-gradient(90deg,transparent,#b58b50);
+}
+.game-frame{
+  position:absolute;
+  left:14px;
+  top:65px;
+  width:995px;
+  height:570px;
+  border:2px solid;
+  border-color:#ffe2aa #805b32 #684824 #e3bd7a;
+  background:linear-gradient(180deg,rgba(12,31,39,.98) 0 31px,transparent 31px calc(100% - 53px),rgba(4,16,20,.98) calc(100% - 53px));
+  box-shadow:0 7px 18px rgba(0,0,0,.75),inset 0 0 0 1px rgba(255,220,155,.25),0 0 10px rgba(7,146,144,.12);
+  pointer-events:none;
+}
+.game-frame::before{
+  content:"";
+  position:absolute;
+  inset:4px;
+  border:1px solid rgba(202,163,97,.42);
+  box-shadow:inset 0 1px rgba(255,232,184,.12);
+}
+.game-frame::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+    linear-gradient(#fff0ce 0 20px,transparent 20px) left top/2px 24px no-repeat,
+    linear-gradient(90deg,#fff0ce 0 24px,transparent 24px) left top/26px 2px no-repeat,
+    linear-gradient(#e7c784 0 20px,transparent 20px) right top/2px 24px no-repeat,
+    linear-gradient(270deg,#e7c784 0 24px,transparent 24px) right top/26px 2px no-repeat,
+    linear-gradient(0deg,#d7ad68 0 20px,transparent 20px) left bottom/2px 24px no-repeat,
+    linear-gradient(90deg,#d7ad68 0 24px,transparent 24px) left bottom/26px 2px no-repeat,
+    linear-gradient(0deg,#d7ad68 0 20px,transparent 20px) right bottom/2px 24px no-repeat,
+    linear-gradient(270deg,#d7ad68 0 24px,transparent 24px) right bottom/26px 2px no-repeat,
+    radial-gradient(circle,#fff0ce 0 2px,#6b4d28 2.3px,transparent 4px) left 5px top 5px/8px 8px no-repeat,
+    radial-gradient(circle,#fff0ce 0 2px,#6b4d28 2.3px,transparent 4px) right 5px top 5px/8px 8px no-repeat,
+    radial-gradient(circle,#e7c784 0 2px,#6b4d28 2.3px,transparent 4px) left 5px bottom 5px/8px 8px no-repeat,
+    radial-gradient(circle,#e7c784 0 2px,#6b4d28 2.3px,transparent 4px) right 5px bottom 5px/8px 8px no-repeat,
+    linear-gradient(90deg,#ffe8bc 0 22px,transparent 22px calc(100% - 22px),#ffe8bc calc(100% - 22px)) top/100% 2px no-repeat,
+    linear-gradient(90deg,#8e6636 0 22px,transparent 22px calc(100% - 22px),#8e6636 calc(100% - 22px)) bottom/100% 2px no-repeat,
+    linear-gradient(180deg,#ffe8bc 0 18px,transparent 18px calc(100% - 18px),#ffe8bc calc(100% - 18px)) left/2px 100% no-repeat,
+    linear-gradient(180deg,#8e6636 0 18px,transparent 18px calc(100% - 18px),#8e6636 calc(100% - 18px)) right/2px 100% no-repeat,
+    radial-gradient(circle at 5px 5px,#fff0ce 0 1.5px,#6b4d28 2px,transparent 3.5px),
+    radial-gradient(circle at calc(100% - 5px) 5px,#fff0ce 0 1.5px,#6b4d28 2px,transparent 3.5px),
+    radial-gradient(circle at 5px calc(100% - 5px),#fff0ce 0 1.5px,#6b4d28 2px,transparent 3.5px),
+    radial-gradient(circle at calc(100% - 5px) calc(100% - 5px),#fff0ce 0 1.5px,#6b4d28 2px,transparent 3.5px),
+    linear-gradient(90deg,transparent 0 14px,rgba(35,174,162,.32) 14px 15px,transparent 16px calc(100% - 16px),rgba(35,174,162,.32) calc(100% - 15px),transparent calc(100% - 14px));
+  filter:drop-shadow(0 0 3px rgba(22,188,176,.32));
+}
+.portrait{
+  position:absolute;
+  left:1022px;
+  top:63px;
+  width:248px;
+  height:190px;
+  pointer-events:none;
+}
+.panel{position:absolute;isolation:isolate;filter:drop-shadow(0 2px 4px #000)}
+.panel::before,.panel::after{
+  content:"";
+  position:absolute;
+  clip-path:polygon(9px 0,calc(100% - 9px) 0,100% 9px,100% calc(100% - 9px),calc(100% - 9px) 100%,9px 100%,0 calc(100% - 9px),0 9px);
+  pointer-events:none;
+}
+.panel::before{inset:0;background:
+ linear-gradient(90deg,#fff0d0 0 16px,transparent 16px calc(100% - 16px),#fff0d0 calc(100% - 16px)) top/100% 2px no-repeat,
+ linear-gradient(90deg,#8b673c 0 16px,transparent 16px calc(100% - 16px),#8b673c calc(100% - 16px)) bottom/100% 2px no-repeat,
+ linear-gradient(180deg,#fff0d0 0 13px,transparent 13px calc(100% - 13px),#fff0d0 calc(100% - 13px)) left/2px 100% no-repeat,
+ linear-gradient(180deg,#8b673c 0 13px,transparent 13px calc(100% - 13px),#8b673c calc(100% - 13px)) right/2px 100% no-repeat,
+ linear-gradient(135deg,#684820 0%,#f2d091 13%,#805c31 32%,#f4d28d 54%,#765126 78%,#e7bd75 91%,#55391e)}
+.panel::after{
+  inset:2px;
+  background:
+    linear-gradient(#fff0d0,#fff0d0) left top/16px 2px no-repeat,
+    linear-gradient(#fff0d0,#fff0d0) left top/2px 13px no-repeat,
+    linear-gradient(#f3d090,#f3d090) right top/16px 2px no-repeat,
+    linear-gradient(#f3d090,#f3d090) right top/2px 13px no-repeat,
+    linear-gradient(#c89c5b,#c89c5b) left bottom/16px 2px no-repeat,
+    linear-gradient(#c89c5b,#c89c5b) left bottom/2px 13px no-repeat,
+    linear-gradient(#c89c5b,#c89c5b) right bottom/16px 2px no-repeat,
+    linear-gradient(#c89c5b,#c89c5b) right bottom/2px 13px no-repeat,
+    repeating-linear-gradient(135deg,rgba(255,255,255,.014) 0 1px,transparent 1px 6px),
+    linear-gradient(150deg,rgba(7,27,33,.98),rgba(2,12,17,.98) 52%,rgba(6,28,31,.98));
+  box-shadow:inset 0 1px rgba(255,229,180,.16),inset 0 0 18px rgba(0,0,0,.5)
+}
+.panel>*{position:relative;z-index:1}
+.panel .recent:not(:last-child)::after{background:linear-gradient(transparent,rgba(29,195,180,.95),transparent);box-shadow:0 0 7px rgba(16,207,191,.55)}
+.alert{
+  left:357px;
+  top:12px;
+  width:342px;
+  height:37px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  padding:0 18px;
+  opacity:.9;
+  transform:translateY(0);
+  color:#ffe5af;
+  font:700 15px Georgia,serif;
+  text-align:center;
+  white-space:nowrap;
+  pointer-events:none;
+  transition:opacity .2s ease,transform .2s ease;
+}
+.alert.show{opacity:1;transform:translateY(0)}
+.alert::before,.alert::after{clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,14px 100%,0 50%)}
+.alert-icon{width:22px;height:22px;flex:none;color:#58f2de;filter:drop-shadow(0 0 5px #0ee5d2)}
+#alert-text{overflow:hidden;text-overflow:ellipsis}
+.goal{
+  display:none;
+  left:1022px;
+  top:262px;
+  width:248px;
+  height:52px;
+  padding:9px 11px;
+}
+.goal.enabled{display:block}
+.goal-head{display:flex;align-items:center;gap:7px;font:700 13px Georgia,serif}
+.goal-icon{width:16px;height:16px;flex:none;color:var(--gold)}
+.goal-count{margin-left:auto;color:#ffe6b9;font:700 12px "Segoe UI",sans-serif}
+.goal-track{height:10px;margin-top:5px;padding:2px;overflow:hidden;border:1px solid #1b9f94;border-radius:8px;background:#03151a}
+.goal-fill{height:100%;width:0;border-radius:6px;background:linear-gradient(#8dfff0,#10cbbb 50%,#008b85);box-shadow:0 0 8px #1bdec9;transition:width .45s ease}
+.goal-note{display:none}
+.chat{
+  left:1022px;
+  top:326px;
+  width:248px;
+  height:312px;
+  display:flex;
+  flex-direction:column;
+  padding:10px 12px 9px;
+}
+.chat::after{background:
+  linear-gradient(#fff0d0,#fff0d0) left top/16px 2px no-repeat,
+  linear-gradient(#fff0d0,#fff0d0) left top/2px 13px no-repeat,
+  linear-gradient(#f3d090,#f3d090) right top/16px 2px no-repeat,
+  linear-gradient(#f3d090,#f3d090) right top/2px 13px no-repeat,
+  linear-gradient(#c89c5b,#c89c5b) left bottom/16px 2px no-repeat,
+  linear-gradient(#c89c5b,#c89c5b) left bottom/2px 13px no-repeat,
+  linear-gradient(#c89c5b,#c89c5b) right bottom/16px 2px no-repeat,
+  linear-gradient(#c89c5b,#c89c5b) right bottom/2px 13px no-repeat,
+  repeating-linear-gradient(135deg,rgba(255,255,255,.014) 0 1px,transparent 1px 6px),
+  linear-gradient(150deg,rgba(2,15,19,.97),rgba(2,18,21,.93) 60%,rgba(3,22,25,.96))}
+.chat-heading{display:flex;align-items:center;gap:8px;min-height:27px;padding-bottom:7px;border-bottom:1px solid rgba(222,183,115,.5)}
+.chat-mark{width:22px;height:22px;flex:none;color:#c457f6}
+h2{margin:0;font:700 19px Georgia,serif;white-space:nowrap}
+.status{margin-left:auto;overflow:hidden;color:#c5d4cf;font-size:9px;text-align:right;text-overflow:ellipsis;white-space:nowrap}
+.status::before{content:"";display:none;width:6px;height:6px;margin-right:4px;border-radius:50%;background:#55dfba;box-shadow:0 0 6px rgba(56,227,186,.7);vertical-align:1px}
+.status.connected::before,.status.reconnecting::before{display:inline-block}
+.status.reconnecting::before{background:#e7ad58;box-shadow:0 0 6px rgba(231,173,88,.6)}
+#messages{display:flex;flex:1;flex-direction:column;justify-content:flex-end;gap:8px;min-height:0;margin-top:10px;overflow:hidden}
+.msg{
+  position:relative;
+  flex:none;
+  padding-left:22px;
+  overflow-wrap:anywhere;
+  color:#fff5eb;
+  font:14px/1.3 "Segoe UI",sans-serif;
+}
+.msg::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:1px;
+  width:15px;
+  height:15px;
+  background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23c457f6' d='M4 2 2 6v14h5v3h3l3-3h4l5-5V2H4zm16 12-3 3h-5l-3 3v-3H5V4h15v10zM9 7h2v6H9zm5 0h2v6h-2z'/%3E%3C/svg%3E");
+}
+.msg.notice{color:#ffe4b0}
+.name{color:#d87bff;font-weight:700}
+.name::after{content:": ";color:#fff5eb}
+.emote{width:auto;height:25px;max-width:48px;margin:0 2px;object-fit:contain;vertical-align:middle}
+.tips{
+  display:none;
+  align-self:center;
+  width:168px;
+  min-height:41px;
+  margin-top:8px;
+  transform:translateX(10px);
+  padding:7px 8px;
+  border:1px solid #d5a95f;
+  clip-path:polygon(10px 0,calc(100% - 10px) 0,100% 10px,100% calc(100% - 10px),calc(100% - 10px) 100%,10px 100%,0 calc(100% - 10px),0 10px);
+  outline:1px solid rgba(255,225,169,.22);
+  outline-offset:2px;
+  background:
+    linear-gradient(#fff0d0,#fff0d0) left top/13px 2px no-repeat,
+    linear-gradient(#fff0d0,#fff0d0) left top/2px 11px no-repeat,
+    linear-gradient(#f3d090,#f3d090) right top/13px 2px no-repeat,
+    linear-gradient(#f3d090,#f3d090) right top/2px 11px no-repeat,
+    linear-gradient(#c89c5b,#c89c5b) left bottom/13px 2px no-repeat,
+    linear-gradient(#c89c5b,#c89c5b) left bottom/2px 11px no-repeat,
+    linear-gradient(#c89c5b,#c89c5b) right bottom/13px 2px no-repeat,
+    linear-gradient(#c89c5b,#c89c5b) right bottom/2px 11px no-repeat,
+    linear-gradient(180deg,#155253,#063033 42%,#041419);
+  box-shadow:inset 0 0 0 2px rgba(21,52,49,.95),inset 0 1px rgba(255,224,170,.3),0 0 9px rgba(0,196,178,.24),0 2px 5px #000;
+  color:#ffe5ae;
+  font:700 11px Georgia,serif;
+  text-align:center;
+  text-decoration:none;
+}
+.tips.enabled{display:flex;align-items:center;justify-content:center;gap:8px}
+.tip-icon{width:23px;height:23px;color:#f3c05f}
+.now-playing{
+  position:absolute;
+  left:15px;
+  top:590px;
+  width:271px;
+  height:56px;
+  display:none;
+  align-items:center;
+  gap:9px;
+  padding:6px 17px 6px 10px;
+  filter:drop-shadow(0 2px 4px #000);
+  isolation:isolate;
+}
+.now-playing.enabled{display:flex}
+.now-playing::before,.now-playing::after{content:"";position:absolute;clip-path:polygon(12px 0,100% 0,calc(100% - 24px) 100%,0 100%)}
+.now-playing::before{inset:0;background:linear-gradient(125deg,#f2cf91,#8c632f 65%,#d6a860)}
+.now-playing::after{inset:2px;background:linear-gradient(120deg,#061c22,#031217);box-shadow:inset 0 0 0 1px rgba(255,226,170,.22),inset 0 0 0 3px rgba(7,34,38,.82)}
+.now-playing>*{position:relative;z-index:1}
+.music-mark{width:37px;height:37px;flex:none;padding:8px;border:1px solid #255b5c;background:linear-gradient(150deg,#1c5559,#06171b);color:#a2f2e6}
+.music-copy{min-width:0}
+.track-label{color:#ffc86d;font-size:9px;font-weight:800;letter-spacing:1px}
+.track-title{margin-top:1px;overflow:hidden;color:#fff1de;font:15px Georgia,serif;text-overflow:ellipsis;white-space:nowrap}
+.track-artist{overflow:hidden;color:#e3cda9;font-size:11px;text-overflow:ellipsis;white-space:nowrap}
+.event-footer{
+  left:6px;
+  top:654px;
+  width:1267px;
+  height:50px;
+  display:grid;
+  grid-template-columns:1.02fr .9fr 1fr 1.08fr;
+  padding:4px 10px;
+}
+.event-footer::after{background:
+  linear-gradient(#fff0d0,#fff0d0) left top/16px 2px no-repeat,
+  linear-gradient(#fff0d0,#fff0d0) left top/2px 13px no-repeat,
+  linear-gradient(#f3d090,#f3d090) right top/16px 2px no-repeat,
+  linear-gradient(#f3d090,#f3d090) right top/2px 13px no-repeat,
+  linear-gradient(#c89c5b,#c89c5b) left bottom/16px 2px no-repeat,
+  linear-gradient(#c89c5b,#c89c5b) left bottom/2px 13px no-repeat,
+  linear-gradient(#c89c5b,#c89c5b) right bottom/16px 2px no-repeat,
+  linear-gradient(#c89c5b,#c89c5b) right bottom/2px 13px no-repeat,
+  linear-gradient(105deg,rgba(3,19,21,.98),rgba(2,16,20,.97),rgba(3,22,23,.98))}
+.recent{
+  position:relative;
+  display:grid;
+  grid-template-columns:27px minmax(0,1fr);
+  grid-template-rows:13px 19px;
+  align-content:center;
+  column-gap:10px;
+  min-width:0;
+  padding:0 48px;
+}
+.recent:not(:last-child)::after{content:"";position:absolute;right:0;top:3px;bottom:3px;width:1px;background:linear-gradient(transparent,#1ca59c,transparent);box-shadow:0 0 5px #149b91}
+.recent-icon{grid-column:1;grid-row:1 / 3;align-self:center;width:24px;height:24px;color:var(--gold)}
+.recent-label{grid-column:2;grid-row:1;color:#ffc572;font-size:10px;font-weight:800;letter-spacing:1px;white-space:nowrap}
+.recent-value{grid-column:2;grid-row:2;min-width:0;overflow:hidden;color:#fff0dd;font:16px Georgia,serif;text-overflow:ellipsis;white-space:nowrap}
+.recent-value:empty::after{content:"Waiting for event";color:#a9b3ad;font:11px/19px "Segoe UI",sans-serif}
+
+/* Shared bevels and edge light follow the reference frame across the overlay. */
+.game-frame,.panel,.now-playing{filter:drop-shadow(0 4px 7px rgba(0,0,0,.78)) drop-shadow(0 0 3px rgba(8,121,123,.16))}
+.game-frame{outline:1px solid rgba(255,226,170,.12);outline-offset:2px}
+.chat-heading{border-bottom-color:rgba(211,173,107,.6);box-shadow:0 1px rgba(20,163,154,.14)}
+.chat h2{color:#fff0d4;text-shadow:0 1px 4px #000,0 0 7px rgba(217,173,97,.18)}
+.event-footer{border-radius:0;overflow:visible}
+.recent-value{font-size:15px;text-shadow:0 1px 3px #000}
+.recent-label{color:#ffca76;text-shadow:0 1px 3px #000}
+.brand{color:#fff1d7;letter-spacing:-.5px}
+.game-title{color:#e3b36a;text-shadow:0 1px 5px #000,0 0 8px rgba(216,173,104,.18)}
+.goal.enabled{display:block}
+.now-playing{display:flex}
+.track-title:empty::after{content:"Music source not connected";font:12px/1.2 "Segoe UI",sans-serif;color:#bdc9c4}
+.track-artist:empty{display:none}
+.now-playing::before{filter:drop-shadow(0 0 3px rgba(14,179,170,.22))}
+.alert.show{filter:drop-shadow(0 0 8px rgba(24,212,197,.62))}
 </style>
 </head>
 <body>
-<header><h1>Ember Kettle</h1><div class="game-title">WORLD OF WARCRAFT</div></header>
-<main aria-label="Game capture area"></main><div class="portrait" aria-hidden="true"></div>
-<div class="alert" id="alert" aria-live="polite"><span class="alert-icon">✦</span><span id="alert-text"></span></div>
-<aside>
-  <h2>Twitch chat</h2><div class="status" id="status">Connecting to Twitch…</div>
-  <section class="goal" aria-label="Follower goal">
-    <div class="goal-head"><span>FOLLOWER GOAL</span><span class="goal-count" id="goal-count"></span></div>
-    <div class="goal-track"><div class="goal-fill" id="goal-fill"></div></div>
-    <div class="goal-note" id="goal-note">Connect a Twitch alert source to show progress</div>
-  </section>
-  <div id="messages"></div>
-  <a class="tips" id="tips" target="_blank" rel="noopener noreferrer"><span class="tip-icon">◉</span>TIP</a>
+<div class="night night-top" aria-hidden="true"></div>
+<div class="night night-left" aria-hidden="true"></div>
+<div class="night night-right" aria-hidden="true"></div>
+<div class="night night-bottom" aria-hidden="true"></div>
+<div class="city" aria-hidden="true"></div>
+<header>
+  <div class="brand">Boromar</div>
+  <div class="game-title">WARCRAFT 3: HERO WARS</div>
+</header>
+<main class="game-frame" aria-label="Game capture frame"></main>
+<div class="portrait" aria-hidden="true"></div>
+<div class="alert panel" id="alert" aria-live="polite">
+  <svg class="alert-icon" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-9-5.5-9-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6.5-9 12-9 12Z"/></svg>
+  <span id="alert-text">STREAM ALERTS</span>
+</div>
+<section class="goal panel" aria-label="Follower goal">
+  <div class="goal-head">
+    <svg class="goal-icon" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-9-5.5-9-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6.5-9 12-9 12Z"/></svg>
+    <span>Follower Goal</span><span class="goal-count" id="goal-count"></span>
+  </div>
+  <div class="goal-track"><div class="goal-fill" id="goal-fill"></div></div>
+  <div class="goal-note" id="goal-note"></div>
+</section>
+<aside class="chat panel" aria-label="Twitch chat">
+  <div class="chat-heading">
+    <svg class="chat-mark" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M4 2 2 6v14h5v3h3l3-3h4l5-5V2H4zm16 12-3 3h-5l-3 3v-3H5V4h15v10zM9 7h2v6H9zm5 0h2v6h-2z"/></svg>
+    <h2>Twitch chat</h2><span class="status" id="status">Connecting to Twitch…</span>
+  </div>
+  <div id="messages" aria-live="polite"></div>
+  <a class="tips" id="tips" target="_blank" rel="noopener noreferrer">
+    <svg class="tip-icon" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M8 2c3.3 0 6 1.1 6 2.5S11.3 7 8 7 2 5.9 2 4.5 4.7 2 8 2Zm-6 5c1.2 1.1 3.4 1.7 6 1.7s4.8-.6 6-1.7v2.5C14 11 11.3 12 8 12s-6-1-6-2.5V7Zm0 5c1.2 1.1 3.4 1.7 6 1.7 1.1 0 2.1-.1 3-.3V16c-1 .3-2 .4-3 .4-3.3 0-6-1-6-2.5V12Zm15-1c2.8 0 5 .9 5 2s-2.2 2-5 2-5-.9-5-2 2.2-2 5-2Zm-5 4.5c1 .9 2.9 1.4 5 1.4s4-.5 5-1.4v2C22 18.9 19.8 20 17 20s-5-1.1-5-2.5v-2Z"/></svg>
+    TIP
+  </a>
 </aside>
-<footer aria-label="Stream activity and now playing">
-  <div class="now-playing"><div class="music-mark">♫</div><div><div class="track-label">NOW PLAYING</div><div class="track-title" id="track-title"></div><div class="track-artist" id="track-artist"></div></div></div>
-  <div class="recent"><span class="recent-icon">♙</span><div class="recent-copy"><div class="recent-label">LAST FOLLOWER</div><div class="recent-value" id="last-follower">—</div></div></div>
-  <div class="recent"><span class="recent-icon">♛</span><div class="recent-copy"><div class="recent-label">LAST SUB</div><div class="recent-value" id="last-sub">—</div></div></div>
-  <div class="recent"><span class="recent-icon">◆</span><div class="recent-copy"><div class="recent-label">LAST CHEER</div><div class="recent-value" id="last-cheer">—</div></div></div>
-  <div class="recent"><span class="recent-icon">◉</span><div class="recent-copy"><div class="recent-label">LAST TIP</div><div class="recent-value" id="last-tip">—</div></div></div>
+<div class="now-playing" aria-label="Now playing">
+  <svg class="music-mark" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M10 4v11.3a3.5 3.5 0 1 1-2-3.2V6l11-2v9.3a3.5 3.5 0 1 1-2-3.2V2L10 4Z"/></svg>
+  <div class="music-copy"><div class="track-label">NOW PLAYING</div><div class="track-title" id="track-title"></div><div class="track-artist" id="track-artist"></div></div>
+</div>
+<footer class="event-footer panel" aria-label="Stream events">
+  <div class="recent">
+    <div class="recent-value" id="last-follower"></div>
+    <svg class="recent-icon" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0 2c-4.7 0-8 2.2-8 5v3h16v-3c0-2.8-3.3-5-8-5Z"/></svg>
+    <div class="recent-label">LAST FOLLOWER</div>
+  </div>
+  <div class="recent">
+    <div class="recent-value" id="last-sub"></div>
+    <svg class="recent-icon" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="m2 6 5 4 5-7 5 7 5-4-2 12H4L2 6Zm3 14h14v2H5v-2Z"/></svg>
+    <div class="recent-label">LAST SUB</div>
+  </div>
+  <div class="recent">
+    <div class="recent-value" id="last-cheer"></div>
+    <svg class="recent-icon" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3h14l4 6-11 13L1 9l4-6Zm1.2 2L4 8h4l1.5-3H6.2Zm5.5 0-1.5 3h3.6l-1.5-3h-.6Zm3 0 1.5 3h3.8l-2.1-3h-3.2ZM4.8 10l5.4 7-2-7H4.8Zm5.5 0 1.7 7 1.7-7h-3.4Zm5.5 0-2 7 5.4-7h-3.4Z"/></svg>
+    <div class="recent-label">LAST CHEER</div>
+  </div>
+  <div class="recent">
+    <div class="recent-value" id="last-tip"></div>
+    <svg class="recent-icon" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M8 2c3.3 0 6 1.1 6 2.5S11.3 7 8 7 2 5.9 2 4.5 4.7 2 8 2Zm-6 5c1.2 1.1 3.4 1.7 6 1.7s4.8-.6 6-1.7v2.5C14 11 11.3 12 8 12s-6-1-6-2.5V7Zm0 5c1.2 1.1 3.4 1.7 6 1.7 1.1 0 2.1-.1 3-.3V16c-1 .3-2 .4-3 .4-3.3 0-6-1-6-2.5V12Zm15-1c2.8 0 5 .9 5 2s-2.2 2-5 2-5-.9-5-2 2.2-2 5-2Zm-5 4.5c1 .9 2.9 1.4 5 1.4s4-.5 5-1.4v2C22 18.9 19.8 20 17 20s-5-1.1-5-2.5v-2Z"/></svg>
+    <div class="recent-label">LAST TIP</div>
+  </div>
 </footer>
-<script src="overlay-config.js"></script><script src="chat.js"></script>
-</body></html>
+<script src="overlay-config.js"></script>
+<script src="chat.js"></script>
+</body>
+</html>
