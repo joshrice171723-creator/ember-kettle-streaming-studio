@@ -369,6 +369,49 @@ h2{margin:0;font:700 19px Georgia,serif;white-space:nowrap}
 .recent-label{color:#ffca76;text-shadow:0 1px 3px #000}
 .brand{color:#fff1d7;letter-spacing:-.5px}
 .game-title{color:#e3b36a;text-shadow:0 1px 5px #000,0 0 8px rgba(216,173,104,.18)}
+.night-top{
+  background-size:1600px 900px;
+  background-position:-280px -10px;
+  filter:brightness(1.22) saturate(1.12);
+}
+.game-title{
+  top:14px;
+  font-size:18px;
+  letter-spacing:2.5px;
+  color:#f0c57d;
+  text-shadow:0 2px 8px #000,0 0 12px rgba(49,157,181,.34);
+}
+.game-title::after{
+  height:3px;
+  margin-top:7px;
+  background:linear-gradient(90deg,transparent 0 5%,#906b39 5.5%,#f0d08f 8%,#bd8b49 91%,#f0d08f 94%,#906b39 95%,transparent 96%);
+  filter:drop-shadow(0 0 4px rgba(25,183,177,.5));
+  clip-path:polygon(0 50%,6% 0,94% 0,100% 50%,94% 100%,6% 100%);
+}
+.game-frame{
+  background:
+    linear-gradient(180deg,rgba(12,31,39,.98) 0 31px,transparent 31px calc(100% - 53px),rgba(4,16,20,.98) calc(100% - 53px)),
+    repeating-linear-gradient(135deg,rgba(255,226,170,.018) 0 1px,transparent 1px 7px);
+  box-shadow:0 7px 18px rgba(0,0,0,.78),inset 0 0 0 1px rgba(255,220,155,.3),0 0 13px rgba(7,176,169,.2);
+}
+.alert{
+  height:41px;
+  top:10px;
+  border:1px solid rgba(255,226,170,.35);
+  background:linear-gradient(135deg,rgba(4,19,24,.95),rgba(10,35,40,.88),rgba(3,17,22,.95));
+  box-shadow:inset 0 0 0 2px rgba(205,158,83,.38),inset 0 0 14px rgba(0,0,0,.65),0 0 8px rgba(15,197,184,.22);
+}
+.alert::before,.alert::after{
+  background:linear-gradient(135deg,#79572f,#f1d293 28%,#a77739 57%,#f5d997 76%,#684820);
+  filter:drop-shadow(0 0 3px rgba(20,200,190,.45));
+}
+.portrait{
+  background:radial-gradient(ellipse at 50% 45%,rgba(39,131,143,.23),transparent 70%);
+  filter:drop-shadow(0 0 12px rgba(30,138,157,.28));
+}
+.goal,.chat,.tips{filter:drop-shadow(0 3px 7px rgba(0,0,0,.8)) drop-shadow(0 0 5px rgba(17,164,158,.2))}
+.event-footer{filter:drop-shadow(0 3px 8px rgba(0,0,0,.8)) drop-shadow(0 0 5px rgba(18,168,162,.24))}
+.now-playing::before{filter:drop-shadow(0 0 6px rgba(14,179,170,.42))}
 .goal.enabled{display:block}
 .now-playing{display:flex}
 .track-title:empty::after{content:"Music source not connected";font:12px/1.2 "Segoe UI",sans-serif;color:#bdc9c4}
