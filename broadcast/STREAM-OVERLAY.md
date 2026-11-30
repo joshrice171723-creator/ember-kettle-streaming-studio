@@ -17,21 +17,31 @@ IRC does not replay old messages after a browser source starts.
 It displays new public chat messages and Twitch emotes when the WebSocket connects.
 The OBS Twitch chat dock remains available for moderation and message history.
 
-Twitch's native goal source provides the live follower count and target.
-The installed source CSS restyles the native widget and keeps its real count.
-The native alert source handles Twitch follow, subscription, cheer, and raid alerts.
-The overlay also shows new subscription and cheer events from IRC.
+OBS contains a Twitch follower-goal browser source for `joshriceplays171723`.
+Its custom CSS restyles the goal widget and preserves Twitch's count.
+OBS contains a visible Twitch Alert Box browser source.
+The alert source is intended to handle follows, subscriptions, cheers, and raids.
+The current session has not verified either source with a live event.
+The overlay shows new subscription and cheer events from IRC.
 The top alert plaque shows `STREAM ALERTS` until a real event replaces it.
 The plaque returns to its idle label after each event.
 
-The Stripe tip link is stored in `overlay-config.js`.
+The Stripe Checkout link is stored in `overlay-config.js`.
 The Twitch video overlay cannot open a viewer's browser when they click its pixels.
 Viewers must use the Twitch About panel to open the tip link.
 The scene does not receive Stripe payment events.
 
-Follower, subscription, cheer, and tip labels in the footer show `Waiting for event` until their sources provide real values.
+The footer's last-follower field does not receive Twitch follow events.
+The footer's last-sub and last-cheer fields update from new IRC events.
+The footer's last-tip field does not receive Stripe payment events.
+Static footer values can load from `overlay-config.js`, but they do not update automatically.
+Empty footer fields show `Waiting for event`.
+Live follow names need a Twitch EventSub receiver.
+Live tip names need a signed Stripe webhook receiver.
 The now-playing card shows `Music source not connected` until a music source supplies track data.
 Do not add sample names, counts, tracks, or payment events.
+
+Test both sources with Twitch's event tools before relying on them live.
 
 Refresh the OBS browser source after changing installed HTML or config files.
 Run `python broadcast/ember/setup_warcraft3.py --refresh-artwork` to back up and copy the tracked artwork.

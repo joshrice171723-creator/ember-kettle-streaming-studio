@@ -1,8 +1,8 @@
-// Fill in these values after you connect your alert and music services.
+// Optional overlay values. Leave event and music fields empty until their sources are connected.
 window.STREAM_OVERLAY_CONFIG = {
   followerCount: null,
   followerGoal: null,
-  tipUrl: '',
+  tipUrl: 'https://buy.stripe.com/6oU6oA1FRgWB66tbWmbsc00',
   track: '',
   artist: '',
   lastFollower: '',
