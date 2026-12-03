@@ -89,11 +89,6 @@ function ringShape(parent, rows, colors, outline = 0.005) {
   return attach(parent, shade(geo, colors), painted, outline);
 }
 
-function curve(parent, points, radius, color) {
-  const path = new THREE.CatmullRomCurve3(points.map(p => new THREE.Vector3(...p)));
-  attach(parent, new THREE.TubeGeometry(path, Math.max(9, points.length * 3), radius, 5, false), new THREE.MeshBasicMaterial({color}));
-}
-
 function group(parent, x, y, z) {
   const g = new THREE.Group();
   g.position.set(x, y, z);
@@ -102,17 +97,6 @@ function group(parent, x, y, z) {
 }
 
 const skin = ["#bd7e71", "#edb18f", "#ffdcba"];
-const cloth = ["#27232f", "#393541", "#53505d"];
-const cuff = ["#303344", "#45506a", "#686e85"];
-const leather = ["#30222c", "#57383a", "#805046"];
-const trouser = ["#292432", "#44404b", "#5b5865"];
-
-function textureMaterial(map) {
-  return new THREE.MeshBasicMaterial({
-    map, side: THREE.DoubleSide, alphaTest: .36, alphaToCoverage: true,
-  });
-}
-
 function makePony(head, crown) {
   const hairTint = ["#dcc4c3","#f7e4df","#fff4eb"];
   const backPaint = new THREE.MeshBasicMaterial({map:crown,vertexColors:true});
@@ -132,137 +116,135 @@ function makePony(head, crown) {
   return pony;
 }
 
-function makeCoat(body, coat) {
-  ringShape(body,[[.04,.03,.03,0],[.063,.217,.127,.0],[.16,.247,.159,0],[.31,.262,.166,0],
-    [.417,.315,.153,-.01],[.481,.31,.135,-.016],[.51,.212,.112,-.01],[.52,.075,.084,-.012]],
-    ["#492331","#612c3c","#8a4551"]);
-  // Exposed skin inside the V and under the jaw is continuous with the collar.
-  ball(body,[0,.455,.02],[.170,.144,.140],skin);
-  ringShape(body,[[.46,.116,.112,0],[.55,.105,.099,-.027],[.64,.098,.092,-.055],
-    [.72,.091,.078,-.067],[.77,.063,.059,-.068]],skin,.003);
-  const front = surface(64,44,(u,v) => {
-    const x=(u-.5)*.684, y=-.017+v*.572;
-    const depth=.189*Math.sqrt(Math.max(.012,1-(x/.348)**2));
-    const hem=.022*(1-smoothstep(v,.01,.22));
-    return [x,y,depth+.009+hem];
+// Bounds in the painted sheet include a few pixels of clear space around the ink.
+const bodyParts = {
+  coat: {box:[46,164,540,718],width:.665,height:.700,bottom:-.034,depth:.158},
+  legs: {box:[649,193,516,751],width:.590,height:.555,bottom:.007,depth:.106},
+  arm: {box:[1241,185,218,706],width:.204,height:.581,bottom:-.500,depth:.078},
+};
+
+function bodyPainter(atlas) {
+  const image=atlas.image;
+  const canvas=document.createElement("canvas");
+  canvas.width=image.width; canvas.height=image.height;
+  const context=canvas.getContext("2d");
+  context.drawImage(image,0,0);
+  const pixels=context.getImageData(0,0,image.width,image.height).data;
+  const material=new THREE.MeshBasicMaterial({
+    map:atlas,vertexColors:true,alphaTest:.42,alphaToCoverage:true,
   });
-  attach(body,front,textureMaterial(coat));
+
+  function makePart(part, half=0) {
+    const [x0,y0,width,height]=part.box;
+    const xMin=half>0?Math.floor(width/2):0;
+    const xMax=half<0?Math.ceil(width/2):width-1;
+    const rows=part===bodyParts.arm?142:88, columns=56;
+    const bounds=[];
+    for (let row=0;row<=rows;row++) {
+      const y=y0+Math.round((1-row/rows)*(height-1));
+      let first=xMax, last=xMin;
+      for (let x=xMin;x<=xMax;x++) {
+        if (pixels[4*(y*image.width+x0+x)+3]<92) continue;
+        first=Math.min(first,x); last=Math.max(last,x);
+      }
+      if (last<first) first=last=(xMin+xMax)*.5;
+      bounds.push([first-.75,last+.75]);
+    }
+    const tints=[];
+    const geometry=surface(columns,rows,(u,v)=>{
+      const [first,last]=bounds[Math.round(v*rows)];
+      const angle=(u-.5)*Math.PI*2;
+      const across=Math.sin(angle), front=Math.cos(angle);
+      const px=(first+last)*.5+(last-first)*.5*across;
+      let x=(px/(width-1)-.5)*part.width;
+      let bodyV=v;
+      if (half!==0) {
+        // Give the small boots room for the laces, toe caps and soles at stream size.
+        const foot=1-smoothstep(v,.20,.45);
+        const center=half*part.width*.25;
+        x=center+(x-center)*(1+.18*foot)+half*.012*foot;
+        bodyV+=.39*Math.min(v,.24)*(1-smoothstep(v,.24,.87));
+      } else if(part===bodyParts.arm) {
+        x*=1+.08*(1-smoothstep(v,.18,.34));
+      }
+      const y=part.bottom+bodyV*part.height;
+      const sectionWidth=(last-first)/(width-1);
+      let depth=part.depth*Math.sqrt(Math.min(1,sectionWidth*(half===0?1:2)))*front;
+      if (half!==0) {
+        // Join the two trouser legs on one rounded waist above the crotch.
+        const waist=.129*Math.sqrt(Math.max(0,1-(x/.314)**2))*Math.sign(front);
+        depth=lerp(depth,waist,smoothstep(v,.66,.94));
+        depth+=.032*(1-smoothstep(v,.16,.32));
+      }
+      // Around a turned limb, sample opaque fabric or skin inside its ink edge.
+      // Projecting the almost-transparent outline onto the side would leave stripes.
+      const edge=smoothstep(Math.abs(across),.72,.97);
+      const inset=Math.min(part===bodyParts.arm?7.0:4.5,(last-first)*.10);
+      const sampleX=px-Math.sign(across)*edge*inset;
+      const rim=1-.12*edge;
+      const tint=(.79+.21*smoothstep(front,-.75,.34))*rim;
+      tints.push(tint,tint,tint);
+      return [x,y,depth,(x0+sampleX+.5)/image.width,1-(y0+(1-v)*(height-1)+.5)/image.height];
+    });
+    geometry.setAttribute("color",new THREE.Float32BufferAttribute(tints,3));
+    return geometry;
+  }
+  return {material,makePart};
 }
 
-function makeArm(body, side) {
-  const shoulder = group(body,side*.300,.427,-.006);
-  ringShape(shoulder,[[-.238,.080,.081,0],[-.205,.090,.092,.003],[-.13,.099,.098,0],
-    [-.064,.117,.111,-.003],[.007,.118,.114,0],[.057,.093,.092,0],[.082,.034,.041,0],[.084,.004,.006,0]],cloth);
-  const elbow = group(shoulder,0,-.215,0);
-  ringShape(elbow,[[-.053,.089,.089,.001],[-.044,.104,.099,.003],[-.019,.105,.102,.003],
-    [.025,.104,.100,.001],[.037,.09,.088,0]],cuff,.004);
-  curve(elbow,[[-.074,-.03,.070],[-.027,-.033,.100],[.030,-.033,.098],[.082,-.029,.063]],.003,"#858399");
-  ringShape(elbow,[[-.253,.006,.008,.024],[-.244,.043,.044,.027],[-.216,.070,.059,.027],
-    [-.178,.074,.063,.023],[-.147,.061,.058,.014],[-.119,.063,.062,.009],[-.056,.075,.073,.004],
-    [-.024,.080,.074,.003],[.009,.069,.068,.001]],skin,.0042);
-  const thumb=ball(elbow,[-side*.056,-.177,.050],[.038,.057,.038],skin,.028);
-  thumb.rotation.z=side*-.45;
-  for(const offset of [-.014,.008]) {
-    curve(elbow,[[side*.049,-.209+offset,.067],[side*.029,-.215+offset,.079],[side*.018,-.215+offset,.081]],.0019,"#ca887b");
-  }
-  const rest = new THREE.Vector3(side*.24,-1,.055).normalize();
-  return {shoulder,elbow,rest,upperDirection:rest.clone(),lowerDirection:rest.clone()};
-}
-
-function makeLeg(hips, side) {
-  const leg=group(hips,.154*side,0,-.010);
-  leg.rotation.y=side*.11;
-  ringShape(leg,[[.156,.086,.085,.00],[.207,.101,.106,.0],[.266,.116,.117,-.012],
-    [.36,.123,.122,-.018],[.464,.137,.125,-.022],[.487,.115,.114,-.022]],trouser);
-  curve(leg,[[side*.069,.30,.084],[side*.037,.286,.104],[-side*.012,.282,.106]],.0034,"#332e38");
-  const bootProfile = [[.022,.092,.119,.047],[.037,.128,.162,.055],[.074,.134,.168,.059],[.106,.128,.157,.049],
-    [.135,.110,.119,.026],[.187,.101,.111,.004],[.217,.104,.110,-.002],[.226,.091,.093,-.002]];
-  ringShape(leg,bootProfile,leather);
-  ringShape(leg,[[.011,.060,.089,.066],[.016,.121,.158,.062],[.032,.136,.170,.061],
-    [.049,.133,.170,.060],[.054,.125,.165,.059]],["#28202a","#3e2c32","#6a4744"],.0028);
-  ringShape(leg,[[.153,.097,.111,.008],[.159,.106,.115,.009],[.179,.108,.115,.006],[.182,.103,.111,.006]],["#442d35","#714b46","#8c6053"],.002);
-  function onBoot(x,y,raise=.004) {
-    const rx=smoothProfile(bootProfile,y,1), rz=smoothProfile(bootProfile,y,2);
-    return [x,y,smoothProfile(bootProfile,y,3)+rz*Math.sqrt(Math.max(0,1-(x/rx)**2))+raise];
-  }
-  const buckle=group(leg,...onBoot(side*.053,.171,.012));
-  buckle.rotation.y=side*.37;
-  curve(buckle,[[-.021,.011,0],[.020,.011,0],[.020,-.011,0],[-.021,-.011,0],[-.021,.011,0]],.004,"#d3ab75");
-  const stitch=points=>points.map(([x,y])=>onBoot(x,y));
-  curve(leg,stitch([[-.091,.081],[-.046,.093],[0,.096],[.046,.093],[.091,.081]]),.0025,"#9e7266");
-  for (const y of [.106,.125]) {
-    for (const direction of [-1,1]) {
-      const x=direction*.034;
-      ball(leg,onBoot(x,y+.014),[.008,.006,.005],["#7b5a4b","#aa8b69","#dcc6a2"]);
-      curve(leg,stitch([[x,y+.014],[x*.24,y+.008],[-x,y]]),.0036,"#ba9580");
+function makeArm(body, side, painter, armGeometry) {
+  const socketY=.450;
+  const shoulder=group(body,side*.303,socketY,-.034);
+  // Both hands use the same original drawing. Its thumb points toward the body.
+  const geometry=armGeometry.clone();
+  if (side<0) {
+    geometry.scale(-1,1,1);
+    const triangles=geometry.index.array;
+    for (let i=0;i<triangles.length;i+=3) {
+      const second=triangles[i+1];
+      triangles[i+1]=triangles[i+2]; triangles[i+2]=second;
     }
   }
-}
-
-// A rigid joint needs one draw for its opaque colors. Keep textured surfaces separate.
-function batchSolidParts(joints) {
-  const animated = new Set(joints);
-  joints[0].updateWorldMatrix(true, true);
-  const position = new THREE.Vector3();
-  for (const joint of joints) {
-    const toJoint = joint.matrixWorld.clone().invert();
-    const points = [], colors = [], indices = [];
-    function collect(object) {
-      if (object !== joint && animated.has(object)) return;
-      for (const child of [...object.children]) collect(child);
-      const material = object.material;
-      if (!object.isMesh || !material.isMeshBasicMaterial || material.map ||
-          material.transparent || material.side === THREE.DoubleSide) return;
-      const geometry = object.geometry;
-      const source = geometry.attributes.position;
-      const tint = material.vertexColors ? geometry.attributes.color : undefined;
-      const transform = new THREE.Matrix4().multiplyMatrices(toJoint, object.matrixWorld);
-      const first = points.length / 3;
-      for (let i = 0; i < source.count; i++) {
-        position.fromBufferAttribute(source,i).applyMatrix4(transform);
-        points.push(position.x,position.y,position.z);
-        colors.push(material.color.r*(tint?.getX(i)??1),
-          material.color.g*(tint?.getY(i)??1),material.color.b*(tint?.getZ(i)??1));
-      }
-      const sourceIndex = geometry.index;
-      const reverse = (material.side === THREE.BackSide) !== (transform.determinant() < 0);
-      const count = sourceIndex?.count ?? source.count;
-      for (let i = 0; i < count; i += 3) {
-        const a = first+(sourceIndex?.getX(i)??i);
-        const b = first+(sourceIndex?.getX(i+1)??i+1);
-        const c = first+(sourceIndex?.getX(i+2)??i+2);
-        indices.push(a,reverse?c:b,reverse?b:c);
-      }
-      for (const child of [...object.children]) joint.attach(child);
-      object.removeFromParent();
-    }
-    collect(joint);
-    if (!indices.length) continue;
-    const groupGeometry = new THREE.BufferGeometry();
-    groupGeometry.setAttribute("position",new THREE.Float32BufferAttribute(points,3));
-    groupGeometry.setAttribute("color",new THREE.Float32BufferAttribute(colors,3));
-    groupGeometry.setIndex(indices);
-    joint.add(new THREE.Mesh(groupGeometry,painted));
+  const elbowY=-.187;
+  const position=geometry.attributes.position, indices=[], weights=[];
+  for (let i=0;i<position.count;i++) {
+    const lower=1-smoothstep(position.getY(i),elbowY-.050,elbowY+.045);
+    indices.push(0,1,0,0); weights.push(1-lower,lower,0,0);
   }
+  geometry.setAttribute("skinIndex",new THREE.Uint16BufferAttribute(indices,4));
+  geometry.setAttribute("skinWeight",new THREE.Float32BufferAttribute(weights,4));
+  const mesh=new THREE.SkinnedMesh(geometry,painter.material);
+  const upper=new THREE.Bone(), elbow=new THREE.Bone();
+  elbow.position.y=elbowY;
+  upper.add(elbow); mesh.add(upper);
+  // Bind in arm-local space before the shoulder enters the tracked hierarchy.
+  mesh.bind(new THREE.Skeleton([upper,elbow]));
+  mesh.frustumCulled=false;
+  shoulder.add(mesh);
+  const rest=new THREE.Vector3(side*.155,-1,.055).normalize();
+  return {shoulder,elbow,socketY,rest,upperDirection:rest.clone(),lowerDirection:rest.clone()};
 }
 
 export async function makeFigure(scene) {
   const loader=new THREE.TextureLoader();
-  const [atlas,nape,crown,coat] = await Promise.all(["head-atlas", "head-nape", "crown", "waistcoat"].map(name => loader.loadAsync("/figure/" + name + ".webp")));
-  for (const texture of [atlas,nape,crown,coat]) texture.colorSpace=THREE.SRGBColorSpace;
-  const root=group(scene,0,0,0);
-  const hips=group(root,0,0,0);
-  for (const side of [-1,1]) makeLeg(hips,side);
-  ball(hips,[0,.455,-.025],[.261,.113,.136],trouser,.02);
-  const body=group(root,0,.44,0);
-  makeCoat(body,coat);
-  const left=makeArm(body,-1),right=makeArm(body,1);
-  // Place the pivot inside the skull. The jaw stays over the collar during tilts.
+  const [atlas,nape,crown,outfit]=await Promise.all(
+    ["head-atlas","head-nape","crown","body-atlas"].map(name=>loader.loadAsync("/figure/" + name + ".webp"))
+  );
+  for(const texture of [atlas,nape,crown,outfit]) texture.colorSpace=THREE.SRGBColorSpace;
+  const root=group(scene,0,0,0), hips=group(root,0,0,0), body=group(root,0,.44,0);
+  const painter=bodyPainter(outfit);
+  for (const side of [-1,1]) hips.add(new THREE.Mesh(painter.makePart(bodyParts.legs,side),painter.material));
+  body.add(new THREE.Mesh(painter.makePart(bodyParts.coat),painter.material));
+  // The collar drawing covers this short neck at rest. It supports the jaw during turns.
+  ringShape(body,[[.49,.088,.078,-.038],[.62,.103,.092,-.055],
+    [.72,.090,.077,-.066],[.77,.063,.058,-.068]],skin,.002);
+  const armGeometry=painter.makePart(bodyParts.arm);
+  const left=makeArm(body,-1,painter,armGeometry),right=makeArm(body,1,painter,armGeometry);
+  armGeometry.dispose();
   const head=group(body,0,.690,-.075);
   const headArt=group(head,0,-.171,.075);
   const face=makeHeadPortrait(atlas,nape);
   headArt.add(face.mesh);
   const pony=makePony(headArt,crown);
-  batchSolidParts([root,hips,body,head,pony,left.shoulder,left.elbow,right.shoulder,right.elbow]);
   return {body,hips,head,face,pony,left,right};
 }

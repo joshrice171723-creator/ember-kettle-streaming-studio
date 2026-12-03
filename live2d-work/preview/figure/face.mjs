@@ -4,23 +4,23 @@ const { clamp, lerp, degToRad } = THREE.MathUtils;
 const width = 838, height = 818;
 const maxTurn = degToRad(65);
 
-// Corresponding landmarks in the two drawings, measured from the top left.
+// Front and turned design landmarks for the selected portrait, in atlas pixels.
 // Each row pairs front and turned x coordinates at the listed y levels.
 const landmarks = [
   [0,0, [0,0, 324,318, 410,427, 520,548, 838,838]],
-  [85,96,[0,0, 104,110, 219,215, 366,375, 532,567, 645,672, 838,838]],
-  [175,194,[0,0, 104,110, 196,200, 330,354, 506,574, 635,695, 775,793, 838,838]],
-  [278,302,[0,0, 40,55, 160,200, 261,329, 358,439, 498,608, 623,711, 748,770, 838,838]],
-  [355,375,[0,0, 40,50, 145,192, 218,311, 324,451, 444,592, 500,654, 564,692, 635,738, 766,790, 838,838]],
-  [446,455,[0,0, 31,43, 112,151, 183,316, 217,411, 273,495, 372,584, 442,639, 508,679, 601,715, 685,754, 770,793, 838,838]],
-  [516,523,[0,0, 49,81, 109,233, 149,307, 181,412, 275,506, 369,599, 418,639, 465,659, 544,683, 648,713, 707,740, 814,773, 838,838]],
-  [573,568,[0,0, 55,101, 111,268, 151,306, 188,416, 254,493, 311,545, 371,605, 418,639, 466,659, 530,680, 643,707, 710,730, 798,750, 838,838]],
-  [615,615,[0,0, 52,96, 112,266, 157,306, 191,359, 246,455, 306,540, 368,595, 418,690, 474,697, 545,704, 594,708, 685,715, 760,737, 838,838]],
-  [650,648,[0,0, 57,96, 131,278, 193,374, 243,448, 340,551, 417,726, 491,729, 583,734, 642,738, 710,745, 838,838]],
-  [684,677,[0,0, 112,141, 167,302, 200,373, 275,462, 342,548, 419,604, 501,668, 590,695, 642,710, 714,732, 838,838]],
-  [733,721,[0,0, 149,196, 211,336, 254,394, 343,516, 418,629, 505,649, 583,680, 628,699, 761,752, 838,838]],
-  [782,771,[0,0, 203,270, 282,434, 365,529, 418,627, 487,648, 553,668, 636,695, 838,838]],
-  [818,807,[0,0, 260,358, 358,520, 418,616, 477,652, 580,679, 838,838]],
+  [85,96, [0,0, 104,110, 219,215, 366,375, 532,567, 645,672, 838,838]],
+  [175,194, [0,0, 104,110, 196,200, 330,354, 506,574, 635,695, 775,793, 838,838]],
+  [278,302, [0,0, 40,55, 160,200, 261,329, 358,439, 498,608, 623,711, 748,770, 838,838]],
+  [355,379, [0,0, 40,50, 145,192, 218,311, 324,451, 444,592, 500,654, 564,692, 635,738, 766,790, 838,838]],
+  [462,467, [0,0, 33,43, 118,151, 209,316, 240,411, 287,495, 378,584, 443,639, 506,679, 583,715, 671,754, 766,793, 838,838]],
+  [504,508, [0,0, 55,81, 122,233, 184,307, 234,412, 303,506, 381,599, 423,639, 464,659, 532,683, 601,713, 689,740, 811,773, 838,838]],
+  [534,531, [0,0, 61,101, 124,268, 187,306, 242,416, 292,493, 322,545, 383,605, 423,639, 465,659, 524,680, 597,707, 694,730, 793,750, 838,838]],
+  [552,552, [0,0, 58,96, 125,266, 196,306, 244,359, 286,455, 319,537, 380,585, 423,675, 472,686, 532,701, 559,707, 656,715, 751,737, 838,838]],
+  [630,626, [0,0, 58,96, 134,278, 199,374, 248,447, 341,538, 418,696, 491,710, 579,732, 637,738, 708,745, 838,838]],
+  [667,659, [0,0, 112,141, 167,302, 200,373, 275,462, 342,548, 419,604, 501,668, 590,695, 642,710, 714,732, 838,838]],
+  [715,703, [0,0, 149,196, 211,336, 254,394, 343,516, 418,629, 505,649, 583,680, 628,699, 761,752, 838,838]],
+  [782,767, [0,0, 203,270, 282,434, 365,529, 418,627, 487,648, 553,668, 636,695, 838,838]],
+  [818,807, [0,0, 260,358, 358,520, 418,616, 477,652, 580,679, 838,838]],
 ];
 
 function mappedX(row, x) {
@@ -116,24 +116,24 @@ vec3 eyeInk(sampler2D atlas,vec2 p,vec4 eye,vec4 corners,float gazeX) {
   if (across<=0.0) return vec3(0.0);
   float arc = pow(max(0.0,sin(pi*t)),.70);
   float base = mix(corners.z,corners.w,t);
-  float upper=base-37.0*arc, lower=base+74.0*arc, split=upper-12.0;
-  float browZone=inside(425.0,split,p.y,3.0);
+  float upper=base-18.0*arc, lower=base+30.0*arc, split=upper-10.0;
+  float browZone=inside(444.0,split,p.y,3.0);
   vec2 brow=p;
   brow.y+=eye.y*10.0+eye.z*(t-.5)*18.0;
   vec3 ink = detail(atlas,brow)*browZone;
-  float eyeZone=inside(split,634.0,p.y,3.0);
+  float eyeZone=inside(split,571.0,p.y,3.0);
   if (eyeZone<=0.0) return ink*across;
   float opening=clamp(eye.x,0.0,1.0), closing=1.0-opening;
-  float weight=sin(pi*t)*inside(upper+9.0,lower-6.0,p.y,10.0);
-  vec2 moved=p-vec2(gazeX*min(10.0,abs(span)*.052),-uFace.y*6.0)*weight;
-  float lid=mix(corners.z+30.0,corners.w+1.5,t)+14.0*arc;
-  float top=mix(lid,upper-10.0,pow(opening,1.38));
-  float bottom=mix(lid,lower+9.0,pow(opening,1.18));
+  float weight=sin(pi*t)*inside(upper+3.0,lower-3.0,p.y,5.0);
+  vec2 moved=p-vec2(gazeX*min(8.0,abs(span)*.052),-uFace.y*4.5)*weight;
+  float lid=mix(corners.z+18.0,corners.w-1.0,t)+7.0*arc;
+  float top=mix(lid,upper-6.0,pow(opening,1.38));
+  float bottom=mix(lid,lower+5.0,pow(opening,1.18));
   float reveal=inside(top,bottom,p.y,1.0)*smoothstep(.007,.065,opening);
   reveal=mix(1.0,reveal,smoothstep(.005,.12,closing));
   vec3 iris=detail(atlas,moved)*reveal;
   float taper=pow(max(0.0,sin(pi*t)),.58);
-  float thickness=mix(3.6,9.0,opening)*taper;
+  float thickness=mix(3.0,6.3,opening)*taper;
   float line=(1.0-smoothstep(thickness,thickness+1.1,abs(p.y-top)))*smoothstep(.025,.16,taper);
   line*=smoothstep(.045,.25,closing);
   vec3 skin=paint(atlas,p,1.0).rgb;
@@ -171,16 +171,23 @@ vec3 mouthInk(sampler2D atlas,vec2 p,vec3 under,vec3 mouth,float smileL,float sm
 
 vec4 portrait(vec2 uv) {
   vec2 p=vec2(uv.x,1.0-uv.y)*artSize;
-  vec4 color=paint(uFront,p,1.0);
-  if (color.a<.01 || p.y<418.0 || p.y>740.0) return color;
-  if (p.y<638.0) {
-    bool left=p.x<419.0;
-    vec4 corners=left?vec4(184,374,516,568):vec4(649,465,516,568);
-    color.rgb+=eyeInk(uFront,p,left?uLeft:uRight,corners,uFace.x);
-  } else {
-    color.rgb=mouthInk(uFront,p,color.rgb,vec3(421,691,1),uLeft.w,uRight.w);
+  vec4 original=paint(uFront,p,0.0);
+  if (original.a<.01 || p.y<440.0 || p.y>710.0) return original;
+  bool left=p.x<423.0;
+  vec4 eye=left?uLeft:uRight;
+  if (p.y<580.0) {
+    if (eye.x>.998 && abs(eye.y)+abs(eye.z)+length(uFace.xy)<.002) return original;
+    vec4 corners=left?vec4(239,386,504,536):vec4(603,464,502,536);
+    if(p.x<min(corners.x,corners.y)-12.0 || p.x>max(corners.x,corners.y)+12.0) return original;
+    vec4 clean=paint(uFront,p,1.0);
+    clean.rgb+=eyeInk(uFront,p,eye,corners,uFace.x);
+    return clean;
   }
-  return color;
+  if (p.y<645.0 || p.x<319.0 || p.x>527.0 ||
+      uFace.z+abs(uFace.w)+uPucker+abs(uLeft.w)+abs(uRight.w)<.002) return original;
+  vec4 clean=paint(uFront,p,1.0);
+  clean.rgb=mouthInk(uFront,p,clean.rgb,vec3(424,667,1),uLeft.w,uRight.w);
+  return clean;
 }
 void main() {
   vec4 color=portrait(frontUv);

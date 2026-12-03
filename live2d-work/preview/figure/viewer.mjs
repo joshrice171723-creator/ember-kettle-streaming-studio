@@ -27,7 +27,7 @@ function moveArm(arm, tracked, shrug, dt) {
     goal.lerp(joint.fromArray(upper.direction).normalize(),clamp(upper.weight*lift,0,1)).normalize();
   }
   arm.upperDirection.lerp(goal,amount).normalize();
-  arm.shoulder.position.y=.427+shrug*.040;
+  arm.shoulder.position.y=arm.socketY+shrug*.040;
   arm.shoulder.quaternion.setFromUnitVectors(down,arm.upperDirection);
   goal.copy(arm.upperDirection);
   if (hasWrist) {
