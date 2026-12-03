@@ -170,6 +170,10 @@ function bodyPainter(atlas) {
       const y=part.bottom+bodyV*part.height;
       const sectionWidth=(last-first)/(width-1);
       let depth=part.depth*Math.sqrt(Math.min(1,sectionWidth*(half===0?1:2)))*front;
+      if(part===bodyParts.arm) {
+        // The depth of the knuckles and fingertips is smaller than the forearm.
+        depth*=lerp(.30,.48,smoothstep(v,.025,.18))+ .52*smoothstep(v,.20,.44);
+      }
       if (half!==0) {
         // Join the two trouser legs on one rounded waist above the crotch.
         const waist=.129*Math.sqrt(Math.max(0,1-(x/.314)**2))*Math.sign(front);
@@ -205,24 +209,27 @@ function makeArm(body, side, painter, armGeometry) {
       triangles[i+1]=triangles[i+2]; triangles[i+2]=second;
     }
   }
-  const elbowY=-.187;
+  const elbowY=-.187, wristY=-.335;
   const position=geometry.attributes.position, indices=[], weights=[];
   for (let i=0;i<position.count;i++) {
-    const lower=1-smoothstep(position.getY(i),elbowY-.050,elbowY+.045);
-    indices.push(0,1,0,0); weights.push(1-lower,lower,0,0);
+    const y=position.getY(i);
+    const lower=1-smoothstep(y,elbowY-.050,elbowY+.045);
+    const hand=1-smoothstep(y,wristY-.030,wristY+.034);
+    indices.push(0,1,2,0);
+    weights.push(1-lower,lower-hand,hand,0);
   }
   geometry.setAttribute("skinIndex",new THREE.Uint16BufferAttribute(indices,4));
   geometry.setAttribute("skinWeight",new THREE.Float32BufferAttribute(weights,4));
   const mesh=new THREE.SkinnedMesh(geometry,painter.material);
-  const upper=new THREE.Bone(), elbow=new THREE.Bone();
-  elbow.position.y=elbowY;
-  upper.add(elbow); mesh.add(upper);
+  const upper=new THREE.Bone(), elbow=new THREE.Bone(), wrist=new THREE.Bone();
+  elbow.position.y=elbowY; wrist.position.y=wristY-elbowY;
+  elbow.add(wrist); upper.add(elbow); mesh.add(upper);
   // Bind in arm-local space before the shoulder enters the tracked hierarchy.
-  mesh.bind(new THREE.Skeleton([upper,elbow]));
+  mesh.bind(new THREE.Skeleton([upper,elbow,wrist]));
   mesh.frustumCulled=false;
   shoulder.add(mesh);
   const rest=new THREE.Vector3(side*.155,-1,.055).normalize();
-  return {shoulder,elbow,socketY,rest,upperDirection:rest.clone(),lowerDirection:rest.clone()};
+  return {shoulder,elbow,wrist,side,socketY,rest,upperDirection:rest.clone(),lowerDirection:rest.clone()};
 }
 
 export async function makeFigure(scene) {

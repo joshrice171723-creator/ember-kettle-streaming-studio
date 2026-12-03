@@ -13,6 +13,27 @@ const down = new THREE.Vector3(0,-1,0);
 const goal = new THREE.Vector3(), joint = new THREE.Vector3();
 const inverse = new THREE.Quaternion(), headRotation = new THREE.Euler(0,0,0,"YXZ");
 
+const toCamera=new THREE.Vector3(0,0,1);
+const handUp=new THREE.Vector3(), handRight=new THREE.Vector3(), handFront=new THREE.Vector3();
+const handBasis=new THREE.Matrix4(), handRotation=new THREE.Quaternion();
+
+function poseWrist(arm) {
+  // The tracker supplies shoulder and elbow directions. It supplies no palm rotation.
+  // Allow a relaxed flex at the wrist as the forearm passes in front of the camera.
+  const direction=arm.lowerDirection;
+  const bend=smoothstep(Math.abs(direction.z),.40,.87);
+  handUp.set(direction.x+arm.side*.48*bend,direction.y-.38*bend,
+    direction.z*(1-.89*bend)).normalize().negate();
+  handRight.crossVectors(handUp,toCamera);
+  if(handRight.lengthSq()<1e-6) handRight.set(arm.side,0,0);
+  handRight.normalize();
+  handFront.crossVectors(handRight,handUp).normalize();
+  handRotation.setFromRotationMatrix(handBasis.makeBasis(handRight,handUp,handFront));
+  inverse.copy(arm.shoulder.quaternion).multiply(arm.elbow.quaternion).invert();
+  handRotation.premultiply(inverse);
+  arm.wrist.quaternion.identity().slerp(handRotation,smoothstep(Math.abs(direction.z),.20,.59));
+}
+
 function moveArm(arm, tracked, shrug, dt) {
   const upper = tracked?.upper, lower = tracked?.lower;
   function valid(part) {
@@ -38,6 +59,7 @@ function moveArm(arm, tracked, shrug, dt) {
   inverse.copy(arm.shoulder.quaternion).invert();
   goal.copy(arm.lowerDirection).applyQuaternion(inverse);
   arm.elbow.quaternion.setFromUnitVectors(down,goal);
+  poseWrist(arm);
 }
 
 const expressions = {
