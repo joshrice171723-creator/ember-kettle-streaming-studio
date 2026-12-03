@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Boromar 360 Studio</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body,
+      main {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        overflow: hidden;
+      }
+      body {
+        font:
+          15px "Segoe UI",
+          sans-serif;
+        color: #f5ece8;
+        background: radial-gradient(ellipse at 48% 44%, #34303b, #17161d 78%);
+      }
+      canvas {
+        width: 100%;
+        height: 100%;
+        display: block;
+        touch-action: none;
+      }
+      nav {
+        position: absolute;
+        bottom: 14px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px;
+        background: #242129ed;
+        border: 1px solid #64545b;
+        border-radius: 8px;
+        white-space: nowrap;
+      }
+      button {
+        font: inherit;
+        color: inherit;
+        background: #3a323c;
+        border: 1px solid #64545b;
+        border-radius: 5px;
+        padding: 5px 11px;
+        cursor: pointer;
+      }
+      #status {
+        position: absolute;
+        left: 50%;
+        top: 45%;
+        transform: translate(-50%, -50%);
+        padding: 0.6rem;
+      }
+      .output body {
+        background: transparent;
+      }
+      .output nav,
+      .output #status {
+        display: none;
+      }
+    </style>
+    <script>
+      if (new URLSearchParams(location.search).has("output")) document.documentElement.className = "output";
+    </script>
+    <script type="importmap">
+      { "imports": { "three": "/three/three.module.js", "three/addons/": "/addons/" } }
+    </script>
+  </head>
+  <body>
+    <main id="stage" aria-label="Boromar 3D model. Drag to orbit. Scroll to zoom."></main>
+    <div id="status" role="status">Loading Boromar…</div>
+    <nav aria-label="Model views">
+      <button data-angle="0">Front</button><button data-angle="90">Side</button
+      ><button data-angle="180">Back</button><button id="rotate" aria-pressed="false">Rotate</button>
+    </nav>
+    <script type="module" src="/viewer.mjs"></script>
+  </body>
+</html>

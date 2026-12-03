@@ -30,6 +30,20 @@ Use **Model and settings** to import a model folder or reload the current model.
 Select **Use Ember rig** to return to the installed profile views.
 Use **Export settings** to back up framing, calibration settings, and shortcuts.
 
+## Boromar 360 Studio
+
+In OBS, open the **chibi** collection and select **Boromar 360 Studio**.
+The browser source **Boromar 360** loads the full 3D model and receives the existing camera calibration.
+Open [the local model viewer](http://127.0.0.1:17848/) to rotate or zoom the model.
+The illustrated avatar uses the separate **Boromar 3D Studio** scene.
+
+| Path from this folder | Purpose |
+| --- | --- |
+| `preview/figure360/Boromar.glb` | Portable model with embedded textures, arm joints, and facial shapes. |
+| `preview/figure360/pose.mjs` | Maps camera input to the head, body, arms, eyes, and mouth. |
+| `preview/figure360/server.mjs` | Serves the model on port 17848 and relays tracking from port 17838. |
+| `tools/figure360/build.py` | Rebuilds the model with Python, NumPy, Pillow, and OpenCV. |
+
 ## Model files
 
 | File or folder | Use |

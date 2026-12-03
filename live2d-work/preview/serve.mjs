@@ -1,4 +1,5 @@
 import { createServer } from "node:http";
+import { startFigureServer } from "./figure360/server.mjs";
 import { createHash } from "node:crypto";
 import { createReadStream } from "node:fs";
 import { readFile, realpath, stat } from "node:fs/promises";
@@ -314,6 +315,8 @@ const server = createServer(async (request, response) => {
 });
 
 server.listen(port, "127.0.0.1", () => console.log(`Ember Kettle Live2D ready at ${origin}/`));
+let figure360;
+if (port === 17838) server.once("listening", () => { figure360 = startFigureServer(); });
 studio.syncHotkeys();
 const expiry = setInterval(relayMotion, 35);
 const keepalive = setInterval(() => {
@@ -327,6 +330,7 @@ function stopServer() {
   for (const viewer of viewers) viewer.end();
   studio.close();
   camera.stop();
+  figure360?.close();
   server.close();
 }
 
