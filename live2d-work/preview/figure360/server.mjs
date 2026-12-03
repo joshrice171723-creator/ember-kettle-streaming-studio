@@ -11,12 +11,21 @@ const pages = new Map([
   ["/viewer.mjs", "viewer.mjs"],
   ["/pose.mjs", "pose.mjs"],
   ["/Boromar.glb", "Boromar.glb"],
+  ["/layers", "../layers/index.html"],
+  ["/layers/", "../layers/index.html"],
+  ["/layers/viewer.mjs", "../layers/viewer.mjs"],
+  ["/layers/pose.mjs", "../layers/pose.mjs"],
+  ["/layers/renderer.mjs", "../layers/renderer.mjs"],
+  ["/layers/art.png", "../layers/art.png"],
+  ["/layers/art.json", "../layers/art.json"],
 ]);
 const mime = {
   ".html": "text/html; charset=utf-8",
   ".mjs": "text/javascript",
   ".js": "text/javascript",
   ".glb": "model/gltf-binary",
+  ".png": "image/png",
+  ".json": "application/json",
 };
 
 function asset(path) {

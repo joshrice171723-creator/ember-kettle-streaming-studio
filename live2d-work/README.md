@@ -37,6 +37,14 @@ The browser source **Boromar 360** loads the full 3D model and receives the exis
 Open [the local model viewer](http://127.0.0.1:17848/) to rotate or zoom the model.
 The illustrated avatar uses the separate **Boromar 3D Studio** scene.
 
+### Boromar Layer Studio
+
+Select **Boromar Layer Studio** in the **chibi** collection to use the 100-layer front rig.
+Its transparent browser source loads `http://127.0.0.1:17848/layers/?output` and uses the existing camera calibration.
+The rig tracks the head, torso, arms, gaze, eyelids, eyebrows, and mouth.
+After editing the aligned PNGs, run `python tools/build-layer-rig.py "<layer export folder>"` from this directory.
+The builder reads `layers.json` and the `PNG` folder. Refresh the browser source after rebuilding.
+
 | Path from this folder | Purpose |
 | --- | --- |
 | `preview/figure360/Boromar.glb` | Portable model with embedded textures, arm joints, and facial shapes. |
