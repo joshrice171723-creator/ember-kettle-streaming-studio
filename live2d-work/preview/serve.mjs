@@ -38,6 +38,13 @@ const assets = new Map([
   ["/model-files.mjs", [join(preview, "model-files.mjs"), "text/javascript"]],
   ["/studio-ui.mjs", [join(preview, "studio-ui.mjs"), "text/javascript"]],
   ["/vendor/pixi.js", [join(modules, "pixi.js/dist/browser/pixi.min.js"), "text/javascript"]],
+  ["/vendor/three.module.js", [join(modules, "three/build/three.module.js"), "text/javascript"]],
+  ["/vendor/three.core.js", [join(modules, "three/build/three.core.js"), "text/javascript"]],
+  ["/3d", [join(preview, "figure/index.html"), "text/html; charset=utf-8"]],
+  ["/3d.css", [join(preview, "figure/style.css"), "text/css; charset=utf-8"]],
+  ["/3d.mjs", [join(preview, "figure/viewer.mjs"), "text/javascript"]],
+  ...["model.mjs", "face.mjs"].map(name => [`/figure/${name}`, [join(preview, "figure", name), "text/javascript"]]),
+  ...["fringe.webp", "crown.webp", "waistcoat.webp"].map(name => [`/figure/${name}`, [join(preview, "figure", name), "image/webp"]]),
   ["/vendor/cubism.js", [join(broadcast, "Live2D/CubismCore.js"), "text/javascript"]],
   ["/vendor/live2d.js", [join(modules, "pixi-live2d-display/dist/cubism4.min.js"), "text/javascript"]],
   ["/model/Ember Kettle.model3.json", [join(models, "Ember Kettle.model3.json"), "application/json"]],
@@ -285,7 +292,7 @@ const server = createServer(async (request, response) => {
     // Hide the control panel before OBS paints its first frame.
     const isOutput = url.searchParams.has("output") || url.searchParams.get("stream") === "1";
     const flags = url.searchParams.has("chroma") ? " data-output data-chroma" : " data-output";
-    const outputPage = pathname === "/" && isOutput
+    const outputPage = (pathname === "/" || pathname === "/3d") && isOutput
       ? Buffer.from((await readFile(path, "utf8")).replace('<html lang="en">', `<html lang="en"${flags}>`))
       : null;
     const size = outputPage?.length ?? (await stat(path)).size;
