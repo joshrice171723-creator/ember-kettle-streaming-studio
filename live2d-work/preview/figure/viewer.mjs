@@ -171,7 +171,6 @@ async function start() {
     follow("mouthOpen",clamp(Math.max(get("ParamMouthOpenY"),expression.open??0),0,1),34);
     follow("mouthForm",clamp(get("ParamMouthForm"),-1,1),27);
     follow("pucker",clamp(get("ParamMouthPucker"),0,1),27);
-    figure.face.update(state);
 
     const breath=still?0:Math.sin(now*.0024)*.004;
     const pitch=degToRad(state.bPitch), yaw=degToRad(state.bYaw), roll=degToRad(state.bRoll);
@@ -180,12 +179,13 @@ async function start() {
     figure.body.position.y=.44+breath+state.mouthOpen*.006;
     moveArm(figure.left,pose.boromarArms?.left,state.shL,dt);
     moveArm(figure.right,pose.boromarArms?.right,state.shR,dt);
+    figure.head.position.y=.690-.19*Math.sin(degToRad(state.pitch));
     headRotation.set(degToRad(-state.pitch*.85),degToRad(state.yaw),degToRad(-state.roll*.8));
     figure.head.quaternion.copy(figure.body.quaternion).invert().multiply(inverse.setFromEuler(headRotation));
     follow("pony",clamp(-state.yaw*.003-state.roll*.005,-.22,.22),7);
     follow("fringe",clamp(-state.pitch*.00055,-.012,.012),11);
     figure.pony.rotation.z=state.pony;
-    figure.bangs.rotation.x=state.fringe;
+    figure.face.update(state);
 
     const seconds=still?0:now/1000;
     embers.forEach((mesh,i)=>{

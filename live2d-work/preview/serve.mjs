@@ -44,7 +44,7 @@ const assets = new Map([
   ["/3d.css", [join(preview, "figure/style.css"), "text/css; charset=utf-8"]],
   ["/3d.mjs", [join(preview, "figure/viewer.mjs"), "text/javascript"]],
   ...["model.mjs", "face.mjs"].map(name => [`/figure/${name}`, [join(preview, "figure", name), "text/javascript"]]),
-  ...["fringe.webp", "crown.webp", "waistcoat.webp"].map(name => [`/figure/${name}`, [join(preview, "figure", name), "image/webp"]]),
+  ...["head-atlas.webp", "head-nape.webp", "crown.webp", "waistcoat.webp"].map(name => [`/figure/${name}`, [join(preview, "figure", name), "image/webp"]]),
   ["/vendor/cubism.js", [join(broadcast, "Live2D/CubismCore.js"), "text/javascript"]],
   ["/vendor/live2d.js", [join(modules, "pixi-live2d-display/dist/cubism4.min.js"), "text/javascript"]],
   ["/model/Ember Kettle.model3.json", [join(models, "Ember Kettle.model3.json"), "application/json"]],

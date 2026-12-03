@@ -1,5 +1,5 @@
 import * as THREE from "/vendor/three.module.js";
-import { makeComplexion, makeFace } from "/figure/face.mjs";
+import { makeHeadPortrait } from "/figure/face.mjs";
 
 const { clamp, lerp, smoothstep } = THREE.MathUtils;
 const light = new THREE.Vector3(-0.45, 0.7, 0.76).normalize();
@@ -107,127 +107,17 @@ const cuff = ["#303344", "#45506a", "#686e85"];
 const leather = ["#30222c", "#57383a", "#805046"];
 const trouser = ["#292432", "#44404b", "#5b5865"];
 
-function makeHead(head, face) {
-  const rows = [
-    [0,.016,.016,.052],[.017,.154,.105,.052],[.062,.312,.214,.051],
-    [.145,.456,.311,.041],[.25,.552,.381,.03],[.375,.604,.433,.016],
-    [.49,.619,.455,.001],[.64,.617,.469,-.012],[.79,.593,.452,-.024],
-    [.93,.522,.398,-.032],[1.06,.369,.281,-.033],[1.125,.181,.142,-.033],[1.148,.003,.003,-.033],
-  ];
-  function headSurface(overlay) {
-    return surface(overlay ? 56 : 112, 44, (u,v) => {
-      const theta = (u - .5) * Math.PI * (overlay ? 1 : 2);
-      const y = v * 1.148, x = smoothProfile(rows,y,1)*Math.sin(theta);
-      let z = smoothProfile(rows,y,3) + smoothProfile(rows,y,2)*Math.cos(theta);
-      if (Math.cos(theta)>0) z += .020*Math.exp(-((x/.045)**2 + ((y-.35)/.047)**2));
-      return [x,y,z,overlay ? clamp(.5+x/1.25,0,1) : u,v];
-    });
-  }
-  const complexion = shade(headSurface(false),["#e3c6bc","#fff4eb","#fffef8"]);
-  attach(head, complexion, new THREE.MeshBasicMaterial({map:makeComplexion(),vertexColors:true}), .006);
-  attach(head, headSurface(true), new THREE.MeshBasicMaterial({
-    map:face.texture,transparent:true,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2,
-  }));
-  for (const side of [-1, 1]) {
-    const ear = group(head, .585*side, .385, .006);
-    ear.rotation.z = side * -.25;
-    ear.rotation.y = side * .48;
-    ball(ear,[0,0,0],[.097,.128,.076],skin,.049);
-    ball(ear,[side*.013,-.001,.060],[.050,.076,.015],["#ba756f","#d99b89","#ecb29b"]);
-    curve(ear,[[side*.029,.035,.073],[side*.006,.04,.078],[-side*.014,.014,.080],[side*.001,-.024,.080]],.0038,"#ad706a");
-  }
-}
-
 function textureMaterial(map) {
   return new THREE.MeshBasicMaterial({
     map, side: THREE.DoubleSide, alphaTest: .36, alphaToCoverage: true,
   });
 }
 
-// Trace the alpha boundary once so the illustrated locks have thickness in profile.
-function addFringeEdge(parent, texture, point) {
-  const width=192, height=150, canvas=document.createElement("canvas");
-  canvas.width=width; canvas.height=height;
-  const g=canvas.getContext("2d");
-  g.drawImage(texture.image,0,0,width,height);
-  const rgba=g.getImageData(0,0,width,height).data;
-  const alpha=(x,y)=>rgba[(y*width+x)*4+3];
-  const positions=[];
-  for (let y=0;y<height-1;y++) {
-    for (let x=0;x<width-1;x++) {
-      const a=[alpha(x,y),alpha(x+1,y),alpha(x+1,y+1),alpha(x,y+1)];
-      if (Math.min(...a)>=128 || Math.max(...a)<128) continue;
-      const corners=[[x,y],[x+1,y],[x+1,y+1],[x,y+1]], crossing=[];
-      for(let i=0;i<4;i++) {
-        const j=(i+1)%4;
-        if ((a[i]>=128)===(a[j]>=128)) continue;
-        const t=(128-a[i])/(a[j]-a[i]);
-        const u=(lerp(corners[i][0],corners[j][0],t)+.5)/width;
-        const v=1-(lerp(corners[i][1],corners[j][1],t)+.5)/height;
-        crossing.push(point(u,v));
-      }
-      for(let i=1;i<crossing.length;i+=2) {
-        const p=crossing[i-1], q=crossing[i];
-        const back=([px,py,pz])=>[px*.995,py-.005,pz-.036];
-        positions.push(...p,...q,...back(p),...q,...back(q),...back(p));
-      }
-    }
-  }
-  const geo=new THREE.BufferGeometry();
-  geo.setAttribute("position",new THREE.Float32BufferAttribute(positions,3));
-  attach(parent,geo,new THREE.MeshBasicMaterial({color:"#512732",side:THREE.DoubleSide}));
-}
-
-function makeHair(head, fringe, crown) {
-  // The back shares a continuous painted surface from the temples to the nape.
-  const profile = [
-    [.09,.35,.23,-.059],[.17,.46,.31,-.061],[.27,.576,.382,-.063],
-    [.37,.631,.441,-.063],[.52,.662,.493,-.061],[.66,.669,.513,-.060],
-    [.80,.654,.499,-.058],[.95,.579,.442,-.054],[1.076,.438,.333,-.048],
-    [1.158,.253,.191,-.043],[1.192,.076,.059,-.041],[1.196,.002,.002,-.041],
-  ];
-  const cap = surface(72, 40, (u, v) => {
-    const a = u * 2 * Math.PI, fromFront = Math.acos(Math.cos(a));
-    const front = smoothstep(Math.cos(a), .10, .88);
-    const tips = .032 * Math.cos(13*a+.4) + .022 * Math.cos(19*a);
-    const ear = .105 * Math.exp(-(((fromFront-1.46)/.43)**2));
-    const bottom = lerp(.16 + ear + tips, .87, front);
-    const y = lerp(bottom, 1.196, v);
-    const ridges = 1 + .012*Math.cos(13*a+.9*v)*(1-v);
-    const x = smoothProfile(profile,y,1)*Math.sin(a)*ridges;
-    const z = smoothProfile(profile,y,3)+smoothProfile(profile,y,2)*Math.cos(a)*ridges;
-    const tu = .5 + (u-.5)*(.73-.08*smoothstep(v,.68,1));
-    return [x,y,z,tu,.11+.72*v];
-  });
+function makePony(head, crown) {
   const hairTint = ["#dcc4c3","#f7e4df","#fff4eb"];
   const backPaint = new THREE.MeshBasicMaterial({map:crown,vertexColors:true});
-  const capPaint = backPaint.clone();
-  // Fade the rear illustration into the crown where the front locks meet it.
-  // A second printed whorl would appear when the avatar bows.
-  capPaint.onBeforeCompile = shader => {
-    shader.uniforms.crownTone = {value:new THREE.Color("#7a343d")};
-    shader.vertexShader = shader.vertexShader
-      .replace("#include <common>", "#include <common>\nvarying float crownFade;")
-      .replace("#include <begin_vertex>", "#include <begin_vertex>\ncrownFade = smoothstep(0.92, 1.12, position.y);");
-    shader.fragmentShader = shader.fragmentShader
-      .replace("#include <common>", "#include <common>\nvarying float crownFade;\nuniform vec3 crownTone;")
-      .replace("#include <map_fragment>", "#include <map_fragment>\ndiffuseColor.rgb = mix(diffuseColor.rgb, crownTone, crownFade * 0.96);");
-  };
-  attach(head,shade(cap,hairTint),capPaint,.007);
-  const root = group(head,0,.90,0);
-  function hairPoint(u,v) {
-    const x = (u-.5)*1.47, y = .213+v*1.095;
-    const bulge = 1-(x/.748)**2-((y-.66)/.70)**2;
-    const rounded = (bulge + Math.hypot(bulge, .045))*.5;
-    const z = -.036 + .565*Math.sqrt(rounded) + .036*Math.max(0,1-Math.abs(x)/.75)
-      - .185*smoothstep(y,1.055,1.30);
-    return [x,y-.90,z];
-  }
-  attach(root, surface(64,44,hairPoint), textureMaterial(fringe));
-  addFringeEdge(root,fringe,hairPoint);
-
-  const pony = group(head,.34,.34,-.34);
-  ball(pony,[.04,.012,-.017],[.087,.075,.076],cuff,.04);
+  const pony = group(head,.230,.353,-.137);
+  ball(pony,[.022,.006,-.012],[.067,.056,.056],["#382730","#60404a","#80595c"],.025);
   function lock(points, width, depth) {
     const path = new THREE.CatmullRomCurve3(points.map(p=>new THREE.Vector3(...p)));
     const geometry = surface(16, 22, (u,v) => {
@@ -239,7 +129,7 @@ function makeHair(head, fringe, crown) {
   }
   lock([[.02,.01,0],[.135,-.05,-.03],[.203,-.17,-.038],[.157,-.32,.052],[.22,-.35,.099]],.134,.098);
   lock([[.055,-.014,-.026],[.19,-.07,-.084],[.224,-.19,-.071],[.206,-.28,-.014]],.094,.075);
-  return {bangs:root, pony};
+  return pony;
 }
 
 function makeCoat(body, coat) {
@@ -248,7 +138,8 @@ function makeCoat(body, coat) {
     ["#492331","#612c3c","#8a4551"]);
   // Exposed skin inside the V and under the jaw is continuous with the collar.
   ball(body,[0,.455,.02],[.170,.144,.140],skin);
-  ringShape(body,[[.46,.116,.112,0],[.54,.108,.103,-.030],[.62,.063,.066,-.085]],skin,.003);
+  ringShape(body,[[.46,.116,.112,0],[.55,.105,.099,-.027],[.64,.098,.092,-.055],
+    [.72,.091,.078,-.067],[.77,.063,.059,-.068]],skin,.003);
   const front = surface(64,44,(u,v) => {
     const x=(u-.5)*.684, y=-.017+v*.572;
     const depth=.189*Math.sqrt(Math.max(.012,1-(x/.348)**2));
@@ -357,8 +248,8 @@ function batchSolidParts(joints) {
 
 export async function makeFigure(scene) {
   const loader=new THREE.TextureLoader();
-  const [fringe,crown,coat] = await Promise.all(["fringe", "crown", "waistcoat"].map(name => loader.loadAsync("/figure/" + name + ".webp")));
-  for (const texture of [fringe,crown,coat]) texture.colorSpace=THREE.SRGBColorSpace;
+  const [atlas,nape,crown,coat] = await Promise.all(["head-atlas", "head-nape", "crown", "waistcoat"].map(name => loader.loadAsync("/figure/" + name + ".webp")));
+  for (const texture of [atlas,nape,crown,coat]) texture.colorSpace=THREE.SRGBColorSpace;
   const root=group(scene,0,0,0);
   const hips=group(root,0,0,0);
   for (const side of [-1,1]) makeLeg(hips,side);
@@ -368,10 +259,10 @@ export async function makeFigure(scene) {
   const left=makeArm(body,-1),right=makeArm(body,1);
   // Place the pivot inside the skull. The jaw stays over the collar during tilts.
   const head=group(body,0,.690,-.075);
-  const headArt=group(head,0,-.150,.075);
-  const face=makeFace();
-  makeHead(headArt,face);
-  const {bangs,pony}=makeHair(headArt,fringe,crown);
-  batchSolidParts([root,hips,body,head,bangs,pony,left.shoulder,left.elbow,right.shoulder,right.elbow]);
-  return {body,hips,head,face,bangs,pony,left,right};
+  const headArt=group(head,0,-.171,.075);
+  const face=makeHeadPortrait(atlas,nape);
+  headArt.add(face.mesh);
+  const pony=makePony(headArt,crown);
+  batchSolidParts([root,hips,body,head,pony,left.shoulder,left.elbow,right.shoulder,right.elbow]);
+  return {body,hips,head,face,pony,left,right};
 }
